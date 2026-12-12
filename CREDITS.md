@@ -20,7 +20,7 @@
 * **_Czech:_** **tomcat** (Unreal localization), **Victor Delacroix and Nicola** (additional contributions and further reviews)
 * **_Swedish:_** **ElectricIce** (additional contributions and further reviews)
 * **_Catalan:_** **rarsonic** (additional contributions and further reviews)
-* **_Dutch:_** **Rubie** (Unreal and UT review), **bennytrt and Hyper** (additional contributions and further reviews)
+* **_Dutch:_** **Rubie** (Unreal and UT review), **bennytrt and Hyper** (additional contributions and further reviews), **YoshKoz** (UT2004 localization), **(NL)NOOTLORD** (UT2004 review)
 * **_Norwegian:_** **Excalidar** (additional contributions and further reviews)
 * **_Japanese:_** **Vapor Mermaid** (localization retriever)
 * **_Greek:_** **LDinos** (UT localization author)

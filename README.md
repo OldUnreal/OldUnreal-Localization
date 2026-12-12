@@ -12,21 +12,22 @@ This repository holds text localizations for Unreal Engine based games. Currentl
 | Language | U1 | UT | UT2004 |
 | --- | --- | --- | --- |
 | English (.int) | YES | YES | YES |
-| German (.det) | YES | YES | NO(\*) |
+| German (.det) | YES | YES | YES(\*) |
 | French (.frt) | YES | YES | NO(\*) |
 | Spanish (.est) | YES | YES | YES |
 | Italian (.itt) | YES | YES | NO(\*) |
-| Russian (.rut) | YES | YES | NO(\*) |
-| Polish (.plt) | YES(\*) | NO(\*) | NO(\*) |
+| Russian (.rut) | YES | YES | YES(\*) |
+| Polish (.plt) | YES(\*) | NO(\*) | YES |
 | Portuguese (.ptt) | YES | YES | NO(\*) |
 | Hungarian (.hut) | NO(\*) | NO(\*) | NO(\*) |
 | Czech (.czt) | NO(\*) | NO(\*) | NO(\*) |
 | Swedish (.svt) | NO(\*) | NO(\*) | NO(\*) |
 | Catalan (.ctt) | YES(\*) | NO(\*) | NO(\*) |
-| Dutch (.nlt) | YES(\*) | YES(\*) | NO(\*) |
+| Dutch (.nlt) | YES(\*) | YES(\*) | YES |
 | Norwegian (.not) | NO(\*) | NO(\*) | NO(\*) |
 | Japanese (.jpt) | NO(\*) | NO(\*) | NO(\*) |
 | Greek (.elt) | NO(\*) | YES | NO(\*) |
+| Hebrew (.het) | NO(\*) | NO(\*) | YES |
 | Korean (.kot) | NO(\*) | NO(\*) | Partial(\*) |
 | Simp. Chinese (.smt) | NO(\*) | NO(\*) | Partial(\*) |
 | Trad. Chinese (.tmt) | NO(\*) | NO(\*) | Partial(\*) |
