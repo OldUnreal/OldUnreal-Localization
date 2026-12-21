@@ -71,8 +71,8 @@ ObjectiveName="Campagne de marketing zéro bière"
 DestructionMessage="Panneau d'affichage détruit !"
 ; EN: ObjectiveDescription="Zero Beer Billboard"
 ObjectiveDescription="Panneau d'affichage zéro bière"
-; EN: Objective_Info_Attacker="Stop the Zero Beer marketing campaign!"
-Objective_Info_Attacker="Arrêtez la campagne marketing Zero Beer !"
+; EN: Objective_Info_Attacker="Stop the Zero Beer marketing campaign."
+Objective_Info_Attacker="Arrêtez la campagne de marketing Zero Beer."
 ; EN: Objective_Info_Defender="Protect the Zero Beer Billboards."
 Objective_Info_Defender="Protégez les panneaux d'affichage Zero Beer."
 
@@ -101,8 +101,8 @@ ObjectiveName="Campagne de marketing zéro bière"
 DestructionMessage="Panneau d'affichage détruit !"
 ; EN: ObjectiveDescription="Zero Beer Billboard"
 ObjectiveDescription="Panneau d'affichage zéro bière"
-; EN: Objective_Info_Attacker="Stop the Zero Beer marketing campaign!"
-Objective_Info_Attacker="Arrêtez la campagne marketing Zero Beer !"
+; EN: Objective_Info_Attacker="Stop the Zero Beer marketing campaign."
+Objective_Info_Attacker="Arrêtez la campagne de marketing Zero Beer."
 ; EN: Objective_Info_Defender="Protect the Zero Beer Billboards."
 Objective_Info_Defender="Protégez les panneaux d'affichage Zero Beer."
 
@@ -113,8 +113,8 @@ ObjectiveName="Campagne de marketing zéro bière"
 DestructionMessage="Panneau d'affichage détruit !"
 ; EN: ObjectiveDescription="Zero Beer Billboard"
 ObjectiveDescription="Panneau d'affichage zéro bière"
-; EN: Objective_Info_Attacker="Stop the Zero Beer marketing campaign!"
-Objective_Info_Attacker="Arrêtez la campagne marketing Zero Beer !"
+; EN: Objective_Info_Attacker="Stop the Zero Beer marketing campaign."
+Objective_Info_Attacker="Arrêtez la campagne de marketing Zero Beer."
 ; EN: Objective_Info_Defender="Protect the Zero Beer Billboards."
 Objective_Info_Defender="Protégez les panneaux d'affichage Zero Beer."
 
@@ -133,8 +133,8 @@ ObjectiveName="Campagne de marketing zéro bière"
 DestructionMessage="Panneau d'affichage détruit !"
 ; EN: ObjectiveDescription="Zero Beer Billboard"
 ObjectiveDescription="Panneau d'affichage zéro bière"
-; EN: Objective_Info_Attacker="Stop the Zero Beer marketing campaign!"
-Objective_Info_Attacker="Arrêtez la campagne marketing Zero Beer !"
+; EN: Objective_Info_Attacker="Stop the Zero Beer marketing campaign."
+Objective_Info_Attacker="Arrêtez la campagne de marketing Zero Beer."
 ; EN: Objective_Info_Defender="Protect the Zero Beer Billboards."
 Objective_Info_Defender="Protégez les panneaux d'affichage Zero Beer."
 
@@ -191,35 +191,38 @@ Objective_Info_Attacker="Ouvrez le robinet d'eau du réservoir d'infusion."
 Objective_Info_Defender="Gardez la vanne du réservoir d'infusion fermée."
 
 [LevelInfo0]
-Title="AS-BP2-Outback"
+; EN: Title="Outback"
+Title="Outback"
 
 [LevelSummary]
-Title="AS-BP2-Outback"
+; EN: Title="Outback"
+Title="Outback"
 ; EN: Description="City slickers just took over the outback's top brewery.  They've dumped your favorite beverage, replacing it with piss poor Zero Beer.|The grog's got no alcohol and tastes like a Bondi cigar!  Get over there pronto and sort this thing out...  before it takes over OZ!!"
 Description="Les citadins viennent de s'emparer de la meilleure brasserie de l'outback. Ils ont vidé votre boisson préférée, la remplaçant par une pauvre bière Zero Beer.|Le grog n'a pas d'alcool et a le goût d'un cigare Bondi ! Allez-y pronto et résolvez ce problème... avant qu'il ne prenne le contrôle d'OZ !!"
 
 [MyBurned]
 ; EN: DeathString="%o got to close to the flamage."
 DeathString="%o s'est approché du feu."
-; EN: FemaleSuicide="%o played with fire, and lost"
-FemaleSuicide="%o a joué avec le feu et a perdu"
-; EN: MaleSuicide="%o played with fire, and lost"
-MaleSuicide="%o a joué avec le feu et a perdu"
+; EN: FemaleSuicide="%o played with fire, and lost."
+FemaleSuicide="%o a joué avec le feu et a perdu."
+; EN: MaleSuicide="%o played with fire, and lost."
+MaleSuicide="%o a joué avec le feu et a perdu."
 
 [MyDrowned]
-; EN: DeathString="%o went looking for the swagman"
-DeathString="%o est allé chercher le swagman"
-; EN: FemaleSuicide="%o went looking for the swagman"
-FemaleSuicide="%o est allé chercher le swagman"
-; EN: MaleSuicide="%o went looking for the swagman"
-MaleSuicide="%o est allé chercher le swagman"
+; EN: DeathString="%o went looking for the swagman."
+DeathString="%o est allé chercher le swagman."
+; EN: FemaleSuicide="%o went looking for the swagman."
+FemaleSuicide="%o est allé chercher le swagman."
+; EN: MaleSuicide="%o went looking for the swagman."
+MaleSuicide="%o est allé chercher le swagman."
 
 [PhysicsVolume0]
-; EN: LocationName="Conveyor blets"
-LocationName="Convoyeur blets"
+; EN: LocationName="Conveyor belts"
+LocationName="Bandes transporteuses"
 
 [SceneSubtitles1]
-SubTitles=("Somewhere deep in the Australian outback...",,"trouble is brewing.",,"First, your team will need to open the Pub's drainage valve and get rid of the old Zero Beer.",,"Next, destroy the Zero Beer billboards to ruin their marketing campaign.",,"In order to make new beer, you'll need to engage the lake's pumps and restore the flow of fresh water into the Brewery.",,"Once the water is flowing, your team must storm the Brewery's main gates.",,"When you're inside, open the intake valve to pump the fresh water into the brewing tanks.",,"Find the missing Hops canister and add it to the Brew cycle.",,"Once the hops are in, someone will need to activate the main switch and start the stirring paddles of the brew kettles.",,"Finally, open the main valve to fill up the fermentation tanks with fresh beer.",)
+; EN: SubTitles=("Somewhere deep in the Australian outback...",,"trouble is brewing.",,"First, your team will need to open the Pub's drainage valve and get rid of the old Zero Beer.",,"Next, destroy the Zero Beer billboards to ruin their marketing campaign.",,"In order to make new beer, you'll need to engage the lake's pumps and restore the flow of fresh water into the Brewery.",,"Once the water is flowing, your team must storm the Brewery's main gates.",,"When you're inside, open the intake valve to pump the fresh water into the brewing tanks.",,"Find the missing Hops canister and add it to the Brew cycle.",,"Once the hops are in, someone will need to activate the main switch and start the stirring paddles of the brew kettles.",,"Finally, open the main valve to fill up the fermentation tanks with fresh beer.",)
+SubTitles=("Quelque part au fin fond de l'Outback australien…",,"des ennuis se préparent.",,"Tout d'abord, votre équipe devra ouvrir la vanne de vidange du pub et se débarrasser de la vieille bière Zero.",,"Ensuite, détruisez les panneaux publicitaires de la bière Zero pour saboter leur campagne marketing.",,"Pour brasser de la nouvelle bière, vous devrez actionner les pompes du lac et rétablir l'arrivée d'eau fraîche à la brasserie.",,"Une fois l'eau en circulation, votre équipe devra prendre d'assaut les portes principales de la brasserie.",,"À l'intérieur, ouvrez la vanne d'arrivée d'eau pour pomper l'eau fraîche dans les cuves de brassage.",,"Trouvez le bidon de houblon manquant et ajoutez-le au cycle de brassage.",,"Une fois le houblon ajouté, quelqu'un devra activer l'interrupteur principal et mettre en marche les pales d'agitation des cuves de brassage.",,"Enfin, ouvrez la vanne principale pour remplir les cuves de fermentation de bière fraîche.",)
 
 [Trigger_ASMessageTrigger0]
 ; EN: Message="Billboards have been destroyed, proceed to the billabong"
@@ -232,8 +235,8 @@ ObjectiveName="Interrupteur à palette d'agitation"
 DestructionMessage="Pales d'agitation activées."
 ; EN: ObjectiveDescription="Brew Kettles Main Switch"
 ObjectiveDescription="Interrupteur principal des bouilloires de brassage"
-; EN: Objective_Info_Attacker="Activate the Brew Kettles."
-Objective_Info_Attacker="Activez les bouilloires."
+; EN: Objective_Info_Attacker="Activate the Brew Kettles"
+Objective_Info_Attacker="Activez les bouilloires"
 ; EN: Objective_Info_Defender="Keep the Brew Kettles shut down"
 Objective_Info_Defender="Gardez les bouilloires à bière fermées"
 
@@ -274,14 +277,14 @@ LocationName="Brasserie"
 LocationName="De retour au pub"
 
 [beercanister]
-; EN: PlayerDroppedMessage=" dropped the Hops canister!"
+; EN: PlayerDroppedMessage=" dropped the Hops Canister!"
 PlayerDroppedMessage=" a laissé tomber la cartouche de houblon !"
-; EN: DroppedMessage="Hops canister dropped!"
+; EN: DroppedMessage="Hops Canister dropped!"
 DroppedMessage="La cartouche de houblon est tombée !"
-; EN: EnergyCorePickedUp="Hops canister picked up!"
+; EN: EnergyCorePickedUp="Hops Canister picked up!"
 EnergyCorePickedUp="Boîte de houblon ramassée !"
-; EN: PlayerPickedUpEnergyCore=" picked up the Hops canister!"
+; EN: PlayerPickedUpEnergyCore=" picked up the Hops Canister!"
 PlayerPickedUpEnergyCore=" ramassé le bidon de houblon !"
-; EN: PlayerCoreReset="Hops canister reset!"
+; EN: PlayerCoreReset="Hops Canister reset!"
 PlayerCoreReset="Réinitialisation de la cartouche de houblon !"
 

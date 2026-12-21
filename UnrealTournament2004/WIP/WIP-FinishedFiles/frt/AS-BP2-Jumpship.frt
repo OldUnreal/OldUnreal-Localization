@@ -133,10 +133,12 @@ Objective_Info_Attacker="Coordonnées de saut de programme"
 Objective_Info_Defender="Empêchez les attaquants de programmer des coordonnées de saut."
 
 [LevelInfo0]
-Title="Jumpship BP2"
+; EN: Title="Jumpship"
+Title="Vaisseau de Saut"
 
 [LevelSummary]
-Title="Jumpship BP2"
+; EN: Title="Jumpship"
+Title="Vaisseau de Saut"
 ; EN: Description="During the height of the Corporation Wars, Liandri scientists created a prototype Warship capable of making its own jumps without the need for a jumpgate.  Shortly before its maiden voyage, Izanagi spies learned of the prototype Jumpship and launched an operation to steal it.  This scenario recreates the historic battle in which Izanagi forces infiltrated the prototype Liandri Jumpship, activated its engines, and made a successful jump to Izanagi space."
 Description="Au plus fort de la Guerre des Sociétés, les scientifiques de Liandri ont créé un prototype de vaisseau de guerre capable de faire ses propres sauts sans avoir besoin d'une porte de saut. Peu de temps avant son voyage inaugural, les espions d'Izanagi ont appris l'existence du prototype Jumpship et ont lancé une opération pour le voler. Ce scénario recrée la bataille historique au cours de laquelle les forces d'Izanagi ont infiltré le prototype de Liandri Jumpship, activé ses moteurs et effectué un saut réussi dans l'espace d'Izanagi."
 
@@ -153,7 +155,8 @@ Objective_Info_Attacker="Entrez dans le Jumpship"
 Objective_Info_Defender="Empêcher les attaquants d'entrer dans le Jumpship"
 
 [SceneSubtitles0]
-SubTitles=("During the height of the Corporation Wars, Liandri scientists created a prototype warship capable of making its own jumps without the need for a jumpgate.","Shortly before its maiden voyage, Izanagi spies learned of the prototype jumpship and launched an operation to steal it.  Success would give the Izanagi Corporation a significant advantage during the Wars.","This scenario recreates the historic battle in which Izanagi forces infiltrated the prototype Liandri jumpship, activated its engines, and made a successful jump to Izanagi space.","The jumpship is receiving power from the construction dock.  It is moored to the dock via four docking arms. ","Destroy the hydraulic valves controlling each arm to place the jumpship under internal power and release it from the dock.","After the four valves are destroyed, enter the jumpship through the docking bay.",,"Destroy the Thermal Control Regulator to cool the jump engines.  This will allow them to be powered safely.",,"Use this console to activate the ship's internal navigation systems.",,"Use the levers to inject the engine coolant and disable the safety lock on both of the jump engines.",,"The ship's bridge is too heavily defended for a direct attack, so your team will need to access the central computer deep within the ship's core.","Once you have reached the computer, use this console to reroute power from the bridge and enter the new jump coordinates.","Finally, destroy both computer routers.  This will disable all remaining safety protocols, activate the Jumpship, and end the match.")
+; EN: SubTitles=("During the height of the Corporation Wars, Liandri scientists created a prototype warship capable of making its own jumps without the need for a jumpgate.","Shortly before its maiden voyage, Izanagi spies learned of the prototype jumpship and launched an operation to steal it.  Success would give the Izanagi Corporation a significant advantage during the Wars.","This scenario recreates the historic battle in which Izanagi forces infiltrated the prototype Liandri jumpship, activated its engines, and made a successful jump to Izanagi space.","The jumpship is receiving power from the construction dock.  It is moored to the dock via four docking arms. ","Destroy the hydraulic valves controlling each arm to place the jumpship under internal power and release it from the dock.","After the four valves are destroyed, enter the jumpship through the docking bay.",,"Destroy the Thermal Control Regulator to cool the jump engines.  This will allow them to be powered safely.",,"Use this console to activate the ship's internal navigation systems.",,"Use the levers to inject the engine coolant and disable the safety lock on both of the jump engines.",,"The ship's bridge is too heavily defended for a direct attack, so your team will need to access the central computer deep within the ship's core.","Once you have reached the computer, use this console to reroute power from the bridge and enter the new jump coordinates.","Finally, destroy both computer routers.  This will disable all remaining safety protocols, activate the Jumpship, and end the match.")
+SubTitles=("Au plus fort des Guerres entre corporations, les scientifiques de Liandri ont mis au point un prototype de vaisseau de guerre capable d'effectuer ses propres sauts, sans avoir recours à une porte de saut.","Peu avant son voyage inaugural, des espions d'Izanagi ont eu vent de l'existence de ce prototype et ont lancé une opération pour s'en emparer. Une telle réussite offrirait à la corporation Izanagi un avantage décisif dans le conflit.","Ce scénario reconstitue la bataille historique au cours de laquelle les forces d'Izanagi ont infiltré le prototype de Liandri, activé ses moteurs et réussi un saut vers l'espace sous contrôle d'Izanagi.","Le vaisseau est alimenté en énergie depuis la station de construction, à laquelle il est arrimé par quatre bras de liaison.","Détruisez les vannes hydrauliques qui contrôlent chacun de ces bras pour basculer le vaisseau sur son alimentation interne et le libérer de la station.","Une fois les quatre vannes détruites, pénétrez dans le vaisseau par la baie d'amarrage.",,"Détruisez le régulateur thermique afin de refroidir les moteurs de saut ; cela permettra de les alimenter en toute sécurité.",,"Utilisez cette console pour activer les systèmes de navigation internes du vaisseau.",,"Actionnez les leviers pour injecter le liquide de refroidissement dans les moteurs et désactiver les verrous de sécurité des deux moteurs de saut.",,"La passerelle du vaisseau est trop lourdement défendue pour permettre une attaque directe ; votre équipe devra donc accéder à l'ordinateur central, situé au cœur même du vaisseau.","Une fois parvenu à l'ordinateur, utilisez cette console pour rediriger l'énergie depuis la passerelle et saisir les nouvelles coordonnées de saut.","Enfin, détruisez les deux routeurs informatiques. Cela désactivera tous les protocoles de sécurité restants, activera le vaisseau et mettra fin à la partie.")
 
 [TriggeredObjective0]
 ; EN: ObjectiveName="Teleporter Room Controls"
@@ -214,6 +217,7 @@ LocationName="Jump Engine A Hall"
 LocationName="Salle B du moteur de saut"
 
 [ZoneInfo2]
+; EN: LocationName="Hangar"
 LocationName="Hangar"
 
 [ZoneInfo20]
@@ -233,6 +237,7 @@ LocationName="Moteur de saut A"
 LocationName="Moteur de saut B"
 
 [ZoneInfo27]
+; EN: LocationName="Hangar"
 LocationName="Hangar"
 
 [ZoneInfo28]
@@ -244,6 +249,7 @@ LocationName="Salle informatique centrale"
 LocationName="Noyau de l'ordinateur central"
 
 [ZoneInfo3]
+; EN: LocationName="Hangar"
 LocationName="Hangar"
 
 [ZoneInfo30]
@@ -271,12 +277,15 @@ LocationName="Contrôle du liquide de refroidissement"
 LocationName="Baie d'atterrissage 1"
 
 [ZoneInfo5]
+; EN: LocationName="Hangar"
 LocationName="Hangar"
 
 [ZoneInfo6]
+; EN: LocationName="Hangar"
 LocationName="Hangar"
 
 [ZoneInfo7]
+; EN: LocationName="Hangar"
 LocationName="Hangar"
 
 [ZoneInfo8]
@@ -284,5 +293,6 @@ LocationName="Hangar"
 LocationName="Baie d'atterrissage 2"
 
 [ZoneInfo9]
+; EN: LocationName="Hangar"
 LocationName="Hangar"
 
