@@ -370,8 +370,8 @@ HelpMessage[3]=""
 [YesNoMenu]
 ; EN: YesSelString="[YES]  No"
 YesSelString=""
-; EN: NoSelString =" Yes  [NO]"
-NoSelString =""
+; EN: NoSelString=" Yes  [NO]"
+NoSelString=""
 
 [UnrealListenMenu]
 ; EN: HelpMessage[1]="Hit Enter to select this server."

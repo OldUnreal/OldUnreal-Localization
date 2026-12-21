@@ -87,6 +87,10 @@ ReceiveSize=""
 ; EN: ConnectingText="Connecting (F10 Cancels):"
 ConnectingText=""
 ConnectingURL="unreal://%ls/%ls"
+; EN: ReceiveTotalPackages="%i of %i Packages Downloaded"
+ReceiveTotalPackages=""
+; EN: ReceiveTotalSize="Total Size %iK, Complete %3.1f%% = %iK"
+ReceiveTotalSize=""
 
 ; LEAVE THIS SECTION UNTRANSLATED - it was decided by consensus.
 [ServerCommandlet]

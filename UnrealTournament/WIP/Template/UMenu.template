@@ -1000,7 +1000,7 @@ SkinHelp=""
 ; EN: FaceHelp="Choose a face for this bot."
 FaceHelp=""
 
-[UMenuGameOptionsClientWindow]]
+[UMenuGameOptionsClientWindow]
 ; EN: WeaponFlashText="Weapon Flash"
 WeaponFlashText=""
 ; EN: WeaponFlashHelp="If checked, your screen will flash when you fire your weapon."
@@ -1365,6 +1365,11 @@ SupportURLHelp=""
 AboutName=""
 ; EN: AboutHelp="See the credits about who created Unreal Tournament."
 AboutHelp=""
+; EN: TermsOfServiceName="Terms Of Service"
+TermsOfServiceName=""
+; EN: TermsOfServiceHelp="Click to open the terms of service for UT in your browser."
+TermsOfServiceHelp=""
+TermsOfServiceURL="https://legal.epicgames.com/en-US/epicgames/tos"
 
 [UMenuOptionsMenu]
 ; EN: PreferencesName="P&references"

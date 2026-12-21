@@ -443,6 +443,10 @@ ConfirmSurroundText=""
 NoMatureLanguageText=""
 ; EN: NoMatureLanguageHelp="If checked, voice taunts with mature language will not be played."
 NoMatureLanguageHelp=""
+; EN: LegacyVolumeBoostText="Legacy Volume Boost"
+LegacyVolumeBoostText=""
+; EN: LegacyVolumeBoostHelp="If checked, UT will boost the volume of notification sounds through constructive interference."
+LegacyVolumeBoostHelp=""
 
 [UTSettingsCWindow]
 ; EN: TranslocText="Translocator"
