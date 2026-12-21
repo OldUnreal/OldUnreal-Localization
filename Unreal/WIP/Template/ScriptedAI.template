@@ -489,3 +489,55 @@ MenuName="Set Float"
 MenuName="Random gate"
 Description="Fire an output at random gate"
 
+[VAR_PointActor]
+MenuName="Point Actor"
+Description="Point in level"
+
+[ACTOR_SkelPlayAnim]
+MenuName="Play Bone Anim"
+Description="Play an animation from a bone tree."
+
+[ACTOR_SkelLipSync]
+MenuName="Play LipSync"
+Description="Play a lipsync animation on an actor."
+
+[LATENT_PlayAnim]
+MenuName="Actor Play Animation"
+Description="Make any actor play an animation and wait for the animation to finish, with OutActor set to the actor that finished the animation. Note that this does not account for interrupted animations."
+
+[ACTOR_SkelHeadTurn]
+MenuName="Head turn"
+Description="Play a lipsync animation on an actor."
+
+[VAR_SoundDuration]
+MenuName="Sound Duration"
+Description="Obtain sound duration"
+
+[PAWN_LockMovement]
+MenuName="Lock Movement"
+Description="Freeze player movement until unlocked."
+
+[VARIABLE_SetBitFlag]
+MenuName="Set BitFlag"
+Description="Set integer bitflags"
+
+[LOGIC_CompareBitFlags]
+MenuName="Compare BitFlags"
+Description="Compare bitflags of an integer"
+
+[LEVELT_Clear]
+MenuName="Travel Clear"
+Description="Clear level traveling data."
+
+[LEVEL_ChangeLevel]
+MenuName="Change Level"
+Description="Transition server to another level"
+
+[LEVELT_Get]
+MenuName="Travel Get"
+Description="Get level traveling data."
+
+[LEVELT_Set]
+MenuName="Travel Set"
+Description="Set level traveling data."
+
