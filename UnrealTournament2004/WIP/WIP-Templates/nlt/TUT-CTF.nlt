@@ -1,8 +1,0 @@
-﻿[LevelInfo0]
-; EN: Title="CTF Tutorial"
-Title=""
-
-[LevelSummary]
-; EN: Title="CTF Tutorial"
-Title=""
-
