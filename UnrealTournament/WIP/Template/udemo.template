@@ -184,7 +184,7 @@ WindowTitle=""
 WindowTitle=""
 
 [DemoSettings]
-; EN: DemoPaths[0]="C:\Games\UnrealTournament\System\"
+; EN: DemoPaths[0]="Empty"
 DemoPaths[0]=""
 ; EN: DemoPaths[1]="Empty"
 DemoPaths[1]=""
@@ -402,3 +402,4 @@ LocInstalled=""
 [UDframedwindow]
 ; EN: WindowTitle="Unreal Tournament Demo Manager 3.6.0 - By UsAaR33 and AnthraX"
 WindowTitle=""
+
