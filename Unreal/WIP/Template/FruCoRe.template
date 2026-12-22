@@ -1,0 +1,11 @@
+[Public]
+Preferences=(Caption="FruCoRe",Parent="Rendering",Langcaption="FruCoRe",Class=FruCoRe.FruCoReRenderDevice,Immediate=True)
+
+[FruCoReRenderDevice]
+; EN: ClassCaption="Apple Metal Support"
+ClassCaption=""
+; EN: AskInstalled="Do you have a graphics card that supports Apple's Metal API?"
+AskInstalled=""
+; EN: AskUse="Do you want Unreal to use Apple Metal?"
+AskUse=""
+
