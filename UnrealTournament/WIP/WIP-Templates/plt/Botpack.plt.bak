@@ -855,6 +855,8 @@ Titles[6]="Mistrz"
 StartUpMessage="Ostatni stojący mężczyzna. Jak długo możesz żyć?"
 ; EN: GameName="Last Man Standing"
 GameName="Ostatni stojący mężczyzna"
+; EN: AltStartupMessage="Last Man Standing - already in progress!"
+AltStartupMessage="Ostatni stojący mężczyzna - już w toku!"
 
 [VacuumZone]
 ; EN: DamageString="%o was depressurized"

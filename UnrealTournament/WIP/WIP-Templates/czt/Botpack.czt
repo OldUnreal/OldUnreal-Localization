@@ -853,6 +853,8 @@ Titles[6]="Mistr"
 ; EN: StartUpMessage="Last Man Standing.  How long can you live?"
 StartUpMessage="Last Man Standing. Jak dlouho můžeš žít?"
 GameName="Last Man Standing"
+; EN: AltStartupMessage="Last Man Standing - already in progress!"
+AltStartupMessage="Last Man Standing - už probíhá!"
 
 [VacuumZone]
 ; EN: DamageString="%o was depressurized"

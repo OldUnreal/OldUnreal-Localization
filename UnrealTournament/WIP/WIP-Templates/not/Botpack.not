@@ -855,6 +855,8 @@ Titles[6]="Champion"
 ; EN: StartUpMessage="Last Man Standing.  How long can you live?"
 StartUpMessage="Last Man Standing. Hvor lenge kan du leve?"
 GameName="Last Man Standing"
+; EN: AltStartupMessage="Last Man Standing - already in progress!"
+AltStartupMessage="Last Man Standing - allerede i gang!"
 
 [VacuumZone]
 ; EN: DamageString="%o was depressurized"

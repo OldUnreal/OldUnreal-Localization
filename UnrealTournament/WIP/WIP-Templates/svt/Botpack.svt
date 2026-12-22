@@ -851,6 +851,8 @@ Titles[6]="Mästare"
 StartUpMessage="Sista man stående. Hur länge kan du leva?"
 ; EN: GameName="Last Man Standing"
 GameName="Sista man stående"
+; EN: AltStartupMessage="Last Man Standing - already in progress!"
+AltStartupMessage="Sista man stående - redan på gång!"
 
 [VacuumZone]
 ; EN: DamageString="%o was depressurized"

@@ -794,6 +794,8 @@ Titles[6]="チャンピオン"
 StartUpMessage="本物の男。どのくらい生きられるの？"
 ; EN: GameName="Last Man Standing"
 GameName="本物の男"
+; EN: AltStartupMessage="Last Man Standing - already in progress!"
+AltStartupMessage="本物の男すでに進行中です！"
 
 [VacuumZone]
 ; EN: DamageString="%o was depressurized"

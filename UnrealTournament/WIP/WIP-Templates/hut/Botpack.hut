@@ -856,6 +856,8 @@ Titles[6]="Bajnok"
 StartUpMessage="Az utolsó emberig. Meddig lehet élni?"
 ; EN: GameName="Last Man Standing"
 GameName="Az utolsó emberig"
+; EN: AltStartupMessage="Last Man Standing - already in progress!"
+AltStartupMessage="Az utolsó emberig - már folyamatban van!"
 
 [VacuumZone]
 ; EN: DamageString="%o was depressurized"
