@@ -1,4 +1,0 @@
-﻿[EFXVacuumZone]
-; EN: DamageString="%o was depressurized."
-DamageString="%o nyomásmentesítették."
-FemDamageString="%o nyomásmentesítették."
