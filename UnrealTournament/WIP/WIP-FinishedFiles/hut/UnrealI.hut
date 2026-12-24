@@ -396,7 +396,7 @@ ItemName="Gépfegyver"
 
 [GESBioRifle]
 ; EN: DeathMessage="%o drank a glass of %k's dripping green load."
-DeathMessage="%o ivott egy pohárkával %k zöld trutymójából."¿
+DeathMessage="%o ivott egy pohárkával %k zöld trutymójából."
 ; EN: PickupMessage="You got the GES BioRifle"
 PickupMessage="Megszerezted a GES Biológiai Fegyvert"
 ; EN: ItemName="GES Bio Rifle"
