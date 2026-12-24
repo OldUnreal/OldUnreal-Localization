@@ -1,48 +1,48 @@
 ﻿[Public]
 ; EN: Object=(Name=MultiMesh.TSkaarj,Class=Class,MetaClass=Botpack.TournamentPlayer,Description="Skaarj Hybrid")
-Object=(Name=MultiMesh.TSkaarj,Class=Class,MetaClass=Botpack.TournamentPlayer,Description="Hybryda Skaarja")
+Object=(Name=MultiMesh.TSkaarj,Class=Class,MetaClass=Botpack.TournamentPlayer,Description="Hybryda Skaarj")
 ; EN: Object=(Name=MultiMesh.TNali,Class=Class,MetaClass=Botpack.TournamentPlayer,Description="Nali")
 Object=(Name=MultiMesh.TNali,Class=Class,MetaClass=Botpack.TournamentPlayer,Description="Nali")
 ; EN: Object=(Name=MultiMesh.TCow,Class=Class,MetaClass=Botpack.TournamentPlayer,Description="Nali WarCow")
-Object=(Name=MultiMesh.TCow,Class=Class,MetaClass=Botpack.TournamentPlayer,Description="Krowa Wojenna Nali")
+Object=(Name=MultiMesh.TCow,Class=Class,MetaClass=Botpack.TournamentPlayer,Description="Krowa wojenna Nali")
 ; EN: Object=(Name=MultiMesh.SkaarjVoice,Class=Class,MetaClass=BotPack.VoiceMale,Description="Skaarj Hybrid")
-Object=(Name=MultiMesh.SkaarjVoice,Class=Class,MetaClass=BotPack.VoiceMale,Description="Hybryda Skaarja")
+Object=(Name=MultiMesh.SkaarjVoice,Class=Class,MetaClass=BotPack.VoiceMale,Description="Hybryda Skaarj")
 ; EN: Object=(Name=MultiMesh.NaliVoice,Class=Class,MetaClass=BotPack.VoiceMale,Description="Nali")
 Object=(Name=MultiMesh.NaliVoice,Class=Class,MetaClass=BotPack.VoiceMale,Description="Nali")
 ; EN: Object=(Name=MultiMesh.CowVoice,Class=Class,MetaClass=BotPack.VoiceMale,Description="Nali WarCow")
-Object=(Name=MultiMesh.CowVoice,Class=Class,MetaClass=BotPack.VoiceMale,Description="Krowa Wojenna Nali")
+Object=(Name=MultiMesh.CowVoice,Class=Class,MetaClass=BotPack.VoiceMale,Description="Krowa wojenna Nali")
 ; EN: Object=(Name=MultiMesh.TSkaarjBot,Class=Class,MetaClass=BotPack.Bot,Description="Skaarj Hybrid")
-Object=(Name=MultiMesh.TSkaarjBot,Class=Class,MetaClass=BotPack.Bot,Description="Skaarj Hybrid")
+Object=(Name=MultiMesh.TSkaarjBot,Class=Class,MetaClass=BotPack.Bot,Description="Hybryda Skaarj")
 ; EN: Object=(Name=MultiMesh.TNaliBot,Class=Class,MetaClass=BotPack.Bot,Description="Nali")
 Object=(Name=MultiMesh.TNaliBot,Class=Class,MetaClass=BotPack.Bot,Description="Nali")
 ; EN: Object=(Name=MultiMesh.TCowBot,Class=Class,MetaClass=BotPack.Bot,Description="Nali WarCow")
-Object=(Name=MultiMesh.TCowBot,Class=Class,MetaClass=BotPack.Bot,Description="Krowa Wojenna Nali")
+Object=(Name=MultiMesh.TCowBot,Class=Class,MetaClass=BotPack.Bot,Description="Krowa wojenna Nali")
 ; EN: Object=(Name=MultiMesh.MultiMeshMenu,Class=Class,MetaClass=UMenu.UMenuModMenuItem,Description="&Force Default Models,Use the default (Male Soldier) model instead of any custom models.")
-Object=(Name=MultiMesh.MultiMeshMenu,Class=Class,MetaClass=UMenu.UMenuModMenuItem,Description="&Wymuś Domyślne Modele,Użyj domyślnego modelu (żołnierza) zamiast jakichkolwiek niestandardowych modeli.")
+Object=(Name=MultiMesh.MultiMeshMenu,Class=Class,MetaClass=UMenu.UMenuModMenuItem,Description="&Wymuś domyślne modele,Użyj domyślnego modelu (Male Soldier) zamiast dowolnych niestandardowych modeli.")
 ; EN: Object=(Name=MultiMesh.TDMBonusPackMapList,Class=Class,MetaClass=Botpack.TDMmaplist,Description="Bonus Pack Maps")
-Object=(Name=MultiMesh.TDMBonusPackMapList,Class=Class,MetaClass=Botpack.TDMmaplist,Description="Mapy Pakietów Bonusowych")
+Object=(Name=MultiMesh.TDMBonusPackMapList,Class=Class,MetaClass=Botpack.TDMmaplist,Description="Mapy pakietów bonusowych")
 ; EN: Object=(Name=MultiMesh.CTFBonusPackMapList,Class=Class,MetaClass=Botpack.CTFmaplist,Description="Bonus Pack Maps")
-Object=(Name=MultiMesh.CTFBonusPackMapList,Class=Class,MetaClass=Botpack.CTFmaplist,Description="Mapy Pakietów Bonusowych")
+Object=(Name=MultiMesh.CTFBonusPackMapList,Class=Class,MetaClass=Botpack.CTFmaplist,Description="Mapy pakietów bonusowych")
 
 [CustomBot]
 ; EN: MenuName="Custom Player"
-MenuName="Odtwarzacz Niestandardowy"
+MenuName="Gracz niestandardowy"
 
 [customplayer]
 ; EN: MenuName="Custom Player"
-MenuName="Odtwarzacz Niestandardowy"
+MenuName="Gracz niestandardowy"
 
 [tcow]
 ; EN: MenuName="Nali Cow"
-MenuName="Krowa Wojenna Nali"
+MenuName="Krowa wojenna Nali"
 
 [tcowbot]
 ; EN: MenuName="Nali Cow"
-MenuName="Krowa Wojenna Nali"
+MenuName="Krowa wojenna Nali"
 
 [TSkaarj]
 ; EN: MenuName="Skaarj Hybrid"
-MenuName="Hybryda Skaarja"
+MenuName="Hybryda Skaarj"
 
 [tnali]
 ; EN: MenuName="Nali"
@@ -54,13 +54,13 @@ MenuName="Nali"
 
 [TSkaarjbot]
 ; EN: MenuName="Skaarj Hybrid"
-MenuName="Hybryda Skaarja"
+MenuName="Hybryda Skaarj"
 
 [multimeshmenu]
 ; EN: MenuCaption="&Force Default Models"
-MenuCaption="&Wymuś Domyślne Modele"
+MenuCaption="&Wymuś domyślne modele"
 ; EN: MenuHelp="Use the default (Male Soldier) model instead of any custom models"
-MenuHelp="Użyj domyślnego modelu (żołnierza) zamiast jakichkolwiek niestandardowych modeli"
+MenuHelp="Użyj domyślnego modelu (Male Soldier) zamiast dowolnych niestandardowych modeli"
 
 [skaarjvoice]
 TauntString[0]="$#%#!"
@@ -90,3 +90,4 @@ TauntString[2]="Nouwandi!"
 TauntString[3]="Qupada!"
 TauntString[4]="Mouhaga!"
 TauntString[5]="Batai d'va!"
+

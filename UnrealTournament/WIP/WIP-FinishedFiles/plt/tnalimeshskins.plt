@@ -6,3 +6,4 @@ Object=(Name=TNaliMeshSkins.T_Nali_0,Class=Texture)
 Object=(Name=TNaliMeshSkins.T_Nali_1,Class=Texture)
 Object=(Name=TNaliMeshSkins.T_Nali_2,Class=Texture)
 Object=(Name=TNaliMeshSkins.T_Nali_3,Class=Texture)
+

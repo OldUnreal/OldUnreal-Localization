@@ -1,9 +1,10 @@
 ﻿[public]
 ; EN: Object=(Name=RelicsBindings.ExtraRelicsBindings,Class=Class,MetaClass=UTMenu.UTExtraKeyBindings,Description="Relics,Toss Relic")
-Object=(Name=RelicsBindings.ExtraRelicsBindings,Class=Class,MetaClass=UTMenu.UTExtraKeyBindings,Description="Relikwie,Wrzuć Relikt")
+Object=(Name=RelicsBindings.ExtraRelicsBindings,Class=Class,MetaClass=UTMenu.UTExtraKeyBindings,Description="Relikwie,Rzuć Relikwię")
 
 [ExtraRelicsBindings]
 ; EN: SectionName="Relics"
-SectionName="Relikwie"
+SectionName="Zwłoki"
 ; EN: LabelList[0]="Toss Relic"
-LabelList[0]="Wrzuć Relikt"
+LabelList[0]="Rzuć reliktem"
+

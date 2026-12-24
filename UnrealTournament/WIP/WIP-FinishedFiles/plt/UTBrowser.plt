@@ -1,6 +1,6 @@
 ﻿[UTBrowserServerGrid]
 ; EN: ngStatsName="Stats Logging"
-ngStatsName="Rejestrowanie Statystyk"
+ngStatsName="Rejestrowanie statystyk"
 ; EN: VersionName="Version"
 VersionName="Wersja"
 ; EN: EnabledText="Enabled"
@@ -17,3 +17,4 @@ InactiveText="Nieaktywny"
 [UTBrowserMainWindow]
 ; EN: WindowTitleString="Unreal Tournament Server Browser"
 WindowTitleString="Przeglądarka serwerów Unreal Tournament"
+

@@ -4,3 +4,4 @@ Preferences=(Caption="Web-Based Remote Administration",Parent="Networking",Class
 [WebServer]
 ; EN: ClassCaption="Web-based Remote Administration"
 ClassCaption="Administracja zdalna oparta na sieci WWW"
+

@@ -62,3 +62,4 @@ Object=(Name=CommandoSkins.goth5Kragoth,Class=Texture)
 Object=(Name=CommandoSkins.goth5Malakai,Class=Texture)
 Object=(Name=CommandoSkins.goth5Necrotic,Class=Texture)
 Object=(Name=CommandoSkins.goth5Grail,Class=Texture)
+
