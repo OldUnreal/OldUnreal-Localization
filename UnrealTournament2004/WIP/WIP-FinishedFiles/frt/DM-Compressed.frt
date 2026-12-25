@@ -1,84 +1,84 @@
 ﻿[LevelInfo0]
 ; EN: Title="Compressed"
-Title=""
+Title="Compressé"
 
 [LevelSummary]
 ; EN: Title="Compressed"
-Title=""
+Title="Compressé"
 
 [ZoneInfo0]
 ; EN: LocationName="Top North Hall"
-LocationName=""
+LocationName="Hall Supérieur Nord"
 
 [ZoneInfo11]
 ; EN: LocationName="Flak Hall"
-LocationName=""
+LocationName="Hall Canon Flak"
 
 [ZoneInfo12]
 ; EN: LocationName="Flak Hall"
-LocationName=""
+LocationName="Hall Canon Flak"
 
 [ZoneInfo13]
 ; EN: LocationName="Link Hall"
-LocationName=""
+LocationName="Hall Link Gun"
 
 [ZoneInfo14]
 ; EN: LocationName="Link Hall"
-LocationName=""
+LocationName="Hall Link Gun"
 
 [ZoneInfo16]
 ; EN: LocationName="Lower Shield hall"
-LocationName=""
+LocationName="Hall Inférieur Recharge Bouclier"
 
 [ZoneInfo17]
 ; EN: LocationName="Lower Shield hall"
-LocationName=""
+LocationName="Hall Inférieur Recharge Bouclier"
 
 [ZoneInfo19]
 ; EN: LocationName="Top North Hall"
-LocationName=""
+LocationName="Hall Supérieur Nord"
 
 [ZoneInfo2]
 ; EN: LocationName="Left Annex"
-LocationName=""
+LocationName="Annexe Gauche"
 
 [ZoneInfo20]
 ; EN: LocationName="Flak elevator"
-LocationName=""
+LocationName="Ascenseur Canon Flak"
 
 [ZoneInfo21]
 ; EN: LocationName="Double Damage Corridor"
-LocationName=""
+LocationName="Couloir à Doubles Dégâts"
 
 [ZoneInfo23]
 ; EN: LocationName="Double Damage Corridor"
-LocationName=""
+LocationName="Couloir à Doubles Dégâts"
 
 [ZoneInfo3]
 ; EN: LocationName="Top South Hall"
-LocationName=""
+LocationName="Hall Supérieur Sud"
 
 [ZoneInfo4]
 ; EN: LocationName="Top South Hall"
-LocationName=""
+LocationName="Hall Supérieur Sud"
 
 [ZoneInfo5]
 ; EN: LocationName="Top South Hall"
-LocationName=""
+LocationName="Hall Supérieur Sud"
 
 [ZoneInfo6]
 ; EN: LocationName="Lower Shield hall"
-LocationName=""
+LocationName="Hall Inférieur Recharge Bouclier"
 
 [ZoneInfo7]
 ; EN: LocationName="Top North Hall"
-LocationName=""
+LocationName="Hall Supérieur Nord"
 
 [ZoneInfo8]
 ; EN: LocationName="Link Elevator"
-LocationName=""
+LocationName="Ascenseur Link Gun"
 
 [ZoneInfo9]
 ; EN: LocationName="Right Annex"
-LocationName=""
+LocationName="Annexe Droite"
 

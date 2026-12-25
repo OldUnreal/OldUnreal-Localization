@@ -1,36 +1,36 @@
 ﻿[LevelInfo0]
 ; EN: Title="Flux 2"
-Title=""
+Title="Flux 2"
 
 [LevelSummary]
 ; EN: Title="Flux 2"
-Title=""
+Title="Flux 2"
 
 [Volume5]
 ; EN: LocationName="Back Alley"
-LocationName=""
+LocationName="Allée de derrière"
 
 [Volume6]
 ; EN: LocationName="Long Ramp Area"
-LocationName=""
+LocationName="Espace longue rampe"
 
 [Volume7]
 ; EN: LocationName="Long Ramp Area"
-LocationName=""
+LocationName="Espace longue rampe"
 
 [Volume8]
 ; EN: LocationName="Front Area"
-LocationName=""
+LocationName="Espace antérieur"
 
 [Volume9]
 ; EN: LocationName="Walkway Area"
-LocationName=""
+LocationName="Espace chemin"
 
 [ZoneInfo0]
 ; EN: LocationName="Inside"
-LocationName=""
+LocationName="Dedans"
 
 [ZoneInfo1]
 ; EN: LocationName="Outside"
-LocationName=""
+LocationName="Dedans"
 

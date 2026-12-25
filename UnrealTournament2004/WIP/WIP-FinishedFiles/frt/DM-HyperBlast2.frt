@@ -1,64 +1,66 @@
 ﻿[LevelInfo0]
-Title="HyperBlast2"
+; EN: Title="HyperBlast 2"
+Title="HyperBlast 2"
 
 [LevelSummary]
-Title="HyperBlast2"
+; EN: Title="HyperBlast 2"
+Title="HyperBlast 2"
 ; EN: Description="Thanks to Magnetic Anti-Vacuum Resonance technology, combatants are able to battle outside of Xan's 'HyperBlast' arena ship for an extended period of time. Use extreme caution though, one mistake and you'll find yourself floating in space."
-Description="Grâce à la technologie de résonance magnétique anti-vide, les combattants peuvent se battre en dehors du vaisseau de l'arène « HyperBlast » de Xan pendant une période prolongée. Soyez extrêmement prudent, une erreur et vous vous retrouverez à flotter dans l'espace."
+Description="Grâce à la technologie MAVR, Magnetic Anti-Vacuum Resonance, les combattants ont la possibilité de s'affronter en dehors d'arène 'HyperBlast' pour faire durer le plaisir. Faites bien attention tout de même : uen erreur et vous vous retrouvez dans l'espace pour toujours."
 
 [ZoneInfo0]
-; EN: LocationName="lower ventricle "
-LocationName="ventricule inférieur "
+; EN: LocationName="lower ventricle"
+LocationName="Ventricule inférieur"
 
 [ZoneInfo1]
 ; EN: LocationName="port side ramp"
-LocationName="rampe bâbord"
+LocationName="Rampe bâbord"
 
 [ZoneInfo10]
 ; EN: LocationName="upper atrium"
-LocationName="oreillette supérieure"
+LocationName="Atrium supérieur"
 
 [ZoneInfo11]
 ; EN: LocationName="port side interior"
-LocationName="intérieur bâbord"
+LocationName="Intérieur bâbord"
 
 [ZoneInfo12]
 ; EN: LocationName="exterior"
-LocationName="extérieur"
+LocationName="Extérieur"
 
 [ZoneInfo13]
 ; EN: LocationName="starboard moon hallway"
-LocationName="couloir lunaire tribord"
+LocationName="Couloir lunaire tribord"
 
 [ZoneInfo14]
 ; EN: LocationName="aft room"
-LocationName="pièce arrière"
+LocationName="Salle poupe"
 
 [ZoneInfo2]
 ; EN: LocationName="starboard side ramp"
-LocationName="rampe latérale tribord"
+LocationName="Rampe tribord"
 
 [ZoneInfo4]
-; EN: LocationName="upper ventricle "
-LocationName="ventricule supérieur "
+; EN: LocationName="upper ventricle"
+LocationName="Ventricule supérieur"
 
 [ZoneInfo5]
 ; EN: LocationName="lower atrium"
-LocationName="oreillette inférieure"
+LocationName="Atrium inférieur"
 
 [ZoneInfo6]
 ; EN: LocationName="starboard side interior"
-LocationName="intérieur côté tribord"
+LocationName="Intérieur tribord"
 
 [ZoneInfo7]
 ; EN: LocationName="port moon hallway"
-LocationName="couloir port lune"
+LocationName="Couloir lunaire bâbord"
 
 [ZoneInfo8]
 ; EN: LocationName="starboard side wing"
-LocationName="aile tribord"
+LocationName="Aile tribord"
 
 [ZoneInfo9]
 ; EN: LocationName="port side wing"
-LocationName="aile bâbord"
+LocationName="Aile bâbord"
 

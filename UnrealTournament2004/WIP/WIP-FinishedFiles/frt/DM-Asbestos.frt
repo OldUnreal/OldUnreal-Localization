@@ -1,84 +1,84 @@
 ﻿[LevelInfo0]
 ; EN: Title="Asbestos"
-LocationName=""
+Title="Amiante"
 
 [LevelSummary]
 ; EN: Title="Asbestos"
-LocationName=""
+Title="Amiante"
 
 [Trigger0]
 ; EN: Message="0wnage"
-LocationName=""
+Message="0wage"
 
 [Trigger1]
 ; EN: Message="0wnage"
-LocationName=""
+Message="0wage"
 
 [ZoneInfo0]
 ; EN: LocationName="Lightning Gun"
-LocationName=""
+LocationName="Lightning Gun"
 
 [ZoneInfo10]
 ; EN: LocationName="Small Pool"
-LocationName=""
+LocationName="Petit Bassin"
 
 [ZoneInfo13]
 ; EN: LocationName="Link Gun"
-LocationName=""
+LocationName="Link Gun"
 
 [ZoneInfo14]
 ; EN: LocationName="Flak"
-LocationName=""
+LocationName="Canon Flak"
 
 [ZoneInfo15]
 ; EN: LocationName="Shock Rifle"
-LocationName=""
+LocationName="Fusil Shock"
 
 [ZoneInfo16]
 ; EN: LocationName="Flak Lift"
-LocationName=""
+LocationName="Ascenseur Flak"
 
 [ZoneInfo17]
 ; EN: LocationName="Lightning Gun"
-LocationName=""
+LocationName="Lightning Gun"
 
 [ZoneInfo18]
 ; EN: LocationName="Bio Rifle"
-LocationName=""
+LocationName="Fusil Bio"
 
 [ZoneInfo19]
 ; EN: LocationName="Double Damage"
-LocationName=""
+LocationName="Doubles Dégâts"
 
 [ZoneInfo2]
 ; EN: LocationName="Double Damage"
-LocationName=""
+LocationName="Doubles Dégâts"
 
 [ZoneInfo3]
 ; EN: LocationName="Lightning Gun"
-LocationName=""
+LocationName="Pistolet à Foudre"
 
 [ZoneInfo4]
 ; EN: LocationName="Shock Rifle"
-LocationName=""
+LocationName="Fusil Shock"
 
 [ZoneInfo5]
 ; EN: LocationName="Double Damage"
-LocationName=""
+LocationName="Doubles Dégâts"
 
 [ZoneInfo6]
 ; EN: LocationName="Flak"
-LocationName=""
+LocationName="Canon Flak"
 
 [ZoneInfo7]
 ; EN: LocationName="Double Damage Lift"
-LocationName=""
+LocationName="Ascenseur Doubles Dégâts"
 
 [ZoneInfo8]
 ; EN: LocationName="Shock Rifle"
-LocationName=""
+LocationName="Fusil Shock"
 
 [ZoneInfo9]
 ; EN: LocationName="Double Damage"
-LocationName=""
+LocationName="Doubles Dégâts"
 

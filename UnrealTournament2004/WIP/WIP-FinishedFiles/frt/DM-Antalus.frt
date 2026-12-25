@@ -1,54 +1,56 @@
 ﻿[LevelInfo0]
+; EN: Title="Antalus"
 Title="Antalus"
 
 [LevelSummary]
+; EN: Title="Antalus"
 Title="Antalus"
 
 [Volume0]
 ; EN: LocationName="Shock Rifle Area"
-LocationName="Zone de fusil de choc"
+LocationName="Espace Fusil Shock"
 
 [Volume1]
 ; EN: LocationName="Pond Area"
-LocationName="Zone de l'étang"
+LocationName="Espace Mare"
 
 [Volume2]
 ; EN: LocationName="Flak Area"
-LocationName="Zone de flak"
+LocationName="Espace Canon Flak"
 
 [Volume3]
 ; EN: LocationName="Rocket Link Area"
-LocationName="Zone de liaison de fusée"
+LocationName="Espace Lance-Roquettes/Link"
 
 [Volume4]
 ; EN: LocationName="Shield Link Mini Area"
-LocationName="Mini zone de lien de bouclier"
+LocationName="Espace Bouclier/Link/Minigun"
 
 [Volume5]
 ; EN: LocationName="Sniper Ridge"
-LocationName="Crête de tireur d'élite"
+LocationName="Balcon Sniper"
 
 [Volume6]
 ; EN: LocationName="Adrenaline Alley"
-LocationName="Allée d'adrénaline"
+LocationName="Allée d'Adrénaline"
 
 [ZoneInfo0]
 ; EN: LocationName="Super Shield Cave"
-LocationName="Grotte du Super Bouclier"
+LocationName="Cave Recharge Bouclier +100"
 
 [ZoneInfo1]
 ; EN: LocationName="Outside"
-LocationName="À l'extérieur"
+LocationName="Dehors"
 
 [ZoneInfo2]
 ; EN: LocationName="Super Shield Cave"
-LocationName="Grotte du Super Bouclier"
+LocationName="Cave Recharge Bouclier +100"
 
 [ZoneInfo3]
 ; EN: LocationName="Super Shield Cave"
-LocationName="Grotte du Super Bouclier"
+LocationName="Cave Recharge Bouclier +100"
 
 [ZoneInfo4]
 ; EN: LocationName="Super Shield Cave"
-LocationName="Grotte du Super Bouclier"
+LocationName="Cave Recharge Bouclier +100"
 

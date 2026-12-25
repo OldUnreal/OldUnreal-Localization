@@ -22,5 +22,5 @@ LocationName="Salle Double Pont"
 
 [ZoneInfo4]
 ; EN: LocationName="Flak Cannon Area"
-LocationName="Salle Flak Cannon"
+LocationName="Salle Canon Flak"
 
