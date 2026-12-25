@@ -1,29 +1,32 @@
 ﻿[LevelInfo0]
+; EN: Title="Mixer"
 Title="Mixer"
 
 [LevelSummary]
+; EN: Title="Mixer"
 Title="Mixer"
 ; EN: Description="Gunsmoke and death aren't the only things you'll smell here."
-Description="La fumée des armes à feu et la mort ne sont pas les seules choses que vous sentirez ici."
+Description="La poudre et la mort ne sont pas les seules odeurs qui règnent ici..."
 
 [ZoneInfo0]
 ; EN: LocationName="Pipe"
-LocationName="Tuyau"
+LocationName="Conduite"
 
 [ZoneInfo1]
 ; EN: LocationName="Shield Chamber"
-LocationName="Chambre Bouclier"
+LocationName="Salle Bouclier"
 
 [ZoneInfo10]
+; EN: LocationName="Minigun"
 LocationName="Minigun"
 
 [ZoneInfo11]
 ; EN: LocationName="Rocket Launcher"
-LocationName="Lance-roquettes"
+LocationName="Lance-Roquettes"
 
 [ZoneInfo12]
 ; EN: LocationName="Double Damage"
-LocationName="Doubles dommages"
+LocationName="Doubles Dégâts"
 
 [ZoneInfo13]
 ; EN: LocationName="Lift"
@@ -35,15 +38,15 @@ LocationName="Ascenseur"
 
 [ZoneInfo3]
 ; EN: LocationName="Pipes"
-LocationName="Tuyaux"
+LocationName="Conduites"
 
 [ZoneInfo5]
 ; EN: LocationName="Lightning Gun"
-LocationName="Pistolet éclair"
+LocationName="Lightning Gun"
 
 [ZoneInfo6]
 ; EN: LocationName="Link Gun"
-LocationName="Lien Pistolet"
+LocationName="Link Gun"
 
 [ZoneInfo7]
 ; EN: LocationName="Basement"
@@ -51,5 +54,5 @@ LocationName="Sous-sol"
 
 [ZoneInfo9]
 ; EN: LocationName="Shock Rifle"
-LocationName="Fusil de choc"
+LocationName="Fusil Shock"
 

@@ -1,10 +1,10 @@
 ﻿[LevelInfo0]
 ; EN: Title="Crash"
-Title="crash"
+Title="Crash"
 
 [LevelSummary]
 ; EN: Title="Crash"
-Title="crash"
+Title="Crash"
 ; EN: Description="A long time ago, in a galaxy far away a man with a pain filled heart built this complex to fight his own tournament and to meditate about his battles in the past. The Legend doesn't say if he ever found his freedom, but it seems that screams of endless sorrow from the old walls try to give an answer..."
 Description="Il y a très longtemps, dans une galaxie lointaine, un homme au cœur brisé a bâti ce complexe pour mener son propre tournoi et méditer sur ses combats passés. La légende ne dit pas s'il a trouvé la liberté, mais les plaintes éternelles émanant de ces vieux murs semblent fournir la réponse..."
 
@@ -30,7 +30,7 @@ LocationName="Salle Minigun"
 
 [ZoneInfo5]
 ; EN: LocationName="Double Damage Room"
-LocationName="Salle des Dommage Double"
+LocationName="Salle des Doubles Dégâts"
 
 [ZoneInfo6]
 ; EN: LocationName="Lower Corridor"

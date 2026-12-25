@@ -8,17 +8,17 @@ Title="Serpentin"
 
 [Volume0]
 ; EN: LocationName="Serpent Catwalk"
-LocationName="Passerelle du Serpent"
+LocationName="Plate-forme du Serpent"
 
 [Volume1]
 ; EN: LocationName="Pit Maze"
-LocationName="Labyrinthe des fosses"
+LocationName="Labyrinthe Sous-sol"
 
 [Volume2]
 ; EN: LocationName="Maze Surface"
-LocationName="Surface du labyrinthe"
+LocationName="Surface Labyrinthe"
 
 [Volume3]
 ; EN: LocationName="Ledges"
-LocationName="corniches"
+LocationName="Corniches"
 

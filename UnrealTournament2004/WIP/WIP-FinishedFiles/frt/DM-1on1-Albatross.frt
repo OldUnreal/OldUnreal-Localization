@@ -10,31 +10,31 @@ Description="Sortie tout droit des anciens tournois, voici une arène de combat 
 
 [Volume1]
 ; EN: LocationName="Lower Stream"
-LocationName="Cours d'eau inférieur"
+LocationName="Cours d'Eau Inférieur"
 
 [Volume2]
 ; EN: LocationName="Small Canyon"
-LocationName="Petit canyon"
+LocationName="Petit Canyon"
 
 [Volume3]
 ; EN: LocationName="Minigun Ruins"
-LocationName="Ruines de la Minigun"
+LocationName="Ruines Minigun"
 
 [Volume4]
 ; EN: LocationName="Bridge Area"
-LocationName="Zone du pont"
+LocationName="Zone Pont"
 
 [Volume5]
 ; EN: LocationName="Lower Courtyard"
-LocationName="Cour inférieure"
+LocationName="Cour Inférieure"
 
 [Volume6]
 ; EN: LocationName="Shock Rifle Lift"
-LocationName="Ascenseur du fusil à impulsion"
+LocationName="Ascenseur Fusil Shock"
 
 [Volume7]
 ; EN: LocationName="Albatross Statue"
-LocationName="Statue d'albatros"
+LocationName="Statue Albatros"
 
 [ZoneInfo0]
 ; EN: LocationName="Outside"
@@ -42,7 +42,7 @@ LocationName="Extérieur"
 
 [ZoneInfo1]
 ; EN: LocationName="Rocket Launcher Hall"
-LocationName="Salle des lance-roquettes"
+LocationName="Salle Lance-Roquettes"
 
 [ZoneInfo2]
 ; EN: LocationName="inside"

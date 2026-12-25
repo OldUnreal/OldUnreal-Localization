@@ -4,7 +4,7 @@ Preferences=(Caption="Direct3D",Parent="Rendering",Class=D3DDrv.D3DRenderDevice,
 
 [D3DRenderDevice]
 ; EN: ClassCaption="Direct3D"
-ClassCaption=""
+ClassCaption="Direct3D"
 ; EN: AskInstalled="Do you want to use Direct3D?"
-AskInstalled=""
+AskInstalled="Employer Direct3D ?"
 
