@@ -1,10 +1,11 @@
 ﻿[DefaultMapListLoader]
-; EN: UseMapListPropsDisplayText="Use MapLists"
-UseMapListPropsDisplayText="Utiliser les MapLists"
+; EN: UseMapListPropsDisplayText="Use Map Lists"
+UseMapListPropsDisplayText="Utiliser les Map Lists"
 ; EN: UserMapListPropDescription="If enabled, the map lists are used instead of showing all map names."
 UserMapListPropDescription="Si activé, les listes de cartes sont utilisées au lieu d'afficher tous les noms de cartes."
 
 [KickInfoPage]
+; EN: PingText="Ping"
 PingText="Ping"
 ; EN: ScoreText="Score"
 ScoreText="But"
@@ -18,18 +19,23 @@ KillsText="Tue"
 DeathsText="Des morts"
 ; EN: SuicidesText="Suicides"
 SuicidesText="Suicide"
-MultiKillsText="MultiKills"
+; EN: MultiKillsText="Multi Kills"
+MultiKillsText="Multi Kills"
+; EN: SpreesText="Sprees"
 SpreesText="Sprees"
 ; EN: ExitButton.Caption="Close"
 ExitButton.Caption="proche"
-; EN: PlayerNameLabel.Caption="PlayerName"
+; EN: PlayerNameLabel.Caption="Player Name"
 PlayerNameLabel.Caption="Nom de joueur"
 
 [KickVoteMultiColumnList]
+; EN: ColumnHeadings=("Player Name","Team","ID","Votes")
 ColumnHeadings=("Player Name","Team","ID","Votes")
+; EN: ColumnHeadingHints=("Player Name","Player's Team","Player's ID number","Number of kick votes registered against this player.")
 ColumnHeadingHints=("Player Name","Player's Team","Player's ID number","Number of kick votes registered against this player.")
 
 [KickVoteMultiColumnListBox]
+; EN: RCMenu.ContextItems=("Vote to Kick this Player","View Player Details","[Admin] Kick from Server","[Admin] Ban from Server")
 RCMenu.ContextItems=("Vote to Kick this Player","View Player Details","[Admin] Kick from Server","[Admin] Ban from Server")
 
 [KickVotingPage]
@@ -37,6 +43,7 @@ RCMenu.ContextItems=("Vote to Kick this Player","View Player Details","[Admin] K
 lmsgKickVotingDisabled="Désolé, le Kick Voting a été désactivé par l'administrateur du serveur."
 ; EN: WindowName="Kick Voting"
 WindowName="Vote de coup de pied"
+; EN: InfoButton.Caption="Info"
 InfoButton.Caption="Info"
 ; EN: KickButton.Caption="Kick"
 KickButton.Caption="Coup"
@@ -50,25 +57,28 @@ AuthorText="Auteur"
 PlayerText="joueurs"
 ; EN: lmsgLevelPreviewUnavailable="Level Preview Unavailable"
 lmsgLevelPreviewUnavailable="Aperçu du niveau non disponible"
-; EN: MapAuthorLabel.Caption="MapAuthor"
-MapAuthorLabel.Caption="CarteAuteur"
+; EN: MapAuthorLabel.Caption="Map Author"
+MapAuthorLabel.Caption="Carte Auteur"
 ; EN: MapPlayersLabel.Caption="Players"
 MapPlayersLabel.Caption="Joueurs"
 ; EN: NoPreview.Caption="No Preview Available"
 NoPreview.Caption="Aucun aperçu disponible"
 
 [MapVoteCountMultiColumnList]
-ColumnHeadings=("GameType","MapName","Votes")
+; EN: ColumnHeadings=("Game Type","Map Name","Votes")
+ColumnHeadings=("Game Type","Map Name","Votes")
+; EN: ColumnHeadingHints=("Game Type","Map Name","Number of votes registered for this map.")
 ColumnHeadingHints=("Game Type","Map Name","Number of votes registered for this map.")
 
 [MapVoteCountMultiColumnListBox]
+; EN: RCMenu.ContextItems=("Vote For This Map","View Screenshot and Description")
 RCMenu.ContextItems=("Vote for this Map","View Screenshot and Description")
 
 [MapVoteFooter]
 ; EN: AcceptButton.Caption="Accept"
 AcceptButton.Caption="J'accepte"
-; EN: AcceptButton.Hint="Click once you are satisfied with all settings and wish to offer no further modifications"
-AcceptButton.Hint="Cliquez une fois que vous êtes satisfait de tous les paramètres et que vous ne souhaitez plus proposer de modifications"
+; EN: AcceptButton.Hint="Click once you are satisfied with all settings and wish to offer no further modifications."
+AcceptButton.Hint="Cliquez une fois que vous êtes satisfait de tous les paramètres et que vous ne souhaitez plus proposer de modifications."
 ; EN: ChatEditbox.Caption="Say"
 ChatEditbox.Caption="Dire"
 ; EN: CloseButton.Caption="Close"
@@ -91,8 +101,8 @@ AcronymEditBox.Caption="Abréviation"
 AcronymEditBox.Hint="Une courte abréviation, une description ou un acronyme qui identifie la configuration du jeu. Celui-ci sera ajouté au nom de la carte dans les messages de vote."
 ; EN: DefaultCheckBox.Caption="Default"
 DefaultCheckBox.Caption="Défaut"
-; EN: DefaultCheckBox.Hint="The selected game configuration will be the default if all the players leave the server"
-DefaultCheckBox.Hint="La configuration de jeu sélectionnée sera la configuration par défaut si tous les joueurs quittent le serveur"
+; EN: DefaultCheckBox.Hint="The selected game configuration will be the default if all the players leave the server."
+DefaultCheckBox.Hint="La configuration de jeu sélectionnée sera la configuration par défaut si tous les joueurs quittent le serveur."
 ; EN: DeleteButton.Caption="Delete"
 DeleteButton.Caption="Effacer"
 ; EN: DeleteButton.Hint="Delete the selected game configuration."
@@ -121,7 +131,7 @@ ParameterEditBox.Hint="(Avancé) Liste des paramètres de jeu avec des valeurs. 
 PrefixEditBox.Caption="Préfixes de carte"
 ; EN: PrefixEditBox.Hint="List of map name prefixes. Separate each with commas."
 PrefixEditBox.Hint="Liste des préfixes de nom de carte. Séparez chacun par des virgules."
-; EN: SBList.Caption="GameTypes"
+; EN: SBList.Caption="Game Types"
 SBList.Caption="Types de jeu"
 ; EN: SBList2.Caption="Mutators"
 SBList2.Caption="Mutateurs"
@@ -143,10 +153,13 @@ MapListLoaderPrefixEditBox.Caption="Préfixes de carte"
 MapListLoaderPrefixEditBox.Hint="Liste des préfixes de nom de carte. Si plus d'un séparent chacun par des virgules."
 
 [MapVoteMultiColumnList]
+; EN: ColumnHeadings=("Map Name","Played","Seq")
 ColumnHeadings=("Map Name","Played","Seq")
+; EN: ColumnHeadingHints=("Map name.","Number of times the map has been played.","Sequence, the number of games that have been played since this map was last played.")
 ColumnHeadingHints=("Map Name","Number of times the map has been played.","Sequence, The number of games that have been played since this map was last played.")
 
 [MapVoteMultiColumnListBox]
+; EN: RCMenu.ContextItems=("Vote For This Map","View Screenshot and Description")
 RCMenu.ContextItems=("Vote for this Map","View Screenshot and Description")
 
 [MapVotingPage]
@@ -184,7 +197,7 @@ GameTypeCombo.Caption="Filtrer le type de jeu :"
 lmsgLoadingMatchProfile="Les paramètres de match sont en cours de chargement."
 ; EN: lmsgRestoringDefaultProfile="Restoring default server profile."
 lmsgRestoringDefaultProfile="Restauration du profil de serveur par défaut."
-; EN: lmsgDefaultNotAvailable="Default Profile Not available."
+; EN: lmsgDefaultNotAvailable="Default Profile Not Available."
 lmsgDefaultNotAvailable="Profil par défaut Non disponible."
 
 [MatchSetupLoginPage]
@@ -232,24 +245,24 @@ UserIDEditBox.Caption="Identifiant d'utilisateur"
 PanelCaption="Général"
 ; EN: CommandLineParamsBox.Caption="Additional Command Line Parameters"
 CommandLineParamsBox.Caption="Paramètres de ligne de commande supplémentaires"
-; EN: CommandLineParamsBox.Hint="Specify any additional command line parameters (optional)"
-CommandLineParamsBox.Hint="Spécifiez tous les paramètres de ligne de commande supplémentaires (facultatif)"
+; EN: CommandLineParamsBox.Hint="Specify any additional command line parameters (optional)."
+CommandLineParamsBox.Hint="Spécifiez tous les paramètres de ligne de commande supplémentaires (facultatif)."
 ; EN: DemoRecBox.Caption="Filename"
 DemoRecBox.Caption="Nom de fichier"
-; EN: DemoRecBox.Hint="Enter the name of the demo you'd like to record for this match"
-DemoRecBox.Hint="Entrez le nom de la démo que vous souhaitez enregistrer pour ce match"
+; EN: DemoRecBox.Hint="Enter the name of the demo you'd like to record for this match."
+DemoRecBox.Hint="Entrez le nom de la démo que vous souhaitez enregistrer pour ce match."
 ; EN: DemoRecCheckbox.Caption="Record Demo"
 DemoRecCheckbox.Caption="Enregistrer la démo"
-; EN: DemoRecCheckbox.Hint="Record a server-side demo of this match"
-DemoRecCheckbox.Hint="Enregistrez une démo côté serveur de ce match"
+; EN: DemoRecCheckbox.Hint="Record a server-side demo of this match."
+DemoRecCheckbox.Hint="Enregistrez une démo côté serveur de ce match."
 ; EN: GameTypeCombo.Caption="Game Type"
 GameTypeCombo.Caption="Type de jeu"
-; EN: GameTypeCombo.Hint="Select the gametype to use in the current match"
-GameTypeCombo.Hint="Sélectionnez le type de jeu à utiliser dans le match en cours"
+; EN: GameTypeCombo.Hint="Select the gametype to use in the current match."
+GameTypeCombo.Hint="Sélectionnez le type de jeu à utiliser dans le match en cours."
 ; EN: TournamentCheckbox.Caption="Tournament Mode"
 TournamentCheckbox.Caption="Le mode tournoi"
-; EN: TournamentCheckbox.Hint="All players must be connected to the server before the match can start"
-TournamentCheckbox.Hint="Tous les joueurs doivent être connectés au serveur avant que le match puisse commencer"
+; EN: TournamentCheckbox.Hint="All players must be connected to the server before the match can start."
+TournamentCheckbox.Hint="Tous les joueurs doivent être connectés au serveur avant que le match puisse commencer."
 
 [MatchSetupMaps]
 ; EN: PanelCaption="Maplist"
@@ -258,8 +271,8 @@ PanelCaption="Liste de cartes"
 ActiveBackground.Caption="Cartes actives"
 ; EN: AddAllButton.Caption="Add All"
 AddAllButton.Caption="Tout ajouter"
-; EN: AddAllButton.Hint="Add all maps to your map list"
-AddAllButton.Hint="Ajouter toutes les cartes à votre liste de cartes"
+; EN: AddAllButton.Hint="Add all maps to your map list."
+AddAllButton.Hint="Ajouter toutes les cartes à votre liste de cartes."
 ; EN: AddButton.Caption="Add"
 AddButton.Caption="Ajouter"
 ; EN: AddButton.Hint="Add the selected maps to your map list"
@@ -268,20 +281,20 @@ AddButton.Hint="Ajouter les cartes sélectionnées à votre liste de cartes"
 InactiveBackground.Caption="Cartes inactives"
 ; EN: MoveDownButton.Caption="Down"
 MoveDownButton.Caption="Vers le bas"
-; EN: MoveDownButton.Hint="Move this map lower down in the list"
-MoveDownButton.Hint="Déplacer cette carte plus bas dans la liste"
+; EN: MoveDownButton.Hint="Move this map lower down in the list."
+MoveDownButton.Hint="Déplacer cette carte plus bas dans la liste."
 ; EN: MoveUpButton.Caption="Up"
 MoveUpButton.Caption="En haut"
-; EN: MoveUpButton.Hint="Move this map higher up in the list"
-MoveUpButton.Hint="Déplacer cette carte plus haut dans la liste"
+; EN: MoveUpButton.Hint="Move this map higher up in the list."
+MoveUpButton.Hint="Déplacer cette carte plus haut dans la liste."
 ; EN: RemoveAllButton.Caption="Remove All"
 RemoveAllButton.Caption="Enlever tout"
 ; EN: RemoveAllButton.Hint="Remove all maps from your map list"
 RemoveAllButton.Hint="Supprimer toutes les cartes de votre liste de cartes"
 ; EN: RemoveButton.Caption="Remove"
 RemoveButton.Caption="Supprimer"
-; EN: RemoveButton.Hint="Remove the selected maps from your map list"
-RemoveButton.Hint="Supprimer les cartes sélectionnées de votre liste de cartes"
+; EN: RemoveButton.Hint="Remove the selected maps from your map list."
+RemoveButton.Hint="Supprimer les cartes sélectionnées de votre liste de cartes."
 
 [MatchSetupMutator]
 ; EN: PanelCaption="Mutators"
@@ -292,20 +305,20 @@ ActiveBackground.Caption="Mutateurs actifs"
 InactiveBackground.Caption="Mutateurs inactifs"
 ; EN: MutAddAllButton.Caption="Add All"
 MutAddAllButton.Caption="Tout ajouter"
-; EN: MutAddAllButton.Hint="Add all mutators to the list"
-MutAddAllButton.Hint="Ajouter tous les mutateurs à la liste"
+; EN: MutAddAllButton.Hint="Add all mutators to the list."
+MutAddAllButton.Hint="Ajouter tous les mutateurs à la liste."
 ; EN: MutAddButton.Caption="Add"
 MutAddButton.Caption="Ajouter"
-; EN: MutAddButton.Hint="Add the selected mutators to the list"
-MutAddButton.Hint="Ajouter les mutateurs sélectionnés à la liste"
+; EN: MutAddButton.Hint="Add the selected mutators to the list."
+MutAddButton.Hint="Ajouter les mutateurs sélectionnés à la liste."
 ; EN: MutRemoveAllButton.Caption="Remove All"
 MutRemoveAllButton.Caption="Enlever tout"
-; EN: MutRemoveAllButton.Hint="Remove all mutators from the list"
-MutRemoveAllButton.Hint="Supprimer tous les mutateurs de la liste"
+; EN: MutRemoveAllButton.Hint="Remove all mutators from the list."
+MutRemoveAllButton.Hint="Supprimer tous les mutateurs de la liste."
 ; EN: MutRemoveButton.Caption="Remove"
 MutRemoveButton.Caption="Supprimer"
-; EN: MutRemoveButton.Hint="Remove the selected mutators from the list"
-MutRemoveButton.Hint="Supprimer les mutateurs sélectionnés de la liste"
+; EN: MutRemoveButton.Hint="Remove the selected mutators from the list."
+MutRemoveButton.Hint="Supprimer les mutateurs sélectionnés de la liste."
 
 [MatchSetupRules]
 ; EN: PanelCaption="Rules"
@@ -316,8 +329,8 @@ ColumnHeadings=("-","-")
 ColumnHeadingHints=(,)
 
 [VotingReplicationInfo]
-; EN: lmsgSavedAsDefaultSuccess="Profile was saved as default successfully"
-lmsgSavedAsDefaultSuccess="Le profil a été enregistré par défaut avec succès"
+; EN: lmsgSavedAsDefaultSuccess="Profile was saved as default successfully."
+lmsgSavedAsDefaultSuccess="Le profil a été enregistré par défaut avec succès."
 ; EN: lmsgNotAllAccepted="You have Accepted the current settings, Waiting for other users to accept."
 lmsgNotAllAccepted="Vous avez accepté les paramètres actuels, en attente de l'acceptation des autres utilisateurs."
 
@@ -332,7 +345,7 @@ lmsgKickVote="%playername1% a voté contre %playername2%"
 lmsgAnonymousKickVote="Un vote de kick a été placé contre %playername%"
 ; EN: lmsgKickVoteAdmin="%playername% attempted to submit a kick vote against the server administrator !"
 lmsgKickVoteAdmin="%playername% a tenté de soumettre un vote contre l'administrateur du serveur !"
-; EN: lmsgMapWon="%mapname% has won !"
+; EN: lmsgMapWon="%mapname% has won!"
 lmsgMapWon="%mapname% a gagné !"
 ; EN: lmsgMidGameVote="Mid-Game Map Voting has been initiated !!!!"
 lmsgMidGameVote="Le vote par carte en milieu de partie a été lancé !!!!"
@@ -406,15 +419,15 @@ PropDescription[12]="Le pourcentage de joueurs qui doivent voter contre un joueu
 PropDescription[13]="Si activé, les joueurs peuvent placer des votes Kick sans que personne ne sache qui a voté."
 ; EN: PropDescription[14]="Enables match setup on the server - valid admin username & password is required in order to use this feature"
 PropDescription[14]="Permet la configuration des correspondances sur le serveur - un nom d'utilisateur et un mot de passe d'administrateur valides sont requis pour utiliser cette fonctionnalité"
-; EN: PropDescription[15]="Opens the map voting game configuration screen"
-PropDescription[15]="Ouvre l'écran de configuration du jeu de vote par carte"
-; EN: PropDescription[16]="Opens the map voting list configuration screen"
-PropDescription[16]="Ouvre l'écran de configuration de la liste de vote de la carte"
+; EN: PropDescription[15]="Opens the map voting game configuration screen."
+PropDescription[15]="Ouvre l'écran de configuration du jeu de vote par carte."
+; EN: PropDescription[16]="Opens the map voting list configuration screen."
+PropDescription[16]="Ouvre l'écran de configuration de la liste de vote de la carte."
 ; EN: lmsgAdminMapChange="Admin has forced map switch to %mapname%"
 lmsgAdminMapChange="L'administrateur a forcé le changement de carte vers %mapname%"
-; EN: lmsgGameConfigColumnTitle[0]="GameType"
+; EN: lmsgGameConfigColumnTitle[0]="Game Type"
 lmsgGameConfigColumnTitle[0]="Type de jeu"
-; EN: lmsgGameConfigColumnTitle[1]="MapPrefixes"
+; EN: lmsgGameConfigColumnTitle[1]="Map Prefixes"
 lmsgGameConfigColumnTitle[1]="Préfixes de carte"
 ; EN: lmsgGameConfigColumnTitle[2]="Abbreviation"
 lmsgGameConfigColumnTitle[2]="Abréviation"
@@ -422,5 +435,6 @@ lmsgGameConfigColumnTitle[2]="Abréviation"
 lmsgGameConfigColumnTitle[3]="Nom"
 ; EN: lmsgGameConfigColumnTitle[4]="Mutators"
 lmsgGameConfigColumnTitle[4]="Mutateurs"
+; EN: lmsgGameConfigColumnTitle[5]="Options"
 lmsgGameConfigColumnTitle[5]="Options"
 

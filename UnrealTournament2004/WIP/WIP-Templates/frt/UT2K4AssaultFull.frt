@@ -11,14 +11,16 @@ VehiclePositionString="équipage d'une tourelle de liaison"
 VehicleNameString="Tourelle de liaison"
 
 [ASVehicle_SpaceFighter_Human]
-; EN: VehiclePositionString="in a spacefighter"
-VehiclePositionString="dans un chasseur spatial"
+; EN: VehiclePositionString="in a Human Spacefighter"
+VehiclePositionString="dans un Chasseur Spatial Humain"
 ; EN: VehicleNameString="Human Spacefighter"
-VehicleNameString="Chasseur spatial humain"
+VehicleNameString="Chasseur Spatial Humain"
 
 [ASVehicle_SpaceFighter_Skaarj]
+; EN: VehiclePositionString="in a Skaarj Spacefighter"
+VehiclePositionString="dans un Chasseur Spatial Skaarj"
 ; EN: VehicleNameString="Skaarj Spacefighter"
-VehicleNameString="Chasseur spatial Skaarj"
+VehicleNameString="Chasseur Spatial Skaarj"
 
 [DamTypeBallTurretPlasma]
 ; EN: DeathString="%o was served an extra helping of %k's plasma."
@@ -29,12 +31,12 @@ FemaleSuicide="%o s'est frite avec sa propre explosion de plasma."
 MaleSuicide="%o s'est frit avec sa propre explosion de plasma."
 
 [DamTypeIonCannonBlast]
-; EN: DeathString="%o was OBLITERATED by %k"
-DeathString="%o a été OBLITÉRÉ par %k"
-; EN: FemaleSuicide="%o was OBLITERATED"
-FemaleSuicide="%o a été OBLITÉRÉ"
-; EN: MaleSuicide="%o was OBLITERATED"
-MaleSuicide="%o a été OBLITÉRÉ"
+; EN: DeathString="%o was OBLITERATED by %k!"
+DeathString="%o a été OBLITÉRÉ par %k!"
+; EN: FemaleSuicide="%o was OBLITERATED!"
+FemaleSuicide="%o a été OBLITÉRÉ!"
+; EN: MaleSuicide="%o was OBLITERATED!"
+MaleSuicide="%o a été OBLITÉRÉ!"
 
 [DamTypeLinkTurretBeam]
 ; EN: DeathString="%o was carved up by %k's green shaft."

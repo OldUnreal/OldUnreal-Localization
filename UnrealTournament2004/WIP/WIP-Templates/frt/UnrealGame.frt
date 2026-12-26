@@ -27,6 +27,7 @@ ActionString="Changer l'équipe d'objectif du jeu"
 TargetMessage="Pass entrant"
 
 [CTFGame]
+; EN: CTFHints=("You can use %BASEPATH 0% to see the path to the Red Team base and %BASEPATH 1% to see the path to the Blue Team base.","Firing the translocator sends out your translocator beacon.  Pressing %FIRE% again returns the beacon, while pressing %A:TFIRE% teleports you instantly to the beacon's location (if you fit).","Using the translocator to teleport while carrying the flag will cause you to drop the flag.","Pressing %SWITCHWEAPON 10% after tossing the Translocator allows you to view from its internal camera.","Pressing %FIRE% while your %ALTFIRE% is still held down after teleporting with the translocator will switch you back to your previous weapon.")
 CTFHints=("You can use %BASEPATH 0% to see the path to the Red Team base and %BASEPATH 1% to see the path to the Blue Team base.","Firing the translocator sends out your translocator beacon.  Pressing %FIRE% again returns the beacon, while pressing %A:TFIRE% teleports you instantly to the beacon's location (if you fit).","Using the translocator to teleport while carrying the flag will cause you to drop the flag.","Pressing %SWITCHWEAPON 10% after tossing the Translocator allows you to view from its internal camera.","Pressing %FIRE% while your %ALTFIRE% is still held down after teleporting with the translocator will switch you back to your previous weapon.")
 ; EN: Description="Your team must score flag captures by taking the enemy flag from the enemy base and returning it to their own flag.  If the flag carrier is killed, the flag drops to the ground for anyone to pick up.  If your team's flag is taken, it must be returned (by touching it after it is dropped) before your team can score a flag capture."
 Description="Votre équipe doit marquer des captures de drapeau en prenant le drapeau ennemi de la base ennemie et en le renvoyant dans son propre drapeau. Si le porte-drapeau est tué, le drapeau tombe au sol pour que quiconque puisse le ramasser. Si le drapeau de votre équipe est pris, il doit être rendu (en le touchant après qu'il soit tombé) avant que votre équipe puisse marquer une capture de drapeau."
@@ -59,6 +60,8 @@ HasBlue="a pris le drapeau bleu !"
 ; EN: HasRed="took the red flag!"
 HasRed="a pris le drapeau rouge !"
 
+; N_K: BEWARE WHEN MODIFYING THIS SECTION. This only accepts "package.class" keys. Make sure you enter the right ones.
+; At any doubt, ask in the forums or Discord.
 [CinematicHud]
 FontArrayNames[0]="UT2003Fonts.jFontLarge1024x768"
 FontArrayNames[1]="UT2003Fonts.jFontLarge800x600"
@@ -120,12 +123,12 @@ GoalsScored="Buts marqués :"
 HatTrick="Tour de chapeau!"
 ; EN: KillString[0]="Double Kill!"
 KillString[0]="Double Tuer !"
-; EN: KillString[1]="MultiKill!"
-KillString[1]="MultiKill !"
-; EN: KillString[2]="MegaKill!"
-KillString[2]="MegaKill !"
-; EN: KillString[3]="UltraKill!"
-KillString[3]="UltraKill !"
+; EN: KillString[1]="Multi Kill!"
+KillString[1]="Multi Kill !"
+; EN: KillString[2]="Mega Kill!"
+KillString[2]="Mega Kill !"
+; EN: KillString[3]="Ultra Kill!"
+KillString[3]="Ultra Kill !"
 ; EN: KillString[4]="MONSTER KILL!"
 KillString[4]="TUER MONSTRE !"
 ; EN: KillString[5]="LUDICROUS KILL!"
@@ -140,6 +143,7 @@ ComboNames[0]="La vitesse"
 ComboNames[1]="Fou furieux"
 ; EN: ComboNames[2]="Defensive"
 ComboNames[2]="Défensive"
+; EN: ComboNames[3]="Invisible"
 ComboNames[3]="Invisible"
 ; EN: ComboNames[4]="Other"
 ComboNames[4]="Autre"
@@ -229,6 +233,7 @@ DMPropDescText[12]="Spécifie le nombre maximum de vies qu'un joueur peut avoir 
 DMPropDescText[13]="À distance, les joueurs ont une lueur colorée d'équipe."
 ; EN: YouDestroyed="You destroyed a"
 YouDestroyed="Vous avez détruit un"
+; EN: DMHints=("Every weapon has two firing modes, a regular fire mode when you press %FIRE% and an alternate fire mode when you press %ALTFIRE%.","Press jump again at the peak of a jump to get an extra boost.","Pressing a movement key twice in rapid succession will make your character dodge in that direction.","You can also dodge off walls while in the air.","You can change weapons by pressing the associated weapon number, or scroll through your weapons using %NEXTWEAPON% and %PREVWEAPON%.","The shock combo is a powerful explosion created with a shock rifle by shooting a shock ball with a shock beam.","When loading up rockets using the rocket launcher alt fire, press the regular fire button before releasing the rockets to fire them in a tight spiral.","You can toggle the scoreboard display on or off at any time by pressing %SHOWSCORES%.","You receive adrenaline for killing enemies and other accomplishments.  Once your adrenaline reaches 100, you can start an adrenaline combo by using the correct movement key combination.","%SHOWSTATS% will bring up a personal stats display.","You can shoot down enemy Redeemer missiles with a well placed shot.","Press %TALK% and type your message to send text messages to other players.","You can play taunts or other voice messages through the voice menu by pressing %SPEECHMENUTOGGLE%.","While crouching (by holding down %DUCK%), you cannot fall off a ledge.")
 DMHints=("Every weapon has two firing modes, a regular fire mode when you press %FIRE% and an alternate fire mode when you press %ALTFIRE%.","Press jump again at the peak of a jump to get an extra boost.","Pressing a movement key twice in rapid succession will make your character dodge in that direction.","You can also dodge off walls while in the air.","You can change weapons by pressing the associated weapon number, or scroll through your weapons using %NEXTWEAPON% and %PREVWEAPON%.","The shock combo is a powerful explosion created with a shock rifle by shooting a shock ball with a shock beam.","When loading up rockets using the rocket launcher alt fire, press the regular fire button before releasing the rockets to fire them in a tight spiral.","You can toggle the scoreboard display on or off at any time by pressing %SHOWSCORES%.","You receive adrenaline for killing enemies and other accomplishments.  Once your adrenaline reaches 100, you can start an adrenaline combo by using the correct movement key combination.","%SHOWSTATS% will bring up a personal stats display.","You can shoot down enemy Redeemer missiles with a well placed shot.","Press %TALK% and type your message to send text messages to other players.","You can play taunts or other voice messages through the voice menu by pressing %SPEECHMENUTOGGLE%.","While crouching (by holding down %DUCK%), you cannot fall off a ledge.")
 ; EN: Description="Free-for-all kill or be killed.  The player with the most frags wins."
 Description="Tuer ou être tué pour tous. Le joueur avec le plus de frags gagne."
@@ -344,10 +349,10 @@ FriendlyName="Vitesse de jeu"
 Description="Modifiez la vitesse du jeu."
 
 [MutLowGrav]
-; EN: FriendlyName="LowGrav"
-FriendlyName="Faible Grav"
-; EN: Description="Low gravity."
-Description="Faible gravité."
+; EN: FriendlyName="Low Gravity"
+FriendlyName="Gravité réduite"
+; EN: Description="Reduces overall gravity of the match."
+Description="Réduit la gravité globale de la partie."
 
 [MutMovementModifier]
 ; EN: FriendlyName="Air Control"
@@ -364,6 +369,7 @@ ObjectiveDescription="Touchez Objectif pour le désactiver."
 Objective_Info_Attacker="objectif tactile"
 
 [SexyFemaleAnnouncer]
+; EN: AnnouncerName="Sexy"
 AnnouncerName="Sexy"
 
 [SquadAI]
@@ -421,18 +427,21 @@ TGPropDescText[0]="Les bots rejoindront ou changeront d'équipe pour s'assurer q
 TGPropDescText[1]="Les joueurs sont obligés de rejoindre la plus petite équipe lorsqu'ils entrent."
 ; EN: TGPropDescText[2]="Specifies how much damage players from the same team can do to each other."
 TGPropDescText[2]="Spécifie les dégâts que les joueurs d'une même équipe peuvent s'infliger."
-; EN: TGPropDescText[3]="Determines whether members of opposing teams are allowed to join the same private chat room"
-TGPropDescText[3]="Détermine si les membres des équipes adverses sont autorisés à rejoindre la même salle de discussion privée"
+; EN: TGPropDescText[3]="Determines whether members of opposing teams are allowed to join the same private chat room."
+TGPropDescText[3]="Détermine si les membres des équipes adverses sont autorisés à rejoindre la même salle de discussion privée."
 ; EN: TGPropDescText[4]="Maximum number of players on each team"
 TGPropDescText[4]="Nombre maximum de joueurs dans chaque équipe"
+; EN: TGHints=("If you miss a player's chat message, you can use %INGAMECHAT% to display a box of all chat messages you have received.","Use the link gun alt fire beam to link up with link gun carrying teammates.  While linked, the teammate will receive a significant power boost to their link gun.","You can toss your current weapon for a teammate by pressing %THROWWEAPON%.","Teammates who have a link gun equipped will have a green team beacon above their heads instead of the standard yellow beacon.","Press %VOICETALK% to voice chat with your team.","Press %TEAMTALK% and type your message to send text messages to other team members.","The text-to-speech feature that makes the game read text messages aloud can be enabled in the audio settings menu.")
 TGHints=("If you miss a player's chat message, you can use %INGAMECHAT% to display a box of all chat messages you have received.","Use the link gun alt fire beam to link up with link gun carrying teammates.  While linked, the teammate will receive a significant power boost to their link gun.","You can toss your current weapon for a teammate by pressing %THROWWEAPON%.","Teammates who have a link gun equipped will have a green team beacon above their heads instead of the standard yellow beacon.","Press %VOICETALK% to voice chat with your team.","Press %TEAMTALK% and type your message to send text messages to other team members.","The text-to-speech feature that makes the game read text messages aloud can be enabled in the audio settings menu.")
 ; EN: Description="Two teams duke it out in a quest for battlefield supremacy.  The team with the most total frags wins."
 Description="Deux équipes s'affrontent dans une quête de suprématie sur le champ de bataille. L'équipe avec le plus grand nombre de frags gagne."
 
 [TeamVoiceReplicationInfo]
+; EN: PublicChannelNames=("Public","Local","Team")
 PublicChannelNames=("Public","Local","Team")
 
 [TimerMessage]
+; EN: CountDownTrailer="..."
 CountDownTrailer="..."
 
 [TriggeredObjective]
@@ -442,8 +451,8 @@ ObjectiveName="Objectif déclenché"
 ObjectiveDescription="Déclenchez l'objectif pour le désactiver."
 ; EN: Objective_Info_Attacker="Trigger Objective"
 Objective_Info_Attacker="Objectif déclencheur"
-; EN: Objective_Info_Defender="Defend Trigger Objective"
-Objective_Info_Defender="Défendre l'objectif déclencheur"
+; EN: Objective_Info_Defender="Prevent the Triggering of the Objective"
+Objective_Info_Defender="Empêcher le déclenchement de l’objectif"
 
 [UTClassicAnnouncer]
 ; EN: AnnouncerName="Classic UT"
@@ -464,8 +473,8 @@ MPGIPropDescText[0]="Les bots remplissent le serveur si nécessaire pour s'assur
 MPGIPropDescText[1]="Combien de temps attendre après la fin du match avant de passer à la carte suivante."
 ; EN: MPGIPropDescText[2]="Specify how the number of bots in the match is determined."
 MPGIPropDescText[2]="Spécifiez comment le nombre de bots dans le match est déterminé."
-; EN: MPGIPropDescText[3]="Controls whether clients are allowed to create and join individual private chat rooms on this server"
-MPGIPropDescText[3]="Contrôle si les clients sont autorisés à créer et à rejoindre des salons de discussion privés individuels sur ce serveur"
+; EN: MPGIPropDescText[3]="Controls whether clients are allowed to create and join individual private chat rooms on this server."
+MPGIPropDescText[3]="Contrôle si les clients sont autorisés à créer et à rejoindre des salons de discussion privés individuels sur ce serveur."
 ; EN: BotModeText="0;Specify Number;1;Use Map Defaults;2;Use Bot Roster"
 BotModeText="0;Spécifier le numéro;1;Utiliser les valeurs par défaut de la carte;2;Utiliser la liste de robots"
 ; EN: SPBotText="Number Of Bots"
@@ -486,8 +495,12 @@ BotOptions[2]="Utiliser la liste des bots"
 BotOptions[3]="Joueurs contre Bots"
 
 [UseObjective]
+; EN: ObjectiveName="Use Objective"
+ObjectiveName="Objectif d'utilisation"
 ; EN: ObjectiveDescription="Reach Objective and Use it to disable it."
 ObjectiveDescription="Atteignez l'objectif et utilisez-le pour le désactiver."
 ; EN: Objective_Info_Attacker="Use Objective"
 Objective_Info_Attacker="Utiliser l'objectif"
+; EN: Objective_Info_Defender="Prevent Usage of the Objective"
+Objective_Info_Defender="Empêcher l'utilisation de l'objectif"
 

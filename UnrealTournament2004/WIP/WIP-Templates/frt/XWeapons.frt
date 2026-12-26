@@ -3,18 +3,31 @@
 ;Object=(Class=Class,MetaClass=Engine.Mutator,Name=XWeapons.MutArena,Description="Remplacez les armes et les munitions sur la carte.")
 ; EN: ;Object=(Class=Class,MetaClass=Engine.Mutator,Name=XWeapons.MutNoSuperWeapon,Description="No Redeemer or Ion Cannon in map.")
 ;Object=(Class=Class,MetaClass=Engine.Mutator,Name=XWeapons.MutNoSuperWeapon,Description="Pas de Rédempteur ni de canon à ions sur la carte.")
+; EN: ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.AssaultRifle,Description="Inexpensive and easily produced, the AR770 provides a lightweight 5.56mm combat solution that is most effective against unarmored foes. With low-to-moderate armor penetration capabilities, this rifle is best suited to a role as a light support weapon. The optional M355 Grenade Launcher provides the punch that makes this weapon effective against heavily armored enemies.")
 ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.AssaultRifle,Description="Inexpensive and easily produced, the AR770 provides a lightweight 5.56mm combat solution that is most effective against unarmored foes. With low-to-moderate armor penetration capabilities, this rifle is best suited to a role as a light support weapon. The optional M355 Grenade Launcher provides the punch that makes this weapon effective against heavily armored enemies.")
+; EN: ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.BallLauncher,Description="")
 ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.BallLauncher,Description="")
-;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.BioRifle,Description="The GES BioRifle continues to be one of the most controversial weapons in the Tournament. Loved by some, loathed by others, the BioRifle has long been the subject of debate over its usefulness. Some Tournament purists argue that it is the equivalent of a cowardly minefield. Others argue that it enhances the tactical capabilities of defensive combatants. Despite the debate, the weapon provides rapid-fire wide-area coverage in primary firing mode, and a single-fire variable payload secondary firing mode. In layman's terms, this equates to being able to pepper an area with small globs of Biosludge, or launch one large glob at the target.")
-;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.FlakCannon,Description="Trident Defensive Technologies Series 7 Flechette Cannon has been taken to the next step in evolution with the production of the Mk3 "Negotiator." The ionized flechettes are capable of delivering second and third-degree burns to organic tissue, cauterizing the wound instantly. Payload delivery is achieved via one of two methods: ionized flechettes launched in a spread pattern directly from the barrel; or via fragmentation grenades that explode on impact, radiating flechettes in all directions.")
+; EN: ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.BioRifle,Description="The GES BioRifle continues to be one of the most controversial weapons in the Tournament. Loved by some, loathed by others, the Bio Rifle has long been the subject of debate over its usefulness. Some Tournament purists argue that it is the equivalent of a cowardly minefield. Others argue that it enhances the tactical capabilities of defensive combatants. Despite the debate, the weapon provides rapid-fire wide-area coverage in primary firing mode, and a single-fire variable payload secondary firing mode. In layman's terms, this equates to being able to pepper an area with small globs of Biosludge, or launch one large glob at the target.")
+;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.BioRifle,Description="The GES BioRifle continues to be one of the most controversial weapons in the Tournament. Loved by some, loathed by others, the Bio Rifle has long been the subject of debate over its usefulness. Some Tournament purists argue that it is the equivalent of a cowardly minefield. Others argue that it enhances the tactical capabilities of defensive combatants. Despite the debate, the weapon provides rapid-fire wide-area coverage in primary firing mode, and a single-fire variable payload secondary firing mode. In layman's terms, this equates to being able to pepper an area with small globs of Biosludge, or launch one large glob at the target.")
+; EN: ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.FlakCannon,Description="Trident Defensive Technologies Series 7 Flechette Cannon has been taken to the next step in evolution with the production of the Mk3 "Negotiator". The ionized flechettes are capable of delivering second and third-degree burns to organic tissue, cauterizing the wound instantly. Payload delivery is achieved via one of two methods: ionized flechettes launched in a spread pattern directly from the barrel; or via fragmentation grenades that explode on impact, radiating flechettes in all directions.")
+;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.FlakCannon,Description="Trident Defensive Technologies Series 7 Flechette Cannon has been taken to the next step in evolution with the production of the Mk3 "Negotiator". The ionized flechettes are capable of delivering second and third-degree burns to organic tissue, cauterizing the wound instantly. Payload delivery is achieved via one of two methods: ionized flechettes launched in a spread pattern directly from the barrel; or via fragmentation grenades that explode on impact, radiating flechettes in all directions.")
+; EN: ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.LinkGun,Description="Riordan Dynamic Weapon Systems combines the best of weapon design in the Advanced Plasma Rifle v23, commonly known as the Link Gun. While the primary firing mode of the Link remains the same as its plasma-firing predecessor, the secondary cutting torch has been replaced with a switchable energy matrix. Upon contacting a teammate, it converts to a harmless carrier stream, offloading energy from the onboard cells to boost the output of any targeted player also using the Link. It should be noted that while players are boosting a teammate, they are unable to defend themselves from attack.")
 ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.LinkGun,Description="Riordan Dynamic Weapon Systems combines the best of weapon design in the Advanced Plasma Rifle v23, commonly known as the Link Gun. While the primary firing mode of the Link remains the same as its plasma-firing predecessor, the secondary cutting torch has been replaced with a switchable energy matrix. Upon contacting a teammate, it converts to a harmless carrier stream, offloading energy from the onboard cells to boost the output of any targeted player also using the Link. It should be noted that while players are boosting a teammate, they are unable to defend themselves from attack.")
+; EN: ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.Minigun,Description="The Schultz-Metzger T23-A 23mm rotary cannon is capable of firing both high-velocity caseless ammunition and cased rounds. With an unloaded weight of only 8 kilograms, the T23 is portable and maneuverable, easily worn across the back when employing the optional carrying strap. The T23-A is the rotary cannon of choice for the discerning soldier.")
 ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.Minigun,Description="The Schultz-Metzger T23-A 23mm rotary cannon is capable of firing both high-velocity caseless ammunition and cased rounds. With an unloaded weight of only 8 kilograms, the T23 is portable and maneuverable, easily worn across the back when employing the optional carrying strap. The T23-A is the rotary cannon of choice for the discerning soldier.")
+; EN: ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.Painter,Description="The Ion Painter seems innocuous enough at first glance, emitting a harmless low-power laser beam when the primary firing mode is engaged. Several seconds later a multi-gigawatt orbital ion cannon fires on the target, neutralizing any combatants in the vicinity. The Ion Painter is a remote targeting device used to orient and fire the VAPOR Ion Cannon. The Ion Painter offers increased targeting accuracy via its telescopic sight, easily activated by the secondary fire mode of the weapon. Once the Ion Painter has been used to designate a target it is highly recommended that the user put considerable distance between themselves and the weapon's area of effect.")
 ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.Painter,Description="The Ion Painter seems innocuous enough at first glance, emitting a harmless low-power laser beam when the primary firing mode is engaged. Several seconds later a multi-gigawatt orbital ion cannon fires on the target, neutralizing any combatants in the vicinity. The Ion Painter is a remote targeting device used to orient and fire the VAPOR Ion Cannon. The Ion Painter offers increased targeting accuracy via its telescopic sight, easily activated by the secondary fire mode of the weapon. Once the Ion Painter has been used to designate a target it is highly recommended that the user put considerable distance between themselves and the weapon's area of effect.")
+; EN: ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.Redeemer,Description="The first time you witness this miniature nuclear device in action, you'll agree it is the most powerful weapon in the Tournament. Launch a slow-moving but utterly devastating missile with the primary fire; but make sure you're out of the Redeemer's impressive blast radius before it impacts. The secondary fire allows you to guide the nuke yourself with a rocket's-eye view. Keep in mind, however, that you are vulnerable to attack when steering the Redeemer's projectile. Due to the extreme bulkiness of its ammo, the Redeemer is exhausted after a single shot.")
 ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.Redeemer,Description="The first time you witness this miniature nuclear device in action, you'll agree it is the most powerful weapon in the Tournament. Launch a slow-moving but utterly devastating missile with the primary fire; but make sure you're out of the Redeemer's impressive blast radius before it impacts. The secondary fire allows you to guide the nuke yourself with a rocket's-eye view. Keep in mind, however, that you are vulnerable to attack when steering the Redeemer's projectile. Due to the extreme bulkiness of its ammo, the Redeemer is exhausted after a single shot.")
+; EN: ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.RocketLauncher,Description="The Trident Tri-barrel Rocket Launcher is extremely popular among competitors who enjoy more bang for their buck. The rotating rearloading barrel design allows for both single- and multi-warhead launches, letting you place up to three dumbfire rockets on target. The warheads are designed to deliver maximum concussive force to the target and surrounding area upon detonation.")
 ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.RocketLauncher,Description="The Trident Tri-barrel Rocket Launcher is extremely popular among competitors who enjoy more bang for their buck. The rotating rearloading barrel design allows for both single- and multi-warhead launches, letting you place up to three dumbfire rockets on target. The warheads are designed to deliver maximum concussive force to the target and surrounding area upon detonation.")
+; EN: ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.ShieldGun,Description="The Kemphler DD280 Riot Control Device has the ability to resist and reflect incoming projectiles and energy beams. The plasma wave inflicts massive damage, rupturing tissue, pulverizing organs, and flooding the bloodstream with dangerous gas bubbles. This weapon may be intended for combat at close range, but when wielded properly should be considered as dangerous as any other armament in your arsenal.")
 ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.ShieldGun,Description="The Kemphler DD280 Riot Control Device has the ability to resist and reflect incoming projectiles and energy beams. The plasma wave inflicts massive damage, rupturing tissue, pulverizing organs, and flooding the bloodstream with dangerous gas bubbles. This weapon may be intended for combat at close range, but when wielded properly should be considered as dangerous as any other armament in your arsenal.")
+; EN: ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.ShockRifle,Description="The ASMD Shock Rifle has changed little since its incorporation into the Tournaments. The ASMD sports two firing modes capable of acting in concert to neutralize opponents in a devastating shockwave. This combination attack is achieved when the weapon operator utilizes the secondary fire mode to deliver a charge of seeded plasma to the target. Once the slow-moving plasma charge is within range of the target, the weapon operator may fire the photon beam into the plasma core, releasing the explosive energy of the anti-photons contained within the plasma's EM field.")
 ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.ShockRifle,Description="The ASMD Shock Rifle has changed little since its incorporation into the Tournaments. The ASMD sports two firing modes capable of acting in concert to neutralize opponents in a devastating shockwave. This combination attack is achieved when the weapon operator utilizes the secondary fire mode to deliver a charge of seeded plasma to the target. Once the slow-moving plasma charge is within range of the target, the weapon operator may fire the photon beam into the plasma core, releasing the explosive energy of the anti-photons contained within the plasma's EM field.")
-;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.SniperRifle,Description="The Lightning Gun is a high-power energy rifle capable of ablating even the heaviest carapace armor. Acquisition of a target at long range requires a steady hand, but the anti-jitter effect of the optical system reduces the weapon's learning curve significantly. Once the target has been acquired, the operator depresses the trigger, painting a proton patch' on the target. Milliseconds later the rifle emits a high voltage arc of electricity, which seeks out the charge differential and annihilates the target.")
+; EN: ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.SniperRifle,Description="The Lightning Gun is a high-power energy rifle capable of ablating even the heaviest carapace armor. Acquisition of a target at long range requires a steady hand, but the anti-jitter effect of the optical system reduces the weapon's learning curve significantly. Once the target has been acquired, the operator depresses the trigger, painting a proton 'patch' on the target. Milliseconds later the rifle emits a high voltage arc of electricity, which seeks out the charge differential and annihilates the target.")
+;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.SniperRifle,Description="The Lightning Gun is a high-power energy rifle capable of ablating even the heaviest carapace armor. Acquisition of a target at long range requires a steady hand, but the anti-jitter effect of the optical system reduces the weapon's learning curve significantly. Once the target has been acquired, the operator depresses the trigger, painting a proton 'patch' on the target. Milliseconds later the rifle emits a high voltage arc of electricity, which seeks out the charge differential and annihilates the target.")
+; EN: ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.TransLauncher,Description="The Translocator was originally designed by Liandri Corporation's R&D sector to facilitate the rapid recall of miners during tunnel collapses. However, rapid deresolution and reconstitution can have several unwelcome effects, including increases in aggression and paranoia. In order to prolong the careers of today's contenders, limits have been placed on Translocator use in the lower-ranked leagues. The latest iteration of the Translocator features a remotely operated camera, exceptionally useful when scouting out areas of contention. It should be noted that while viewing the camera's surveillance output, the user is effectively blind to their immediate surroundings.")
 ;Object=(Class=Class,MetaClass=Engine.Weapon,Name=XWeapons.TransLauncher,Description="The Translocator was originally designed by Liandri Corporation's R&D sector to facilitate the rapid recall of miners during tunnel collapses. However, rapid deresolution and reconstitution can have several unwelcome effects, including increases in aggression and paranoia. In order to prolong the careers of today's contenders, limits have been placed on Translocator use in the lower-ranked leagues. The latest iteration of the Translocator features a remotely operated camera, exceptionally useful when scouting out areas of contention. It should be noted that while viewing the camera's surveillance output, the user is effectively blind to their immediate surroundings.")
 
 [AssaultAmmo]
@@ -36,7 +49,7 @@ ItemName="Fusil d'assaut"
 PickupMessage="Vous avez le fusil d'assaut."
 
 [BallAmmo]
-; EN: ItemName="BallAmmo"
+; EN: ItemName="Ball Ammo"
 ItemName="Balle Munitions"
 
 [BallLauncher]
@@ -44,6 +57,7 @@ ItemName="Balle Munitions"
 ItemName="Lanceur de balle"
 
 [BioAmmo]
+; EN: ItemName="Bio-Rifle Goop"
 ItemName="Bio-Rifle Goop"
 
 [BioAmmoPickup]
@@ -51,7 +65,7 @@ ItemName="Bio-Rifle Goop"
 PickupMessage="Vous avez ramassé des munitions Bio-Rifle"
 
 [BioRifle]
-; EN: Description="The GES BioRifle continues to be one of the most controversial weapons in the Tournament. Loved by some, loathed by others, the BioRifle has long been the subject of debate over its usefulness.||Some Tournament purists argue that it is the equivalent of a cowardly minefield. Others argue that it enhances the tactical capabilities of defensive combatants.|Despite the debate, the weapon provides rapid-fire wide-area coverage in primary firing mode, and a single-fire variable payload secondary firing mode. In layman's terms, this equates to being able to pepper an area with small globs of Biosludge, or launch one large glob at the target."
+; EN: Description="The GES BioRifle continues to be one of the most controversial weapons in the Tournament. Loved by some, loathed by others, the Bio Rifle has long been the subject of debate over its usefulness.||Some Tournament purists argue that it is the equivalent of a cowardly minefield. Others argue that it enhances the tactical capabilities of defensive combatants.|Despite the debate, the weapon provides rapid-fire wide-area coverage in primary firing mode, and a single-fire variable payload secondary firing mode. In layman's terms, this equates to being able to pepper an area with small globs of Biosludge, or launch one large glob at the target."
 Description="Le GES BioRifle continue d'être l'une des armes les plus controversées du tournoi. Aimé par certains, détesté par d'autres, le BioRifle a longtemps fait l'objet d'un débat sur son utilité.||Certains puristes du tournoi soutiennent qu'il s'agit de l'équivalent d'un lâche champ de mines. D'autres soutiennent qu'elle améliore les capacités tactiques des combattants défensifs.|Malgré le débat, l'arme offre une couverture étendue à tir rapide en mode de tir principal et un mode de tir secondaire à charge utile variable à tir unique. En termes simples, cela équivaut à pouvoir saupoudrer une zone de petites boules de bioboue ou à lancer une grande boule sur la cible."
 ; EN: ItemName="Bio-Rifle"
 ItemName="Bio-fusil"
@@ -61,7 +75,7 @@ ItemName="Bio-fusil"
 PickupMessage="Vous avez le Bio-Rifle"
 
 [DamTypeAssaultBullet]
-; EN: DeathString="%o was ventilated by %k's assault rifle."
+; EN: DeathString="%o was ventilated by %k's Assault Rifle."
 DeathString="%o a été ventilé par le fusil d'assaut de %k."
 ; EN: FemaleSuicide="%o assaulted herself."
 FemaleSuicide="%o s'est agressée."
@@ -77,7 +91,7 @@ FemaleSuicide="%o a sauté sur sa propre grenade."
 MaleSuicide="%o a sauté sur sa propre grenade."
 
 [DamTypeBioGlob]
-; EN: DeathString="%o was slimed by %k's bio-rifle."
+; EN: DeathString="%o was slimed by %k's Bio Rifle."
 DeathString="%o a été miné par le bio-fusil de %k."
 ; EN: FemaleSuicide="%o was slimed by her own goop."
 FemaleSuicide="%o a été miné par son propre goop."
@@ -85,7 +99,7 @@ FemaleSuicide="%o a été miné par son propre goop."
 MaleSuicide="%o a été miné par son propre goop."
 
 [DamTypeFlakChunk]
-; EN: DeathString="%o was shredded by %k's flak cannon."
+; EN: DeathString="%o was shredded by %k's Flak Cannon."
 DeathString="%o a été déchiqueté par le canon antiaérien de %k."
 ; EN: FemaleSuicide="%o was perforated by her own flak."
 FemaleSuicide="%o a été perforé par sa propre flak."
@@ -103,10 +117,10 @@ MaleSuicide="%o s'est fait exploser avec un obus anti-aérien."
 [DamTypeIonBlast]
 ; EN: DeathString="%o was OBLITERATED by %k!"
 DeathString="%o a été OBLITÉRÉ par %k !"
-; EN: FemaleSuicide="%o was OBLITERATED"
-FemaleSuicide="%o a été OBLITÉRÉ"
-; EN: MaleSuicide="%o was OBLITERATED"
-MaleSuicide="%o a été OBLITÉRÉ"
+; EN: FemaleSuicide="%o was OBLITERATED!"
+FemaleSuicide="%o a été OBLITÉRÉ !"
+; EN: MaleSuicide="%o was OBLITERATED!"
+MaleSuicide="%o a été OBLITÉRÉ !"
 
 [DamTypeLinkPlasma]
 ; EN: DeathString="%o was served an extra helping of %k's plasma."
@@ -125,12 +139,12 @@ FemaleSuicide="%o s'est foutue."
 MaleSuicide="%o s'est foutu."
 
 [DamTypeMinigunBullet]
-; EN: DeathString="%o was mowed down by %k's minigun."
-DeathString="%o a été fauché par le minigun de %k."
-; EN: FemaleSuicide="%o turned the minigun on herself."
-FemaleSuicide="%o a tourné le minigun sur elle-même."
-; EN: MaleSuicide="%o turned the minigun on himself."
-MaleSuicide="%o a retourné le minigun sur lui-même."
+; EN: DeathString="%o was mowed down by %k's Minigun."
+DeathString="%o a été fauché par le Minigun de %k."
+; EN: FemaleSuicide="%o turned the Minigun on herself."
+FemaleSuicide="%o a tourné le Minigun sur elle-même."
+; EN: MaleSuicide="%o turned the Minigun on himself."
+MaleSuicide="%o a retourné le Minigun sur lui-même."
 
 [DamTypeRedeemer]
 ; EN: DeathString="%o was PULVERIZED by %k!"
@@ -149,7 +163,7 @@ FemaleSuicide="%o a tiré sa roquette prématurément."
 MaleSuicide="%o a tiré sa roquette prématurément."
 
 [DamTypeShieldImpact]
-; EN: DeathString="%o was pulverized by %k's shield gun."
+; EN: DeathString="%o was pulverized by %k's Shield Gun."
 DeathString="%o a été pulvérisé par le pistolet à bouclier de %k."
 ; EN: FemaleSuicide="%o threw her weight around once too often."
 FemaleSuicide="%o a jeté son poids une fois de trop."
@@ -157,31 +171,31 @@ FemaleSuicide="%o a jeté son poids une fois de trop."
 MaleSuicide="%o a jeté son poids une fois de trop."
 
 [DamTypeShockBall]
-; EN: DeathString="%o was wasted by %k's shock core."
+; EN: DeathString="%o was wasted by %k's Shock Core."
 DeathString="%o a été gaspillé par le noyau de choc de %k."
-; EN: FemaleSuicide="%o snuffed herself with the shock core."
+; EN: FemaleSuicide="%o snuffed herself with the Shock Core."
 FemaleSuicide="%o s'est sniffée avec le noyau de choc."
-; EN: MaleSuicide="%o snuffed himself with the shock core."
+; EN: MaleSuicide="%o snuffed himself with the Shock Core."
 MaleSuicide="%o s'est sniffé avec le noyau de choc."
 
 [DamTypeShockBeam]
-; EN: DeathString="%o was fatally enlightened by %k's shock beam."
+; EN: DeathString="%o was fatally enlightened by %k's Shock Beam."
 DeathString="%o a été fatalement illuminé par le rayon de choc de %k."
-; EN: FemaleSuicide="%o somehow managed to shoot herself with the shock rifle."
+; EN: FemaleSuicide="%o somehow managed to shoot herself with the Shock Rifle."
 FemaleSuicide="%o a réussi à se tirer une balle avec le fusil à choc."
-; EN: MaleSuicide="%o somehow managed to shoot himself with the shock rifle."
+; EN: MaleSuicide="%o somehow managed to shoot himself with the Shock Rifle."
 MaleSuicide="%o a réussi à se tirer une balle avec le fusil à choc."
 
 [DamTypeShockCombo]
-; EN: DeathString="%o couldn't avoid the blast from %k's shock combo."
+; EN: DeathString="%o couldn't avoid the blast from %k's Shock Combo."
 DeathString="%o n'a pas pu éviter l'explosion du combo de choc de %k."
-; EN: FemaleSuicide="%o made a tactical error with her shock combo."
+; EN: FemaleSuicide="%o made a tactical error with her Shock Combo."
 FemaleSuicide="%o a fait une erreur tactique avec son combo de choc."
-; EN: MaleSuicide="%o made a tactical error with his shock combo."
+; EN: MaleSuicide="%o made a tactical error with his Shock Combo."
 MaleSuicide="%o a fait une erreur tactique avec son combo de choc."
 
 [DamTypeSniperHeadShot]
-; EN: DeathString="%o's cranium was made extra crispy by %k's lightning gun."
+; EN: DeathString="%o's cranium was made extra crispy by %k's Lightning Gun."
 DeathString="Le crâne de %o a été rendu encore plus croustillant par le pistolet éclair de %k."
 ; EN: FemaleSuicide="%o violated the laws of space-time and sniped herself."
 FemaleSuicide="%o a violé les lois de l'espace-temps et s'est snipé."
@@ -223,6 +237,7 @@ ItemName="Canon anti-aérien"
 PickupMessage="Vous avez le Flak Cannon."
 
 [GrenadeAmmo]
+; EN: ItemName="Grenades"
 ItemName="Grenades"
 
 [LinkAmmo]
@@ -230,7 +245,7 @@ ItemName="Grenades"
 ItemName="Lien Munitions"
 
 [LinkAmmoPickup]
-; EN: PickupMessage="You picked up link charges."
+; EN: PickupMessage="You picked up Link Charges."
 PickupMessage="Vous avez récupéré des frais de liaison."
 
 [LinkGun]
@@ -246,6 +261,7 @@ PickupMessage="Vous avez le Link Gun."
 [Minigun]
 ; EN: Description="The Schultz-Metzger T23-A 23mm rotary cannon is capable of firing both high-velocity caseless ammunition and cased rounds. With an unloaded weight of only 8 kilograms, the T23 is portable and maneuverable, easily worn across the back when employing the optional carrying strap.|The T23-A is the rotary cannon of choice for the discerning soldier."
 Description="Le canon rotatif Schultz-Metzger T23-A de 23 mm est capable de tirer à la fois des munitions sans douille à grande vitesse et des cartouches. Avec un poids à vide de seulement 8 kilogrammes, le T23 est portable et maniable, se porte facilement sur le dos lors de l'utilisation de la sangle de transport en option.|Le T23-A est le canon rotatif de choix pour le soldat averti."
+; EN: ItemName="Minigun"
 ItemName="Minigun"
 
 [MinigunAmmo]
@@ -305,7 +321,7 @@ PickupMessage="Vous avez le Rédempteur."
 ItemName="Fusées"
 
 [RocketAmmoPickup]
-; EN: PickupMessage="You picked up a rocket pack."
+; EN: PickupMessage="You picked up a Rocket Pack."
 PickupMessage="Vous avez ramassé un pack de fusées."
 
 [RocketLauncher]
@@ -319,7 +335,7 @@ ItemName="Lance-roquettes"
 PickupMessage="Vous avez le lance-roquettes."
 
 [ShieldAmmo]
-; EN: ItemName="Shield"
+; EN: ItemName="Shield Ammo"
 ItemName="Protéger"
 
 [ShieldGun]
@@ -355,7 +371,7 @@ PickupMessage="Vous avez le fusil de choc."
 ItemName="Frais de foudre"
 
 [SniperAmmoPickup]
-; EN: PickupMessage="You picked up lightning ammo."
+; EN: PickupMessage="You picked up Lightning Ammo."
 PickupMessage="Vous avez ramassé des munitions éclair."
 
 [SniperRifle]
@@ -377,7 +393,8 @@ ItemName="Fusil super choc"
 PickupMessage="Vous avez le Super Shock Rifle."
 
 [TransAmmo]
-ItemName="TransLauncher"
+; EN: ItemName="Translocator"
+ItemName="Translocator"
 
 [Translauncher]
 ; EN: Description="The Translocator was originally designed by Liandri Corporation's R&D sector to facilitate the rapid recall of miners during tunnel collapses. However, rapid deresolution and reconstitution can have several unwelcome effects, including increases in aggression and paranoia.||In order to prolong the careers of today's contenders, limits have been placed on Translocator use in the lower-ranked leagues. The latest iteration of the Translocator features a remotely operated camera, exceptionally useful when scouting out areas of contention.|It should be noted that while viewing the camera's surveillance output, the user is effectively blind to their immediate surroundings."

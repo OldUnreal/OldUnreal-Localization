@@ -56,6 +56,7 @@ ChallengeDescription="Défiez une équipe ennemie pour un pour leurs coéquipier
 GameName="Match de championnat"
 
 [CLOnslaught]
+; EN: EntryLabels=("Hit & Run","Roadkill","Drive-by shooting","Road warrior","Core meltdown","Vehicle slaughter")
 EntryLabels=("Hit & Run","Roadkill","Drive-by shooting","Road warrior","Core meltdown","Vehicle slaughter")
 
 [ChallengeGame]
@@ -79,9 +80,11 @@ TeamName="Match de championnat"
 ExecMessage="Fou furieux!"
 
 [ComboDefensive]
+; EN: ExecMessage="Booster!"
 ExecMessage="Booster!"
 
 [ComboInvis]
+; EN: ExecMessage="Invisible!"
 ExecMessage="Invisible!"
 
 [ComboSpeed]
@@ -121,9 +124,11 @@ MaleSuicide="%o a été OBLITÉRÉ"
 ZoomDisplayText="Autoriser le zoom"
 ; EN: ZoomDescText="Instagib rifles have sniper scopes."
 ZoomDescText="Les fusils Instagib ont des lunettes de sniper."
+; EN: GameName="Instagib CTF"
 GameName="Instagib CTF"
 
 [IonCannonKillWarning]
+; EN: CountDownTrailer="..."
 CountDownTrailer="..."
 ; EN: WarningString="You have been targeted by an orbital Ion Satellite!"
 WarningString="Vous avez été ciblé par un satellite orbital ionique !"
@@ -249,6 +254,7 @@ KillString[2]="Méga Tuer !!"
 KillString[3]="ULTRA TUER !!"
 ; EN: KillString[4]="M O N S T E R  K I L L !!!"
 KillString[4]="M O N S T E R K I L L !!!"
+; EN: KillString[5]="L U D I C R O U S !!!"
 KillString[5]="L U D I C R O U S !!!"
 ; EN: KillString[6]="H O L Y  S H I T !"
 KillString[6]="H O L Y S H I T !"
@@ -268,6 +274,7 @@ BoostDisplayText="Autoriser le boost des coéquipiers"
 TranslocDescText="Les joueurs obtiennent un Translocator dans leur inventaire."
 ; EN: BoostDescText="Teammates get a big boost when shot by the instagib rifle."
 BoostDescText="Les coéquipiers reçoivent un gros coup de pouce lorsqu'ils tirent avec le fusil instagib."
+; EN: FriendlyName="InstaGib"
 FriendlyName="InstaGib"
 ; EN: Description="Instant-kill combat with modified Shock Rifles."
 Description="Combattez instantanément avec des fusils à choc modifiés."
@@ -279,7 +286,8 @@ FriendlyName="Pas d'adrénaline"
 Description="Les capteurs d'adrénaline sont supprimés de la carte."
 
 [MutQuadJump]
-FriendlyName="QuadJump"
+; EN: FriendlyName="Quad Jump"
+FriendlyName="Quad Jump"
 ; EN: Description="When double jump just isn't enough."
 Description="Quand le double saut ne suffit plus."
 
@@ -308,11 +316,13 @@ FriendlyName="URécompense de dégâts"
 Description="Toute mise sous tension UDamage restante est jetée par les joueurs lorsqu'ils sont fragmentés."
 
 [MutVampire]
+; EN: FriendlyName="Vampire"
 FriendlyName="Vampire"
 ; EN: Description="Damaging your opponents will heal you."
 Description="Endommager vos adversaires vous guérira."
 
 [MutZoomInstagib]
+; EN: FriendlyName="Zoom InstaGib"
 FriendlyName="Zoom InstaGib"
 ; EN: Description="Instant-kill combat with modified Shock Rifles with sniper zooms."
 Description="Combattez instantanément avec des fusils à choc modifiés avec des zooms de tireur d'élite."
@@ -360,32 +370,32 @@ VoicePackName="Nuit des hommes"
 [PhantomBloodReavers]
 ; EN: TeamDescription="An organization of mercenaries and ex-military specialists, the Blood Reavers are interested in fame and fortune. They seek to win the Tournament for the prize that victory offers: nearly limitless wealth and power."
 TeamDescription="Une organisation de mercenaires et d'anciens spécialistes militaires, les Blood Reavers s'intéressent à la gloire et à la fortune. Ils cherchent à remporter le tournoi pour le prix offert par la victoire : une richesse et un pouvoir presque illimités."
-; EN: TeamName="Blood Reavers"
-TeamName="Saccageurs de sang"
+; N_K: Proper name, don't translate.
+TeamName="Blood Reavers"
 
 [PhantomDarkPhalanx]
 ; EN: TeamDescription="The Dark Phalanx are an honorable collection of military specialists. All have proven themselves in the Human/Skaarj war and now seek glory in the ranks of the Tournament."
 TeamDescription="Les Dark Phalanx sont une honorable collection de spécialistes militaires. Tous ont fait leurs preuves dans la guerre Humain/Skaarj et cherchent maintenant la gloire dans les rangs du Tournoi."
-; EN: TeamName="Dark Phalanx"
-TeamName="Phalange sombre"
+; N_K: Proper name, don't translate.
+TeamName="Dark Phalanx"
 
 [PhantomEpic]
 ; EN: TeamDescription="Founded in 1991, Epic has long been a pioneer of cool PC games, new business models, and boundary-defining game technologies. Epic was founded by Tim Sweeney (Jill of the Jungle, Unreal), and joined shortly after by Mark Rein (VP of Marketing), James Schmalz (Epic Pinball, Extreme Pinball, Unreal), and Cliff Bleszinski (Jazz Jackrabbit, Unreal)."
 TeamDescription="Fondé en 1991, Epic est depuis longtemps un pionnier des jeux PC sympas, des nouveaux modèles commerciaux et des technologies de jeu qui définissent les limites. Epic a été fondé par Tim Sweeney (Jill of the Jungle, Unreal) et rejoint peu de temps après par Mark Rein (VP of Marketing), James Schmalz (Epic Pinball, Extreme Pinball, Unreal) et Cliff Bleszinski (Jazz Jackrabbit, Unreal)."
-; EN: TeamName="Epic Games, Inc."
-TeamName="Jeux épiques, Inc."
+; N_K: Proper name, don't translate.
+TeamName="Epic Games, Inc."
 
 [PhantomNecrisBlackLegion]
 ; EN: TeamDescription="This powerful team of Necris Phayder assassins seeks to dominate the Tournament."
 TeamDescription="Cette puissante équipe d'assassins de Necris Phayder cherche à dominer le tournoi."
-; EN: TeamName="Necris Black Legion"
-TeamName="Légion noire de Necris"
+; N_K: Proper name, don't translate.
+TeamName="Necris Black Legion"
 
 [PhantomRawSteel]
 ; EN: TeamDescription="Only men are allowed in the fighting force known as 'Raw Steel.' An amalgamation of human muscle and polyfoam metals, 'Raw Steel' upholds strength and power over all other virtues."
 TeamDescription="Seuls les hommes sont autorisés dans la force de combat connue sous le nom de « Raw Steel ». Un amalgame de muscles humains et de métaux polyfoam, 'Raw Steel' maintient la force et le pouvoir sur toutes les autres vertus."
-; EN: TeamName="Raw Steel"
-TeamName="Acier brut"
+; N_K: Proper name, don't translate.
+TeamName="Raw Steel"
 
 [RobotVoice]
 ; EN: TauntString[21]="Die Human"
@@ -414,6 +424,7 @@ TauntString[31]="Votre programmation est inférieure"
 OtherString[32]="Réacheminement des systèmes critiques"
 ; EN: OtherString[33]="You Adapt Well"
 OtherString[33]="Vous vous adaptez bien"
+; EN: VoicePackName="Robot"
 VoicePackName="Robot"
 
 [SPECIES_Alien]
@@ -425,9 +436,11 @@ TauntAnimNames[8]="remuer la queue"
 TauntAnimNames[9]="Contrôle des armes à feu"
 ; EN: TauntAnimNames[10]="Dismissal"
 TauntAnimNames[10]="Congédiement"
+; EN: TauntAnimNames[11]="360"
 TauntAnimNames[11]="360"
 
 [SPECIES_Bot]
+; EN: SpeciesName="Robot"
 SpeciesName="Robot"
 ; EN: TauntAnimNames[8]="Want some?"
 TauntAnimNames[8]="Vous en voulez ?"
@@ -478,6 +491,7 @@ TauntAnimNames[8]="Inactif"
 [SpeciesType]
 ; EN: SpeciesName="Human"
 SpeciesName="Humain"
+; EN: TauntAnimNames[0]="Point"
 TauntAnimNames[0]="Point"
 ; EN: TauntAnimNames[1]="Beckon"
 TauntAnimNames[1]="Faire signe"
@@ -491,6 +505,7 @@ TauntAnimNames[4]="Poussée pelvienne"
 TauntAnimNames[5]="cul claque"
 ; EN: TauntAnimNames[6]="Throat Cut"
 TauntAnimNames[6]="Coupe de gorge"
+; EN: TauntAnimNames[7]="Unique"
 TauntAnimNames[7]="Unique"
 ; EN: TauntAnimNames[8]="Team Taunt"
 TauntAnimNames[8]="Provocation d'équipe"
@@ -498,131 +513,136 @@ TauntAnimNames[8]="Provocation d'équipe"
 TauntAnimNames[9]="Équipe inactive"
 
 [TeamApocalypse]
-; EN: TeamName="Apocalypse"
-TeamName="apocalypse"
+; N_K: Proper name, don't translate.
+TeamName="Apocalypse"
 
 [TeamBlackLegion]
-; EN: TeamName="BlackLegion"
-TeamName="Légion Noire"
+; N_K: Proper name, don't translate.
+TeamName="Black Legion"
 
 [TeamBloodFists]
-; EN: TeamName="BloodFists"
-TeamName="Poings de sang"
+; N_K: Proper name, don't translate.
+TeamName="Blood Fists"
 
 [TeamBoneCrushers]
-; EN: TeamName="BoneCrushers"
-TeamName="Broyeurs d'Os"
+; N_K: Proper name, don't translate.
+TeamName="Bone Crushers"
 
 [TeamColdSteel]
-; EN: TeamName="ColdSteel"
-TeamName="Acier froid"
+; N_K: Proper name, don't translate.
+TeamName="Cold Steel"
 
 [TeamCorrupt]
 ; EN: TeamDescription="Xan Kriegor was long regarded as invincible, until Malcolm defeated him in the fourth officially recognized Tournament finals.  After a long hiatus, he has returned to lead the Liandri team, The Corrupt, back to the championship.  Xan is sitting out the early rounds, which he perceives as beneath his attention."
 TeamDescription="Xan Kriegor a longtemps été considéré comme invincible, jusqu'à ce que Malcolm le batte lors de la quatrième finale du tournoi officiellement reconnu. Après une longue interruption, il est de retour pour diriger l'équipe Liandri, The Corrupt, au championnat. Xan est assis hors des premiers tours, ce qu'il perçoit comme sous son attention."
-; EN: TeamName="The Corrupt"
-TeamName="Le corrompu"
+; N_K: Proper name, don't translate.
+TeamName="The Corrupt"
 
 [TeamCrusaders]
-; EN: TeamName="Crusaders"
-TeamName="Croisés"
+; N_K: Proper name, don't translate.
+TeamName="Crusaders"
 
 [TeamDragonBreath]
-; EN: TeamName="DragonBreath"
-TeamName="Souffle du dragon"
+; N_K: Proper name, don't translate.
+TeamName="Dragon Breath"
 
 [TeamFirestorm]
-; EN: TeamName="Firestorm"
-TeamName="Tempête de feu"
+; N_K: Proper name, don't translate.
+TeamName="Fire Storm"
 
 [TeamGoliath]
 ; EN: TeamDescription="With the success of Gorge's Juggernauts in last year's tournament, Axon Research Corporation is now sponsoring Goliath in hopes of producing an all Juggernaut finals."
 TeamDescription="Avec le succès des Gorge's Juggernauts lors du tournoi de l'année dernière, Axon Research Corporation parraine maintenant Goliath dans l'espoir de produire une finale entièrement Juggernaut."
+; N_K: Proper name, don't translate.
 TeamName="Goliath"
 
 [TeamHellions]
 ; EN: TeamDescription="Once feared and reviled throughout human space as pirates and renegades, the Hellions seek to gain respectability as a mercenary outfit.  They've entered the tournament to demonstrate their capabilities to potential customers."
 TeamDescription="Autrefois craints et vilipendés dans tout l'espace humain en tant que pirates et renégats, les Hellions cherchent à gagner la respectabilité en tant que tenue de mercenaire. Ils sont entrés dans le tournoi pour démontrer leurs capacités à des clients potentiels."
+; N_K: Proper name, don't translate.
 TeamName="Hellions"
 
 [TeamIronGuard]
-TeamName="IronGuard"
+; N_K: Proper name, don't translate.
+TeamName="Iron Guard"
 
 [TeamIronSkull]
 ; EN: TeamDescription="This year, the Skaarj Empire is represented by the Iron Skull clan, who seek to regain honor after long being held responsible for the loss of the Skaarj Mothership during the Human/Skaarj wars."
 TeamDescription="Cette année, l'Empire Skaarj est représenté par le clan Iron Skull, qui cherche à regagner l'honneur après avoir été longtemps tenu responsable de la perte du vaisseau mère Skaarj pendant les guerres Human/Skaarj."
-; EN: TeamName="Iron Skull Skaarj"
-TeamName="Crâne de fer Skaarj"
+; N_K: Proper name, don't translate.
+TeamName="Iron Skull Skaarj"
 
 [TeamJuggernauts]
 ; EN: TeamDescription="Gorge is determined to prove that his one year reign as Tournament Champion is no fluke, and he has re-assembled the Juggernaut team he led to the championship.  Axon Research Corporation has made armor and bio-genetic upgrades to the Juggernauts design for this year's tournament."
 TeamDescription="Gorge est déterminé à prouver que son règne d'un an en tant que champion du tournoi n'est pas un hasard, et il a reconstitué l'équipe Juggernaut qu'il a dirigée vers le championnat. Axon Research Corporation a apporté des améliorations à l'armure et à la biogénétique du design des Juggernauts pour le tournoi de cette année."
-; EN: TeamName="Juggernauts"
-TeamName="les mastodontes"
+; N_K: Proper name, don't translate.
+TeamName="Juggernauts"
 
 [TeamNewBlacklegion]
 ; EN: TeamDescription="The Black Legion is made up of the hideously deformed subjects of weaponized genetic mutation tests.  This year, they have a new leader, Abaddon, the current pinnacle of achievement of this line of experiments."
 TeamDescription="La Black Legion est composée de sujets affreusement déformés de tests de mutation génétique armés. Cette année, ils ont un nouveau leader, Abaddon, le summum actuel de la réussite de cette ligne d'expériences."
-; EN: TeamName="Black Legion"
-TeamName="Légion noire"
+; N_K: Proper name, don't translate.
+TeamName="Black Legion"
 
 [TeamNewBloodfist]
 ; EN: TeamDescription="The only team in the Tournament acknowledged to be entirely cybernetic, Blood Fist warriors have their programming upgraded each year, and have become more and more lethal."
 TeamDescription="Seule équipe du Tournoi reconnue comme étant entièrement cybernétique, les guerriers Blood Fist voient leur programmation mise à jour chaque année et sont devenus de plus en plus meurtriers."
-; EN: TeamName="Blood Fist"
-TeamName="Poing de sang"
+; N_K: Proper name, don't translate.
+TeamName="Blood Fist"
 
 [TeamNewFirestorm]
 ; EN: TeamDescription="The Mokara are respected and feared as warriors. The Mokara's elite fighting unit, Fire Storm, sends a team of their best soldiers to the Tournament each year."
 TeamDescription="Les Mokara sont respectés et craints en tant que guerriers. L'unité de combat d'élite de Mokara, Fire Storm, envoie chaque année une équipe de ses meilleurs soldats au tournoi."
-; EN: TeamName="Firestorm"
-TeamName="Tempête de feu"
+; N_K: Proper name, don't translate.
+TeamName="Fire Storm"
 
 [TeamNewIronGuard]
 ; EN: TeamDescription="Brock and Lauren joined forces with Malcolm during his reign as tournament champion. Infighting and recrimination over their stunning defeat in last year's Tournament led to the dissolution of that team. Now, Brock and Lauren have returned leading their old team, the Iron Guard."
 TeamDescription="Brock et Lauren ont uni leurs forces avec Malcolm pendant son règne en tant que champion du tournoi. Les querelles internes et les récriminations suite à leur défaite fulgurante lors du tournoi de l'année dernière ont conduit à la dissolution de cette équipe. Maintenant, Brock et Lauren sont de retour à la tête de leur ancienne équipe, l'Iron Guard."
-; EN: TeamName="Iron Guard"
-TeamName="Garde de fer"
+; N_K: Proper name, don't translate.
+TeamName="Iron Guard"
 
 [TeamNewSunblade]
 ; EN: TeamDescription="Sun Blade is comprised of former Temple Guardians and veterans of the Desert Legion. They see victory in the Tournament as their only hope for burial and eternal life in the Valley of Kings on Luxor IV."
 TeamDescription="Sun Blade est composé d'anciens gardiens du temple et de vétérans de la Légion du désert. Ils voient la victoire dans le Tournoi comme leur seul espoir d'enterrement et de vie éternelle dans la Vallée des Rois sur Louxor IV."
-; EN: TeamName="Sun Blade"
-TeamName="Lame solaire"
+; N_K: Proper name, don't translate.
+TeamName="Sun Blade"
 
 [TeamNewSuperNova]
 ; EN: TeamDescription="Super Nova, a team of mercenaries from the Seventh Mercenary Fleet, has entered the Tournament to pay off their debts to the Izanagi Corporation."
 TeamDescription="Super Nova, une équipe de mercenaires de la septième flotte de mercenaires, est entrée dans le tournoi pour rembourser ses dettes envers la société Izanagi."
+; N_K: Proper name, don't translate.
 TeamName="Super Nova"
 
 [TeamNightstalkers]
-; EN: TeamName="Nightstalkers"
-TeamName="Traqueurs de nuit"
+; N_K: Proper name, don't translate.
+TeamName="Night Stalkers"
 
 [TeamPainMachine]
-; EN: TeamName="PainMachine"
-TeamName="DouleurMachine"
+; N_K: Proper name, don't translate.
+TeamName="Pain Machine"
 
 [TeamSunBlades]
-; EN: TeamName="SunBlades"
-TeamName="Lames de soleil"
+; N_K: Proper name, don't translate.
+TeamName="Sun Blades"
 
 [TeamSupernova]
-TeamName="Supernova"
+; N_K: Proper name, don't translate.
+TeamName="Super Nova"
 
 [TeamThundercrash]
 ; EN: TeamDescription="Following his well publicized break-up with long-time teammates Brock and Lauren, Malcolm has returned to lead his old team, Thunder Crash.  Malcolm is currently rehabilitating an injury sustained in last year's championship match, but he is expected to be healthy in time for the Tournament Finals."
 TeamDescription="Après sa rupture très médiatisée avec ses coéquipiers de longue date Brock et Lauren, Malcolm est revenu pour diriger son ancienne équipe, Thunder Crash. Malcolm se remet actuellement d'une blessure subie lors du match de championnat de l'année dernière, mais il devrait être en bonne santé à temps pour la finale du tournoi."
-; EN: TeamName="Thunder Crash"
-TeamName="Coup de tonnerre"
+; N_K: Proper name, don't translate.
+TeamName="Thunder Crash"
 
 [TeamVenom]
-; EN: TeamName="Venom"
-TeamName="Venin"
+; N_K: Proper name, don't translate.
+TeamName="Venom"
 
 [TeamWarCry]
-; EN: TeamName="WarCry"
-TeamName="Cri de guerre"
+; N_K: Proper name, don't translate.
+TeamName="War Cry"
 
 [UT2003LadderInfo]
 ; EN: CHAMP1.MenuName="Tournament Semi-Final"
@@ -713,12 +733,13 @@ ObjectiveName="Apparition de bombe"
 [xBombingRun]
 ; EN: BRPropText="Delay ball contact"
 BRPropText="Retarder le contact avec la balle"
-; EN: BRPropText2="BallLauncher drains Translocator"
-BRPropText2="BallLauncher draine Translocator"
+; EN: BRPropText2="Ball Launcher drains Translocator"
+BRPropText2="Ball Launcher draine Translocator"
 ; EN: BRDescText="If checked, a player must wait a few seconds after throwing the ball before picking it up again."
 BRDescText="Si coché, un joueur doit attendre quelques secondes après avoir lancé le ballon avant de le reprendre."
 ; EN: BRDescText2="If checked, a player must wait a few seconds after throwing the ball before being able to translocate (or until someone else catches or picks up the ball)."
 BRDescText2="Si coché, un joueur doit attendre quelques secondes après avoir lancé le ballon avant de pouvoir effectuer une translocation (ou jusqu'à ce que quelqu'un d'autre attrape ou ramasse le ballon)."
+; EN: BRHints=("You can use %BASEPATH 0% to see the path to the Red Team base and %BASEPATH 1% to see the path to the Blue Team base.","Firing the translocator sends out your translocator beacon.  Pressing %FIRE% again returns the beacon, while pressing %A:TFIRE% teleports you instantly to the beacon's location (if you fit).","While carrying the ball, you can target teammates by pressing %ALTFIRE%.  Pressing %FIRE% will pass the ball to the targeted teammate.","Pressing %SWITCHWEAPON 10% after tossing the Translocator allows you to view from its internal camera.","Pressing %FIRE% while your %ALTFIRE% is still held down after teleporting with the translocator will switch you back to your previous weapon.")
 BRHints=("You can use %BASEPATH 0% to see the path to the Red Team base and %BASEPATH 1% to see the path to the Blue Team base.","Firing the translocator sends out your translocator beacon.  Pressing %FIRE% again returns the beacon, while pressing %A:TFIRE% teleports you instantly to the beacon's location (if you fit).","While carrying the ball, you can target teammates by pressing %ALTFIRE%.  Pressing %FIRE% will pass the ball to the targeted teammate.","Pressing %SWITCHWEAPON 10% after tossing the Translocator allows you to view from its internal camera.","Pressing %FIRE% while your %ALTFIRE% is still held down after teleporting with the translocator will switch you back to your previous weapon.")
 ; EN: GameName="Bombing Run"
 GameName="Bombardement"
@@ -751,11 +772,14 @@ EnemyControlsBothPointsString="L'ennemi contrôle les deux points !"
 
 [xDomPointA]
 ; EN: PointName="A"
-PointName="UNE"
+PointName="A"
+; EN: ObjectiveName="Point A"
 ObjectiveName="Point A"
 
 [xDomPointB]
+; EN: PointName="B"
 PointName="B"
+; EN: ObjectiveName="Point B"
 ObjectiveName="Point B"
 
 [xDoubleDom]
@@ -805,6 +829,7 @@ AccuracyString="Précision:"
 AggressivenessString="Agression:"
 
 [xVehicleCTFGame]
+; EN: VCTFHints=("You can't carry the flag in a Manta or a Raptor.")
 VCTFHints=("You can't carry the flag in a Manta or a Raptor.")
 ; EN: GameName="Vehicle CTF"
 GameName="Véhicule CTF"
@@ -814,14 +839,17 @@ Description="Comme le traditionnel Capture The Flag, en ajoutant uniquement des 
 [xVictimMessage]
 ; EN: YouWereKilledBy="You were killed by"
 YouWereKilledBy="Vous avez été tué par"
+; EN: KilledByTrailer="!"
 KilledByTrailer="!"
 
 [xVoicePack]
+; EN: AckString[0]="Affirmative"
 AckString[0]="Affirmative"
 ; EN: AckString[1]="Got It"
 AckString[1]="J'ai compris"
 ; EN: AckString[2]="I'm On It"
 AckString[2]="Je suis dessus"
+; EN: AckString[3]="Roger"
 AckString[3]="Roger"
 ; EN: FFireString[0]="I'm On Your Team!"
 FFireString[0]="Je suis dans votre équipe !"
@@ -835,6 +863,7 @@ FFireAbbrev[1]="Votre équipe, idiot !"
 TauntString[0]="Et reste en bas"
 ; EN: TauntString[1]="Anyone Else Want Some?"
 TauntString[1]="Quelqu'un d'autre en veut ?"
+; EN: TauntString[2]="Boom!"
 TauntString[2]="Boom!"
 ; EN: TauntString[3]="BURN Baby"
 TauntString[3]="Brûler bébé"

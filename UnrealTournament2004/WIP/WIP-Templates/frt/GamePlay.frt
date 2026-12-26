@@ -15,8 +15,8 @@ ActionString="Terminer la rotation"
 ActionString="arme à feu"
 
 [ACTION_FireWeaponAt]
-; EN: ActionString="fire weapon"
-ActionString="arme à feu"
+; EN: ActionString="fire weapon to"
+ActionString="arme à feu à"
 
 [ACTION_Freeze]
 ; EN: ActionString="Freeze"
@@ -89,7 +89,7 @@ Messages[10]="Bonne chance!"
 [ActionMessage_CTF]
 ; EN: Messages[0]="Capture the Flag"
 Messages[0]="Capturer le drapeau"
-; EN: Messages[1]="Two bases : red and blue"
+; EN: Messages[1]="Two bases: red and blue"
 Messages[1]="Deux bases : rouge et bleu"
 ; EN: Messages[2]="Touch enemy flag to take it"
 Messages[2]="Touchez le drapeau ennemi pour le prendre"
@@ -129,6 +129,7 @@ Messages[9]="Explorer pour trouver d'autres armes"
 Messages[10]="Canon anti-aérien"
 ; EN: Messages[11]="Bio-Rifle"
 Messages[11]="Bio-fusil"
+; EN: Messages[12]="Minigun"
 Messages[12]="Minigun"
 ; EN: Messages[13]="Movement"
 Messages[13]="Mouvement"
@@ -146,6 +147,7 @@ Messages[18]="Mises sous tension"
 Messages[19]="Fioles de santé"
 ; EN: Messages[20]="Health pack"
 Messages[20]="Pack santé"
+; EN: Messages[21]="Big Keg O' Health"
 Messages[21]="Big Keg O' Health"
 ; EN: Messages[22]="Armor"
 Messages[22]="Armure"
@@ -231,6 +233,7 @@ Messages[7]="J'adore regarder Lauren. Elle est un si petit... paquet d'énergie.
 Messages[8]="Ouais c'est vrai... tu aimes regarder Lauren pour son énergie."
 ; EN: Messages[9]="This time he's MINE!!"
 Messages[9]="Cette fois il est à MOI !!"
+; EN: Messages[10]="AAGGGHHHHRRRR"
 Messages[10]="AAGGGHHHHRRRR"
 ; EN: Messages[11]="You d'man Gorge! You rock! Yeah baby, com'on, now, you d'man dude!"
 Messages[11]="Vous d'man Gorge ! Tu gères! Ouais bébé, allez, maintenant, mec mec !"
@@ -308,8 +311,8 @@ ActionString="passer à l'action"
 ActionString="Si état"
 
 [Action_KILLINSTIGATOR]
-; EN: ActionString="Damage instigator"
-ActionString="Instigateur de dommages"
+; EN: ActionString="Kill instigator"
+ActionString="Instigateur de meurte"
 
 [Action_LEAVESEQUENCE]
 ; EN: ActionString="leave sequence"
@@ -336,8 +339,8 @@ ActionString="jouer l'animation"
 ActionString="jouer l'annonce"
 
 [Action_PLAYLOCALSOUND]
-; EN: ActionString="play sound"
-ActionString="jouer son"
+; EN: ActionString="play local sound"
+ActionString="lire un son local"
 
 [Action_PLAYMUSIC]
 ; EN: ActionString="play song"
