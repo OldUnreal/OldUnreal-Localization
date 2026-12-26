@@ -274,7 +274,7 @@ WebButton=Oppgrader fra Internett
 ; EN: cancelButton=Don't Upgrade
 cancelButton=Ikke oppgrader
 
-; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
+; LEAVE THIS ENTIRE SECTION UNTRANSLATED - it was decided by consensus.
 [MasterMD5Commandlet]
 HelpCmd=mastermd5
 HelpOneLiner="Manipulate the Master MD5 database."
@@ -289,7 +289,7 @@ HelpDesc[2]="Show the current database."
 HelpParm[3]=-r
 HelpDesc[3]="Force the revision of all entries to <param>."
 
-; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
+; LEAVE THIS ENTIRE SECTION UNTRANSLATED - it was decided by consensus.
 [UModUnpackCommandlet]
 HelpCmd=umodunpack
 HelpOneLiner="Unpack UMOD files."
@@ -300,7 +300,7 @@ HelpDesc[0]="Extract files from <filename>."
 HelpParm[1]=-l
 HelpDesc[1]="List files in <filename> without extracting."
 
-; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
+; LEAVE THIS ENTIRE SECTION UNTRANSLATED - it was decided by consensus.
 [ServerCommandlet]
 HelpCmd=server
 HelpOneLiner="Network game server"
@@ -311,7 +311,7 @@ HelpDesc[0]="Specify the log file to generate."
 HelpParm[1]=AllAdmin
 HelpDesc[1]="Give all players admin priveleges."
 
-; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
+; LEAVE THIS ENTIRE SECTION UNTRANSLATED - it was decided by consensus.
 [ExportCacheCommandlet]
 HelpCmd=exportcache
 HelpOneLiner="Generates cache record entries for the specified packages."
