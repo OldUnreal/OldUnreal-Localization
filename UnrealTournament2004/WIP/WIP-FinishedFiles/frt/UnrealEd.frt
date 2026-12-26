@@ -1,0 +1,11 @@
+﻿[General]
+; EN: FrameWindow="Unreal Level Editor"
+FrameWindow="Editeur de niveau Unreal"
+; EN: Start="UnrealEd (Starting)"
+Start="UnrealEd (Lancement)"
+; EN: Exit="UnrealEd (Exiting)"
+Exit="UnrealEd (Sorie)"
+; EN: Run="UnrealEd (Running)"
+Run="UnrealEd (En fonctionnement)"
+Product="UnrealEd"
+Abbreviation="UEd"
