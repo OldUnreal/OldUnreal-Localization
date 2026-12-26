@@ -274,80 +274,59 @@ WebButton=Oppgrader fra Internett
 ; EN: cancelButton=Don't Upgrade
 cancelButton=Ikke oppgrader
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [MasterMD5Commandlet]
 HelpCmd=mastermd5
-; EN: HelpOneLiner=Manipulate the Master MD5 database
-HelpOneLiner=Manipuler Master MD5-databasen
-; EN: HelpUsage=mastermd5 [-option..] <params>
-HelpUsage=mastermd5 [-alternativ..] <params>
+HelpOneLiner="Manipulate the Master MD5 database."
+HelpUsage="mastermd5 [-option..] <params>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=-c
-; EN: HelpDesc[0]=Creates a new MD5 database
-HelpDesc[0]=Oppretter en ny MD5-database
-; EN: HelpParm[1]=-a
-HelpParm[1]=-en
-; EN: HelpDesc[1]=Adds new packages to the database
-HelpDesc[1]=Legger til nye pakker til databasen
+HelpDesc[0]="Creates a new MD5 database."
+HelpParm[1]=-a
+HelpDesc[1]="Adds new packages to the database."
 HelpParm[2]=-s
-; EN: HelpDesc[2]=Show the current database.
-HelpDesc[2]=Vis gjeldende database.
+HelpDesc[2]="Show the current database."
 HelpParm[3]=-r
-; EN: HelpDesc[3]=Force the revision of all entries to <param>
-HelpDesc[3]=Tving revisjon av alle oppføringer til <param>
+HelpDesc[3]="Force the revision of all entries to <param>."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [UModUnpackCommandlet]
 HelpCmd=umodunpack
-; EN: HelpOneLiner=Unpack UMOD files
-HelpOneLiner=Pakk ut UMOD-filer
-; EN: HelpUsage=umodunpack [-option] <filename>
-HelpUsage=umodunpack [-alternativ] <filnavn>
+HelpOneLiner="Unpack UMOD files."
+HelpUsage="umodunpack [-option] <filename>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=-x
-; EN: HelpDesc[0]=Extract files from <filename>
-HelpDesc[0]=Pakk ut filer fra <filnavn>
+HelpDesc[0]="Extract files from <filename>."
 HelpParm[1]=-l
-; EN: HelpDesc[1]=List files in <filename> without extracting.
-HelpDesc[1]=List filer i <filnavn> uten å pakke ut.
+HelpDesc[1]="List files in <filename> without extracting."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ServerCommandlet]
 HelpCmd=server
-; EN: HelpOneLiner=Network game server
-HelpOneLiner=Nettverksspillserver
-; EN: HelpUsage=server map.unr[?game=gametype] [-option...] [parm=value]...
-HelpUsage=server map.unr[?game=gametype] [-alternativ...] [parm=verdi]...
+HelpOneLiner="Network game server"
+HelpUsage="server map.unr[?game=gametype] [-option...] [parm=value]..."
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
-; EN: HelpParm[0]=Log
-HelpParm[0]=Logg
-; EN: HelpDesc[0]=Specify the log file to generate
-HelpDesc[0]=Spesifiser loggfilen som skal genereres
+HelpParm[0]=Log
+HelpDesc[0]="Specify the log file to generate."
 HelpParm[1]=AllAdmin
-; EN: HelpDesc[1]=Give all players admin priveleges
-HelpDesc[1]=Gi alle spillere admin-privilegier
+HelpDesc[1]="Give all players admin priveleges."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ExportCacheCommandlet]
-; EN: HelpCmd=exportcache
-HelpCmd=eksportcache
-; EN: HelpOneLIner=Generates cache record entries for the specified packages.
-HelpOneLIner=Genererer cache-postoppføringer for de angitte pakkene.
-; EN: HelpUsage=exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]
-HelpUsage=eksportcache [-a] [-y] [-v] <pakke.ekst> [pakke.ekst...] [destfilnavn.ucl]
+HelpCmd=exportcache
+HelpOneLiner="Generates cache record entries for the specified packages."
+HelpUsage="exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]"
 HelpWebLink=http://unreal.epicgames.com/unrealcaching.htm
-; EN: HelpParm[0]=-a
-HelpParm[0]=-en
+HelpParm[0]=-a
+HelpDesc[0]="Update matching entries in destfilename.ucl.  Append any new entries."
 HelpParm[1]=-y
+HelpDesc[1]="Automatically answer 'Yes' to any prompts during the operation."
 HelpParm[2]=-v
-HelpParm[3]=package.ext
-HelpParm[4]=destfilename.ucl
-; EN: HelpDesc[0]=Update matching entries in destfilename.ucl.  Append any new entries.
-HelpDesc[0]=Oppdater samsvarende oppføringer i destfilename.ucl. Legg til eventuelle nye oppføringer.
-; EN: HelpDesc[1]=Automatically answer 'Yes' to any prompts during the operation.
-HelpDesc[1]=Svar "Ja" automatisk på alle spørsmål under operasjonen.
-; EN: HelpDesc[2]=Verbose output (to ucc.log)
-HelpDesc[2]=Utførlig utgang (til ucc.log)
-; EN: HelpDesc[3]=Space delimited list of packages (including extension) that should be exported.  Wildcards are supported.  Paths are not required.
-HelpDesc[3]=Mellomromsdelt liste over pakker (inkludert utvidelse) som bør eksporteres. Jokertegn støttes. Baner er ikke påkrevd.
-; EN: HelpDesc[4]=Destination file for exported entries.  Default filename is the name of the package being exported.  To export multiple packages to a single .ucl file, you must specify a destination filename.
-HelpDesc[4]=Destinasjonsfil for eksporterte oppføringer. Standard filnavn er navnet på pakken som eksporteres. For å eksportere flere pakker til én enkelt .ucl-fil, må du spesifisere et målfilnavn.
+HelpDesc[2]="Verbose output (to ucc.log)"
+HelpParm[3]="package.ext"
+HelpDesc[3]="Space delimited list of packages (including extension) that should be exported.  Wildcards are supported.  Paths are not required."
+HelpParm[4]="destfilename.ucl"
+HelpDesc[4]="Destination file for exported entries.  Default filename is the name of the package being exported.  To export multiple packages to a single .ucl file, you must specify a destination filename."
 
 [AccessControl]
 ; EN: IPBanned="Your IP address has been banned on this server."

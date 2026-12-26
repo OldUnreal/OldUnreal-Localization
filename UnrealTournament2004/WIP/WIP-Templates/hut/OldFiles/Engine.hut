@@ -277,79 +277,59 @@ WebButton=Frissítés webről
 ; EN: cancelButton=Don't Upgrade
 cancelButton=Ne frissíts
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [MasterMD5Commandlet]
 HelpCmd=mastermd5
-; EN: HelpOneLiner=Manipulate the Master MD5 database
-HelpOneLiner=Manipulálja a Master MD5 adatbázist
-; EN: HelpUsage=mastermd5 [-option..] <params>
-HelpUsage=mastermd5 [-opció..] <paraméterek>
+HelpOneLiner="Manipulate the Master MD5 database."
+HelpUsage="mastermd5 [-option..] <params>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=-c
-; EN: HelpDesc[0]=Creates a new MD5 database
-HelpDesc[0]=Létrehoz egy új MD5 adatbázist
+HelpDesc[0]="Creates a new MD5 database."
 HelpParm[1]=-a
-; EN: HelpDesc[1]=Adds new packages to the database
-HelpDesc[1]=Új csomagokat ad hozzá az adatbázishoz
+HelpDesc[1]="Adds new packages to the database."
 HelpParm[2]=-s
-; EN: HelpDesc[2]=Show the current database.
-HelpDesc[2]=Az aktuális adatbázis megjelenítése.
+HelpDesc[2]="Show the current database."
 HelpParm[3]=-r
-; EN: HelpDesc[3]=Force the revision of all entries to <param>
-HelpDesc[3]=Az összes bejegyzés revíziójának kényszerítése a <param> értékre
+HelpDesc[3]="Force the revision of all entries to <param>."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [UModUnpackCommandlet]
 HelpCmd=umodunpack
-; EN: HelpOneLiner=Unpack UMOD files
-HelpOneLiner=Csomagolja ki az UMOD fájlokat
-; EN: HelpUsage=umodunpack [-option] <filename>
-HelpUsage=umodunpack [-option] <fájlnév>
+HelpOneLiner="Unpack UMOD files."
+HelpUsage="umodunpack [-option] <filename>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=-x
-; EN: HelpDesc[0]=Extract files from <filename>
-HelpDesc[0]=Fájlok kibontása a <fájlnév> állományból
+HelpDesc[0]="Extract files from <filename>."
 HelpParm[1]=-l
-; EN: HelpDesc[1]=List files in <filename> without extracting.
-HelpDesc[1]=Fájlok listázása a <fájlnév> mappában kibontás nélkül.
+HelpDesc[1]="List files in <filename> without extracting."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ServerCommandlet]
-; EN: HelpCmd=server
-HelpCmd=szerver
-; EN: HelpOneLiner=Network game server
-HelpOneLiner=Hálózati játékszerver
-; EN: HelpUsage=server map.unr[?game=gametype] [-option...] [parm=value]...
-HelpUsage=szerver map.unr[?game=gametype] [-option...] [parm=value]...
+HelpCmd=server
+HelpOneLiner="Network game server"
+HelpUsage="server map.unr[?game=gametype] [-option...] [parm=value]..."
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
-; EN: HelpParm[0]=Log
-HelpParm[0]=Napló
-; EN: HelpDesc[0]=Specify the log file to generate
-HelpDesc[0]=Adja meg a generálandó naplófájlt
+HelpParm[0]=Log
+HelpDesc[0]="Specify the log file to generate."
 HelpParm[1]=AllAdmin
-; EN: HelpDesc[1]=Give all players admin priveleges
-HelpDesc[1]=Adja meg minden játékosnak adminisztrátori jogokat
+HelpDesc[1]="Give all players admin priveleges."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ExportCacheCommandlet]
 HelpCmd=exportcache
-; EN: HelpOneLIner=Generates cache record entries for the specified packages.
-HelpOneLIner=Gyorsítótár-rekord bejegyzéseket hoz létre a megadott csomagokhoz.
-; EN: HelpUsage=exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]
-HelpUsage=exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]
+HelpOneLiner="Generates cache record entries for the specified packages."
+HelpUsage="exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]"
 HelpWebLink=http://unreal.epicgames.com/unrealcaching.htm
 HelpParm[0]=-a
+HelpDesc[0]="Update matching entries in destfilename.ucl.  Append any new entries."
 HelpParm[1]=-y
+HelpDesc[1]="Automatically answer 'Yes' to any prompts during the operation."
 HelpParm[2]=-v
-; EN: HelpParm[3]=package.ext
-HelpParm[3]=csomag.kieg
-HelpParm[4]=destfilename.ucl
-; EN: HelpDesc[0]=Update matching entries in destfilename.ucl.  Append any new entries.
-HelpDesc[0]=Frissítse a megfelelő bejegyzéseket a destfilename.ucl fájlban. Adjon hozzá minden új bejegyzést.
-; EN: HelpDesc[1]=Automatically answer 'Yes' to any prompts during the operation.
-HelpDesc[1]=Automatikusan válaszoljon „Igen” minden kérdésre a művelet során.
-; EN: HelpDesc[2]=Verbose output (to ucc.log)
-HelpDesc[2]=Bőbeszédű kimenet (ucc.log-ba)
-; EN: HelpDesc[3]=Space delimited list of packages (including extension) that should be exported.  Wildcards are supported.  Paths are not required.
-HelpDesc[3]=Az exportálandó csomagok szóközzel tagolt listája (beleértve a kiterjesztést is). A helyettesítő karakterek támogatottak. Útvonalak nem kötelezőek.
-; EN: HelpDesc[4]=Destination file for exported entries.  Default filename is the name of the package being exported.  To export multiple packages to a single .ucl file, you must specify a destination filename.
-HelpDesc[4]=Az exportált bejegyzések célfájlja. Az alapértelmezett fájlnév az exportált csomag neve. Ha több csomagot egyetlen .ucl fájlba szeretne exportálni, meg kell adnia a célfájl nevét.
+HelpDesc[2]="Verbose output (to ucc.log)"
+HelpParm[3]="package.ext"
+HelpDesc[3]="Space delimited list of packages (including extension) that should be exported.  Wildcards are supported.  Paths are not required."
+HelpParm[4]="destfilename.ucl"
+HelpDesc[4]="Destination file for exported entries.  Default filename is the name of the package being exported.  To export multiple packages to a single .ucl file, you must specify a destination filename."
 
 [AccessControl]
 ; EN: IPBanned="Your IP address has been banned on this server."

@@ -154,55 +154,59 @@ CDButton=Mettre à jour depuis le CD
 WebButton=Mettre à jour depuis internet
 cancelButton=Ne pas mettre à jour
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [MasterMD5Commandlet]
 HelpCmd=mastermd5
-HelpOneLiner=Manipuler base donn. Master MD5
-HelpUsage=mastermd5 [-option..] <param.>
+HelpOneLiner="Manipulate the Master MD5 database."
+HelpUsage="mastermd5 [-option..] <params>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=-c
-HelpDesc[0]=Crée nouv. base donn. MD5
+HelpDesc[0]="Creates a new MD5 database."
 HelpParm[1]=-a
-HelpDesc[1]=Ajoute nouv. packages à base donn.
+HelpDesc[1]="Adds new packages to the database."
 HelpParm[2]=-s
-HelpDesc[2]=Affiche base donn. actuelle.
+HelpDesc[2]="Show the current database."
 HelpParm[3]=-r
-HelpDesc[3]=Oblige révision de toutes entrées de <param>
+HelpDesc[3]="Force the revision of all entries to <param>."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [UModUnpackCommandlet]
 HelpCmd=umodunpack
-HelpOneLiner=Décompr. fichiers UMOD
-HelpUsage=umodunpack [-option] <nomfich>
+HelpOneLiner="Unpack UMOD files."
+HelpUsage="umodunpack [-option] <filename>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=-x
-HelpDesc[0]=Extraire fich. de <nomfich>
+HelpDesc[0]="Extract files from <filename>."
 HelpParm[1]=-l
-HelpDesc[1]=Présenter fich. de <nomfich> sans extraction
+HelpDesc[1]="List files in <filename> without extracting."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ServerCommandlet]
-HelpCmd=serveur
-HelpOneLiner=Serv. partie réseau
-HelpUsage=server map.unr[?game=gametype] [-option...] [param=val]...
+HelpCmd=server
+HelpOneLiner="Network game server"
+HelpUsage="server map.unr[?game=gametype] [-option...] [parm=value]..."
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=Log
-HelpDesc[0]=Indiquer fich. de log à générer
+HelpDesc[0]="Specify the log file to generate."
 HelpParm[1]=AllAdmin
-HelpDesc[1]=Donner priv. admin. à ts joueurs
+HelpDesc[1]="Give all players admin priveleges."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ExportCacheCommandlet]
 HelpCmd=exportcache
-HelpOneLIner=Mettre à jour les entrées d'enregistrement de cache.
-HelpUsage=exportcache [-option...] <package.ext> [package.ext...] [destfilename.ucl]
+HelpOneLiner="Generates cache record entries for the specified packages."
+HelpUsage="exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]"
 HelpWebLink=http://unreal.epicgames.com/unrealcaching.htm
 HelpParm[0]=-a
+HelpDesc[0]="Update matching entries in destfilename.ucl.  Append any new entries."
 HelpParm[1]=-y
-HelpParm[2]=package.ext
-HelpParm[3]=destfilename.ucl
-HelpParm[4]=destfilename.ucl
-HelpDesc[0]=Mettre à jour les entrées concordantes dans destfilename.ucl. Ajouter toute nouvelle entrée.
-HelpDesc[1]=Répondre 'Oui' à toute question durant l'opération.
-HelpDesc[2]=Seul l'export de fichiers .ut2 et .u est autorisé. Vous pouvez utiliser des jokers pour désigner facilement des groupes de fichiers, ou vous pouvez désigner chaque fichier individuellement.
-HelpDesc[3]=Un nom de fichier cible peut être spécifié. L'extension par défaut pour les fichiers d'enregistrement de cache sera utilisée si vous n'en spécifiez pas.
-HelpDesc[4]=Répertoire cible pour les fichiers exportés. Le nom du fichier par défaut est celui du package exporté. Pour exporter plusieurs packages à la fois dnas un fichier .ucl unique, vous devez spécifier un nom de fichier pour la destination.
+HelpDesc[1]="Automatically answer 'Yes' to any prompts during the operation."
+HelpParm[2]=-v
+HelpDesc[2]="Verbose output (to ucc.log)"
+HelpParm[3]="package.ext"
+HelpDesc[3]="Space delimited list of packages (including extension) that should be exported.  Wildcards are supported.  Paths are not required."
+HelpParm[4]="destfilename.ucl"
+HelpDesc[4]="Destination file for exported entries.  Default filename is the name of the package being exported.  To export multiple packages to a single .ucl file, you must specify a destination filename."
 
 [AccessControl]
 IPBanned="Votre adresse IP a été bannie de ce serveur."

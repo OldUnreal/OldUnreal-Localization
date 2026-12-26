@@ -274,81 +274,59 @@ WebButton=Actualitza des del web
 ; EN: cancelButton=Don't Upgrade
 cancelButton=No actualitzis
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [MasterMD5Commandlet]
 HelpCmd=mastermd5
-; EN: HelpOneLiner=Manipulate the Master MD5 database
-HelpOneLiner=Manipular la base de dades Master MD5
-; EN: HelpUsage=mastermd5 [-option..] <params>
-HelpUsage=mastermd5 [-opció..] <params>
+HelpOneLiner="Manipulate the Master MD5 database."
+HelpUsage="mastermd5 [-option..] <params>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=-c
-; EN: HelpDesc[0]=Creates a new MD5 database
-HelpDesc[0]=Crea una nova base de dades MD5
+HelpDesc[0]="Creates a new MD5 database."
 HelpParm[1]=-a
-; EN: HelpDesc[1]=Adds new packages to the database
-HelpDesc[1]=Afegeix nous paquets a la base de dades
+HelpDesc[1]="Adds new packages to the database."
 HelpParm[2]=-s
-; EN: HelpDesc[2]=Show the current database.
-HelpDesc[2]=Mostra la base de dades actual.
+HelpDesc[2]="Show the current database."
 HelpParm[3]=-r
-; EN: HelpDesc[3]=Force the revision of all entries to <param>
-HelpDesc[3]=Força la revisió de totes les entrades a <param>
+HelpDesc[3]="Force the revision of all entries to <param>."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [UModUnpackCommandlet]
 HelpCmd=umodunpack
-; EN: HelpOneLiner=Unpack UMOD files
-HelpOneLiner=Descomprimir fitxers UMOD
-; EN: HelpUsage=umodunpack [-option] <filename>
-HelpUsage=umodunpack [-opció] <nom del fitxer>
+HelpOneLiner="Unpack UMOD files."
+HelpUsage="umodunpack [-option] <filename>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=-x
-; EN: HelpDesc[0]=Extract files from <filename>
-HelpDesc[0]=Extreu fitxers de <filename>
+HelpDesc[0]="Extract files from <filename>."
 HelpParm[1]=-l
-; EN: HelpDesc[1]=List files in <filename> without extracting.
-HelpDesc[1]=Llista els fitxers a <filename> sense extreure'ls.
+HelpDesc[1]="List files in <filename> without extracting."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ServerCommandlet]
-; EN: HelpCmd=server
-HelpCmd=servidor
-; EN: HelpOneLiner=Network game server
-HelpOneLiner=Servidor de jocs en xarxa
-; EN: HelpUsage=server map.unr[?game=gametype] [-option...] [parm=value]...
-HelpUsage=server map.unr[?game=gametype] [-opció...] [parm=valor]...
+HelpCmd=server
+HelpOneLiner="Network game server"
+HelpUsage="server map.unr[?game=gametype] [-option...] [parm=value]..."
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
-; EN: HelpParm[0]=Log
-HelpParm[0]=Registre
-; EN: HelpDesc[0]=Specify the log file to generate
-HelpDesc[0]=Especifiqueu el fitxer de registre que voleu generar
-; EN: HelpParm[1]=AllAdmin
-HelpParm[1]=Tots Admin
-; EN: HelpDesc[1]=Give all players admin priveleges
-HelpDesc[1]=Doneu a tots els jugadors privilegis d'administrador
+HelpParm[0]=Log
+HelpDesc[0]="Specify the log file to generate."
+HelpParm[1]=AllAdmin
+HelpDesc[1]="Give all players admin priveleges."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ExportCacheCommandlet]
 HelpCmd=exportcache
-; EN: HelpOneLIner=Generates cache record entries for the specified packages.
-HelpOneLIner=Genera entrades de registre de memòria cau per als paquets especificats.
-; EN: HelpUsage=exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]
-HelpUsage=exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]
+HelpOneLiner="Generates cache record entries for the specified packages."
+HelpUsage="exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]"
 HelpWebLink=http://unreal.epicgames.com/unrealcaching.htm
 HelpParm[0]=-a
-; EN: HelpParm[1]=-y
-HelpParm[1]=-i
+HelpDesc[0]="Update matching entries in destfilename.ucl.  Append any new entries."
+HelpParm[1]=-y
+HelpDesc[1]="Automatically answer 'Yes' to any prompts during the operation."
 HelpParm[2]=-v
-; EN: HelpParm[3]=package.ext
-HelpParm[3]=paquet.ext
-HelpParm[4]=destfilename.ucl
-; EN: HelpDesc[0]=Update matching entries in destfilename.ucl.  Append any new entries.
-HelpDesc[0]=Actualitza les entrades coincidents a destfilename.ucl. Afegiu qualsevol entrada nova.
-; EN: HelpDesc[1]=Automatically answer 'Yes' to any prompts during the operation.
-HelpDesc[1]=Respon automàticament "Sí" a qualsevol indicació durant l'operació.
-; EN: HelpDesc[2]=Verbose output (to ucc.log)
-HelpDesc[2]=Sortida detallada (a ucc.log)
-; EN: HelpDesc[3]=Space delimited list of packages (including extension) that should be exported.  Wildcards are supported.  Paths are not required.
-HelpDesc[3]=Llista delimitada per espais de paquets (inclosa l'extensió) que s'han d'exportar. S'admeten els comodins. Els camins no són obligatoris.
-; EN: HelpDesc[4]=Destination file for exported entries.  Default filename is the name of the package being exported.  To export multiple packages to a single .ucl file, you must specify a destination filename.
-HelpDesc[4]=Fitxer de destinació per a les entrades exportades. El nom de fitxer per defecte és el nom del paquet que s'està exportant. Per exportar diversos paquets a un sol fitxer .ucl, heu d'especificar un nom de fitxer de destinació.
+HelpDesc[2]="Verbose output (to ucc.log)"
+HelpParm[3]="package.ext"
+HelpDesc[3]="Space delimited list of packages (including extension) that should be exported.  Wildcards are supported.  Paths are not required."
+HelpParm[4]="destfilename.ucl"
+HelpDesc[4]="Destination file for exported entries.  Default filename is the name of the package being exported.  To export multiple packages to a single .ucl file, you must specify a destination filename."
 
 [AccessControl]
 ; EN: IPBanned="Your IP address has been banned on this server."

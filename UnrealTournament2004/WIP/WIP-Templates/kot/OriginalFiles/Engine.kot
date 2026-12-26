@@ -154,55 +154,59 @@ CDButton="시디에서 업그레이드"
 WebButton="웹에서 업그레이드"
 cancelButton="업그레이드 하지 않음"
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [MasterMD5Commandlet]
 HelpCmd=mastermd5
-HelpOneLiner="마스터 MD5 데이터베이스를 처리합니다."
-HelpUsage=mastermd5 [-option..] <params>
+HelpOneLiner="Manipulate the Master MD5 database."
+HelpUsage="mastermd5 [-option..] <params>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=-c
-HelpDesc[0]="새 MD5 데이터베이스를 생성합니다."
+HelpDesc[0]="Creates a new MD5 database."
 HelpParm[1]=-a
-HelpDesc[1]="새로운 패키지를 데이터베이스에 추가합니다."
+HelpDesc[1]="Adds new packages to the database."
 HelpParm[2]=-s
-HelpDesc[2]="현재의 데이터베이스를 봅니다."
+HelpDesc[2]="Show the current database."
 HelpParm[3]=-r
-HelpDesc[3]="모든 엔트리의 수정본을 <param>에 집어넣습니다." 
+HelpDesc[3]="Force the revision of all entries to <param>."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [UModUnpackCommandlet]
 HelpCmd=umodunpack
-HelpOneLiner="UMOD 파일 패키지를 풉니다."
-HelpUsage=umodunpack [-option] <filename>
+HelpOneLiner="Unpack UMOD files."
+HelpUsage="umodunpack [-option] <filename>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=-x
-HelpDesc[0]="<filename>에서 파일을 추출합니다."
+HelpDesc[0]="Extract files from <filename>."
 HelpParm[1]=-l
-HelpDesc[1]="<filename>에 있는 파일들을 추출하지 않고 봅니다."
+HelpDesc[1]="List files in <filename> without extracting."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ServerCommandlet]
 HelpCmd=server
-HelpOneLiner="네트워크 게임 서버"
-HelpUsage=server map.unr[?game=gametype] [-option...] [parm=value]...
+HelpOneLiner="Network game server"
+HelpUsage="server map.unr[?game=gametype] [-option...] [parm=value]..."
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=Log
-HelpDesc[0]="생성할 로그 파일을 지정합니다"
+HelpDesc[0]="Specify the log file to generate."
 HelpParm[1]=AllAdmin
-HelpDesc[1]="관리자 권한을 모든 플레이어들에게 줍니다"
+HelpDesc[1]="Give all players admin priveleges."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ExportCacheCommandlet]
 HelpCmd=exportcache
-HelpOneLIner="캐쉬 레코드 엔트리를 업데이트 합니다."
-HelpUsage=exportcache [-option...] <package.ext> [package.ext...] [destfilename.ucl]
+HelpOneLiner="Generates cache record entries for the specified packages."
+HelpUsage="exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]"
 HelpWebLink=http://unreal.epicgames.com/unrealcaching.htm
 HelpParm[0]=-a
+HelpDesc[0]="Update matching entries in destfilename.ucl.  Append any new entries."
 HelpParm[1]=-y
+HelpDesc[1]="Automatically answer 'Yes' to any prompts during the operation."
 HelpParm[2]=-v
-HelpParm[3]=package.ext
-HelpParm[4]=destfilename.ucl
-HelpDesc[0]="destfilename.ucl 안에 있는 매칭 엔트리를 업데이트 합니다. 모든 새 엔트리가 추가됩니다."
-HelpDesc[1]="작업 중 모든 시도들에 대해 자동으로 '예'로 대답합니다."
-HelpDesc[2]="확장자가 .ut2 혹은 .u인 파일만 지원합니다. 파일 그룹을 쉽게 지정하기 위해 와일드 카드를 사용하거나 파일들을 각각 지정해 줄 수 있습니다."
-HelpDesc[3]="대상 파일 이름을 선택적으로 지정해 줄 수 있습니다. 지정하지 않으면 캐쉬 레코드 파일의 초기 확장자가 사용됩니다."
-HelpDesc[4]="엔트리를 익스포트하기 위한 용도의 파일입니다. 패키지의 디폴트 파일 이름으로 익스포트 합니다. 여러개의 패키지들을 하나의 .ucl 파일로 익스포트 합니다."
+HelpDesc[2]="Verbose output (to ucc.log)"
+HelpParm[3]="package.ext"
+HelpDesc[3]="Space delimited list of packages (including extension) that should be exported.  Wildcards are supported.  Paths are not required."
+HelpParm[4]="destfilename.ucl"
+HelpDesc[4]="Destination file for exported entries.  Default filename is the name of the package being exported.  To export multiple packages to a single .ucl file, you must specify a destination filename."
 
 [AccessControl]
 IPBanned="당신의 IP 주소가 이 서버에서 금지되었습니다."

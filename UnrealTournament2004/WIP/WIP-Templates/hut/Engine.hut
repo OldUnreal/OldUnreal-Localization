@@ -291,78 +291,59 @@ WebButton=""
 ; EN: cancelButton="Don't Upgrade"
 cancelButton=""
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [MasterMD5Commandlet]
 HelpCmd=mastermd5
-; EN: HelpOneLiner="Manipulate the Master MD5 database."
-HelpOneLiner=""
-; EN: HelpUsage="mastermd5 [-option..] <params>"
-HelpUsage=""
+HelpOneLiner="Manipulate the Master MD5 database."
+HelpUsage="mastermd5 [-option..] <params>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=-c
-; EN: HelpDesc[0]="Creates a new MD5 database."
-HelpDesc[0]=""
+HelpDesc[0]="Creates a new MD5 database."
 HelpParm[1]=-a
-; EN: HelpDesc[1]="Adds new packages to the database."
-HelpDesc[1]=""
+HelpDesc[1]="Adds new packages to the database."
 HelpParm[2]=-s
-; EN: HelpDesc[2]="Show the current database."
-HelpDesc[2]=""
+HelpDesc[2]="Show the current database."
 HelpParm[3]=-r
-; EN: HelpDesc[3]="Force the revision of all entries to <param>."
-HelpDesc[3]=""
+HelpDesc[3]="Force the revision of all entries to <param>."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [UModUnpackCommandlet]
 HelpCmd=umodunpack
-; EN: HelpOneLiner="Unpack UMOD files."
-HelpOneLiner=""
-; EN: HelpUsage="umodunpack [-option] <filename>"
-HelpUsage=""
+HelpOneLiner="Unpack UMOD files."
+HelpUsage="umodunpack [-option] <filename>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=-x
-; EN: HelpDesc[0]="Extract files from <filename>."
-HelpDesc[0]="."
+HelpDesc[0]="Extract files from <filename>."
 HelpParm[1]=-l
-; EN: HelpDesc[1]="List files in <filename> without extracting."
-HelpDesc[1]=""
+HelpDesc[1]="List files in <filename> without extracting."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ServerCommandlet]
 HelpCmd=server
-; EN: HelpOneLiner="Network game server"
-HelpOneLiner=""
-; EN: HelpUsage="server map.unr[?game=gametype] [-option...] [parm=value]..."
-HelpUsage=""
+HelpOneLiner="Network game server"
+HelpUsage="server map.unr[?game=gametype] [-option...] [parm=value]..."
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=Log
-; EN: HelpDesc[0]="Specify the log file to generate."
-HelpDesc[0]=""
+HelpDesc[0]="Specify the log file to generate."
 HelpParm[1]=AllAdmin
-; EN: HelpDesc[1]="Give all players admin priveleges."
-HelpDesc[1]=""
+HelpDesc[1]="Give all players admin priveleges."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ExportCacheCommandlet]
 HelpCmd=exportcache
-; EN: HelpOneLiner="Generates cache record entries for the specified packages."
-HelpOneLiner=""
-; EN: HelpUsage="exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]"
-HelpUsage=""
+HelpOneLiner="Generates cache record entries for the specified packages."
+HelpUsage="exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]"
 HelpWebLink=http://unreal.epicgames.com/unrealcaching.htm
 HelpParm[0]=-a
-; EN: HelpDesc[0]="Update matching entries in destfilename.ucl.  Append any new entries."
-HelpDesc[0]=""
+HelpDesc[0]="Update matching entries in destfilename.ucl.  Append any new entries."
 HelpParm[1]=-y
-; EN: HelpDesc[1]="Automatically answer 'Yes' to any prompts during the operation."
-HelpDesc[1]=""
+HelpDesc[1]="Automatically answer 'Yes' to any prompts during the operation."
 HelpParm[2]=-v
-; EN: HelpDesc[2]="Verbose output (to ucc.log)"
-HelpDesc[2]=""
-; EN: HelpParm[3]="package.ext"
-HelpParm[3]=""
-; EN: HelpDesc[3]="Space delimited list of packages (including extension) that should be exported.  Wildcards are supported.  Paths are not required."
-HelpDesc[3]=""
-; EN: HelpParm[4]="destfilename.ucl"
-HelpParm[4]=""
-; EN: HelpDesc[4]="Destination file for exported entries.  Default filename is the name of the package being exported.  To export multiple packages to a single .ucl file, you must specify a destination filename."
-HelpDesc[4]=""
+HelpDesc[2]="Verbose output (to ucc.log)"
+HelpParm[3]="package.ext"
+HelpDesc[3]="Space delimited list of packages (including extension) that should be exported.  Wildcards are supported.  Paths are not required."
+HelpParm[4]="destfilename.ucl"
+HelpDesc[4]="Destination file for exported entries.  Default filename is the name of the package being exported.  To export multiple packages to a single .ucl file, you must specify a destination filename."
 
 [AccessControl]
 ; EN: IPBanned="Your IP address has been banned on this server."

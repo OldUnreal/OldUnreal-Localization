@@ -274,84 +274,59 @@ WebButton=Aggiorna dal Web
 ; EN: cancelButton=Don't Upgrade
 cancelButton=Non aggiornare
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [MasterMD5Commandlet]
 HelpCmd=mastermd5
-; EN: HelpOneLiner=Manipulate the Master MD5 database
-HelpOneLiner=Manipolare il database Master MD5
-; EN: HelpUsage=mastermd5 [-option..] <params>
-HelpUsage=mastermd5 [-option..] <params>
+HelpOneLiner="Manipulate the Master MD5 database."
+HelpUsage="mastermd5 [-option..] <params>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
-; EN: HelpParm[0]=-c
-HelpParm[0]=-C
-; EN: HelpDesc[0]=Creates a new MD5 database
-HelpDesc[0]=Crea un nuovo database MD5
-; EN: HelpParm[1]=-a
-HelpParm[1]=-un
-; EN: HelpDesc[1]=Adds new packages to the database
-HelpDesc[1]=Aggiunge nuovi pacchetti al database
-; EN: HelpParm[2]=-s
-HelpParm[2]=-S
-; EN: HelpDesc[2]=Show the current database.
-HelpDesc[2]=Mostra il database corrente.
-; EN: HelpParm[3]=-r
-HelpParm[3]=-R
-; EN: HelpDesc[3]=Force the revision of all entries to <param>
-HelpDesc[3]=Forza la revisione di tutte le voci su <param>
+HelpParm[0]=-c
+HelpDesc[0]="Creates a new MD5 database."
+HelpParm[1]=-a
+HelpDesc[1]="Adds new packages to the database."
+HelpParm[2]=-s
+HelpDesc[2]="Show the current database."
+HelpParm[3]=-r
+HelpDesc[3]="Force the revision of all entries to <param>."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [UModUnpackCommandlet]
 HelpCmd=umodunpack
-; EN: HelpOneLiner=Unpack UMOD files
-HelpOneLiner=Decomprimi i file UMOD
-; EN: HelpUsage=umodunpack [-option] <filename>
-HelpUsage=umodunpack [-opzione] <nomefile>
+HelpOneLiner="Unpack UMOD files."
+HelpUsage="umodunpack [-option] <filename>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
-; EN: HelpParm[0]=-x
-HelpParm[0]=-X
-; EN: HelpDesc[0]=Extract files from <filename>
-HelpDesc[0]=Estrai file da <nomefile>
+HelpParm[0]=-x
+HelpDesc[0]="Extract files from <filename>."
 HelpParm[1]=-l
-; EN: HelpDesc[1]=List files in <filename> without extracting.
-HelpDesc[1]=Elenca i file in <nomefile> senza estrarli.
+HelpDesc[1]="List files in <filename> without extracting."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ServerCommandlet]
 HelpCmd=server
-; EN: HelpOneLiner=Network game server
-HelpOneLiner=Server di gioco in rete
-HelpUsage=server map.unr[?game=gametype] [-option...] [parm=value]...
+HelpOneLiner="Network game server"
+HelpUsage="server map.unr[?game=gametype] [-option...] [parm=value]..."
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
-; EN: HelpParm[0]=Log
-HelpParm[0]=Tronco d'albero
-; EN: HelpDesc[0]=Specify the log file to generate
-HelpDesc[0]=Specificare il file di registro da generare
+HelpParm[0]=Log
+HelpDesc[0]="Specify the log file to generate."
 HelpParm[1]=AllAdmin
-; EN: HelpDesc[1]=Give all players admin priveleges
-HelpDesc[1]=Dai a tutti i giocatori i privilegi di amministratore
+HelpDesc[1]="Give all players admin priveleges."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ExportCacheCommandlet]
 HelpCmd=exportcache
-; EN: HelpOneLIner=Generates cache record entries for the specified packages.
-HelpOneLIner=Genera voci di record della cache per i pacchetti specificati.
-; EN: HelpUsage=exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]
-HelpUsage=exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]
+HelpOneLiner="Generates cache record entries for the specified packages."
+HelpUsage="exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]"
 HelpWebLink=http://unreal.epicgames.com/unrealcaching.htm
-; EN: HelpParm[0]=-a
-HelpParm[0]=-un
+HelpParm[0]=-a
+HelpDesc[0]="Update matching entries in destfilename.ucl.  Append any new entries."
 HelpParm[1]=-y
+HelpDesc[1]="Automatically answer 'Yes' to any prompts during the operation."
 HelpParm[2]=-v
-; EN: HelpParm[3]=package.ext
-HelpParm[3]=pacchetto.ext
-; EN: HelpParm[4]=destfilename.ucl
-HelpParm[4]=nomefiledestinazione.ucl
-; EN: HelpDesc[0]=Update matching entries in destfilename.ucl.  Append any new entries.
-HelpDesc[0]=Aggiorna le voci corrispondenti in destfilename.ucl. Aggiungi eventuali nuove voci.
-; EN: HelpDesc[1]=Automatically answer 'Yes' to any prompts during the operation.
-HelpDesc[1]=Rispondi automaticamente "Sì" a qualsiasi richiesta durante l'operazione.
-; EN: HelpDesc[2]=Verbose output (to ucc.log)
-HelpDesc[2]=Output dettagliato (a ucc.log)
-; EN: HelpDesc[3]=Space delimited list of packages (including extension) that should be exported.  Wildcards are supported.  Paths are not required.
-HelpDesc[3]=Elenco delimitato da spazi dei pacchetti (inclusa l'estensione) che devono essere esportati. I caratteri jolly sono supportati. I percorsi non sono obbligatori.
-; EN: HelpDesc[4]=Destination file for exported entries.  Default filename is the name of the package being exported.  To export multiple packages to a single .ucl file, you must specify a destination filename.
-HelpDesc[4]=File di destinazione per le voci esportate. Il nome file predefinito è il nome del pacchetto da esportare. Per esportare più pacchetti in un singolo file .ucl, è necessario specificare un nome file di destinazione.
+HelpDesc[2]="Verbose output (to ucc.log)"
+HelpParm[3]="package.ext"
+HelpDesc[3]="Space delimited list of packages (including extension) that should be exported.  Wildcards are supported.  Paths are not required."
+HelpParm[4]="destfilename.ucl"
+HelpDesc[4]="Destination file for exported entries.  Default filename is the name of the package being exported.  To export multiple packages to a single .ucl file, you must specify a destination filename."
 
 [AccessControl]
 ; EN: IPBanned="Your IP address has been banned on this server."

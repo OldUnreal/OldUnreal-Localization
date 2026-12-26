@@ -274,83 +274,59 @@ WebButton=Upgrade z webu
 ; EN: cancelButton=Don't Upgrade
 cancelButton=Neupgradujte
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [MasterMD5Commandlet]
 HelpCmd=mastermd5
-; EN: HelpOneLiner=Manipulate the Master MD5 database
-HelpOneLiner=Manipulujte s hlavní databází MD5
-; EN: HelpUsage=mastermd5 [-option..] <params>
-HelpUsage=mastermd5 [-option..] <params>
+HelpOneLiner="Manipulate the Master MD5 database."
+HelpUsage="mastermd5 [-option..] <params>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
-; EN: HelpParm[0]=-c
-HelpParm[0]=-C
-; EN: HelpDesc[0]=Creates a new MD5 database
-HelpDesc[0]=Vytvoří novou databázi MD5
-; EN: HelpParm[1]=-a
-HelpParm[1]=-A
-; EN: HelpDesc[1]=Adds new packages to the database
-HelpDesc[1]=Přidá nové balíčky do databáze
+HelpParm[0]=-c
+HelpDesc[0]="Creates a new MD5 database."
+HelpParm[1]=-a
+HelpDesc[1]="Adds new packages to the database."
 HelpParm[2]=-s
-; EN: HelpDesc[2]=Show the current database.
-HelpDesc[2]=Zobrazit aktuální databázi.
+HelpDesc[2]="Show the current database."
 HelpParm[3]=-r
-; EN: HelpDesc[3]=Force the revision of all entries to <param>
-HelpDesc[3]=Vynutit revizi všech položek na <param>
+HelpDesc[3]="Force the revision of all entries to <param>."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [UModUnpackCommandlet]
 HelpCmd=umodunpack
-; EN: HelpOneLiner=Unpack UMOD files
-HelpOneLiner=Rozbalte soubory UMOD
-; EN: HelpUsage=umodunpack [-option] <filename>
-HelpUsage=umodunpack [-option] <název souboru>
+HelpOneLiner="Unpack UMOD files."
+HelpUsage="umodunpack [-option] <filename>"
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
-; EN: HelpParm[0]=-x
-HelpParm[0]=-X
-; EN: HelpDesc[0]=Extract files from <filename>
-HelpDesc[0]=Extrahujte soubory z <název_souboru>
+HelpParm[0]=-x
+HelpDesc[0]="Extract files from <filename>."
 HelpParm[1]=-l
-; EN: HelpDesc[1]=List files in <filename> without extracting.
-HelpDesc[1]=Seznam souborů v <název_souboru> bez rozbalování.
+HelpDesc[1]="List files in <filename> without extracting."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ServerCommandlet]
 HelpCmd=server
-; EN: HelpOneLiner=Network game server
-HelpOneLiner=Síťový herní server
-; EN: HelpUsage=server map.unr[?game=gametype] [-option...] [parm=value]...
-HelpUsage=server map.unr[?hra=typ hry] [-option...] [parm=value]...
+HelpOneLiner="Network game server"
+HelpUsage="server map.unr[?game=gametype] [-option...] [parm=value]..."
 HelpWebLink=http://unreal.epicgames.com/servertips.htm
 HelpParm[0]=Log
-; EN: HelpDesc[0]=Specify the log file to generate
-HelpDesc[0]=Zadejte soubor protokolu, který se má vygenerovat
+HelpDesc[0]="Specify the log file to generate."
 HelpParm[1]=AllAdmin
-; EN: HelpDesc[1]=Give all players admin priveleges
-HelpDesc[1]=Dejte všem hráčům oprávnění správce
+HelpDesc[1]="Give all players admin priveleges."
 
+; LEAVE THIS ENTIRE FILE UNTRANSLATED - it was decided by consensus.
 [ExportCacheCommandlet]
-; EN: HelpCmd=exportcache
-HelpCmd=exportní cache
-; EN: HelpOneLIner=Generates cache record entries for the specified packages.
-HelpOneLIner=Generuje záznamy mezipaměti pro zadané balíčky.
-; EN: HelpUsage=exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]
-HelpUsage=exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]
+HelpCmd=exportcache
+HelpOneLiner="Generates cache record entries for the specified packages."
+HelpUsage="exportcache [-a] [-y] [-v] <package.ext> [package.ext...] [destfilename.ucl]"
 HelpWebLink=http://unreal.epicgames.com/unrealcaching.htm
-; EN: HelpParm[0]=-a
-HelpParm[0]=-A
+HelpParm[0]=-a
+HelpDesc[0]="Update matching entries in destfilename.ucl.  Append any new entries."
 HelpParm[1]=-y
-; EN: HelpParm[2]=-v
-HelpParm[2]=-proti
-; EN: HelpParm[3]=package.ext
-HelpParm[3]=balíček.ext
-HelpParm[4]=destfilename.ucl
-; EN: HelpDesc[0]=Update matching entries in destfilename.ucl.  Append any new entries.
-HelpDesc[0]=Aktualizujte odpovídající položky v souboru destfilename.ucl. Připojte všechny nové položky.
-; EN: HelpDesc[1]=Automatically answer 'Yes' to any prompts during the operation.
-HelpDesc[1]=Automaticky odpovězte „Ano“ na všechny výzvy během operace.
-; EN: HelpDesc[2]=Verbose output (to ucc.log)
-HelpDesc[2]=Podrobný výstup (do ucc.log)
-; EN: HelpDesc[3]=Space delimited list of packages (including extension) that should be exported.  Wildcards are supported.  Paths are not required.
-HelpDesc[3]=Mezerou oddělený seznam balíčků (včetně rozšíření), které by měly být exportovány. Zástupné znaky jsou podporovány. Cesty nejsou povinné.
-; EN: HelpDesc[4]=Destination file for exported entries.  Default filename is the name of the package being exported.  To export multiple packages to a single .ucl file, you must specify a destination filename.
-HelpDesc[4]=Cílový soubor pro exportované položky. Výchozí název souboru je název exportovaného balíčku. Chcete-li exportovat více balíčků do jednoho souboru .ucl, musíte zadat cílový název souboru.
+HelpDesc[1]="Automatically answer 'Yes' to any prompts during the operation."
+HelpParm[2]=-v
+HelpDesc[2]="Verbose output (to ucc.log)"
+HelpParm[3]="package.ext"
+HelpDesc[3]="Space delimited list of packages (including extension) that should be exported.  Wildcards are supported.  Paths are not required."
+HelpParm[4]="destfilename.ucl"
+HelpDesc[4]="Destination file for exported entries.  Default filename is the name of the package being exported.  To export multiple packages to a single .ucl file, you must specify a destination filename."
 
 [AccessControl]
 ; EN: IPBanned="Your IP address has been banned on this server."
