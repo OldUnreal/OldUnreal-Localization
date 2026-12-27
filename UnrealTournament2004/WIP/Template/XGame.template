@@ -535,7 +535,7 @@ TeamName="Cold Steel"
 ; EN: TeamDescription="Xan Kriegor was long regarded as invincible, until Malcolm defeated him in the fourth officially recognized Tournament finals.  After a long hiatus, he has returned to lead the Liandri team, The Corrupt, back to the championship.  Xan is sitting out the early rounds, which he perceives as beneath his attention."
 TeamDescription=""
 ; N_K: Proper name, don't translate.
-TeamName=TeamName="The Corrupt"
+TeamName="The Corrupt"
 
 [TeamCrusaders]
 ; N_K: Proper name, don't translate.
@@ -646,7 +646,7 @@ TeamName="War Cry"
 [UT2003LadderInfo]
 ; EN: CHAMP1.MenuName="Tournament Semi-Final"
 CHAMP1.MenuName=""
-; EN: CHAMP2.MenuName="Tournament Final
+; EN: CHAMP2.MenuName="Tournament Final"
 CHAMP2.MenuName=""
 ; EN: DM0.MenuName="Deathmatch Tutorial"
 DM0.MenuName=""
@@ -836,6 +836,7 @@ Description=""
 [xVictimMessage]
 ; EN: YouWereKilledBy="You were killed by"
 YouWereKilledBy=""
+; EN: KilledByTrailer="!"
 KilledByTrailer=""
 
 [xVoicePack]

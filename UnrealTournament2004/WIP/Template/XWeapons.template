@@ -116,9 +116,9 @@ MaleSuicide=""
 [DamTypeIonBlast]
 ; EN: DeathString="%o was OBLITERATED by %k!"
 DeathString=""
-; EN: FemaleSuicide="%o was OBLITERATED""
+; EN: FemaleSuicide="%o was OBLITERATED!"
 FemaleSuicide=""
-; EN: MaleSuicide="%o was OBLITERATED""
+; EN: MaleSuicide="%o was OBLITERATED!"
 MaleSuicide=""
 
 [DamTypeLinkPlasma]
