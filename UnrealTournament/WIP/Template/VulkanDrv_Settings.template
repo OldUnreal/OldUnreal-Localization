@@ -3,6 +3,8 @@
 Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=AntialiasMode,Title="",Description="",Value(""),Value("MSAA_2x"),Value("MSAA_4x"))
 ; EN: Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=LightMode,Title="Light Mode",Description="Adjust how map surfaces and actors are lit.",Value("Normal"),Value("One-X Blending"),Value("Brighter Actors"))
 Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=LightMode,Title="",Description="",Value(""),Value(""),Value(""))
+; EN: Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=UseVSync,Title="Vertical Sync (VSync)",Description="If checked, frames are synchronized with the monitor refresh rate to prevent screen tearing. Disabling it can increase frame rates and reduce input latency.")
+Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=UseVSync,Title="",Description="")
 
 ; EN: Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=UsePrecache,Title="Precaching",Description="If checked, all textures will be precached in GPU memory. This increases load times, but reduces fluctuations in the frame rate.")
 Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=UsePrecache,Title="",Description="")
@@ -33,6 +35,8 @@ Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=LinearBrightness,Title=
 Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=Contrast,Title="",Description="")
 ; EN: Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=Saturation,Title="Saturation",Description="Adjusts how saturated the colors are.")
 Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=Saturation,Title="",Description="")
+; EN: Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=GrayFormula,Title="Gray Formula",Description="Chooses how the gray level of a pixel is calculated for Contrast and Saturation: the plain average of its color channels, a weighted average, or its true luminance. Only used if Linear Brightness, Contrast or Saturation are changed.",Value("0=Average"),Value("1=Weighted"),Value("2=Luminance"))
+Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=GrayFormula,Title="",Description="",Value("0="),Value("1="),Value("2="))
 
 ; EN: Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=GammaMode,Title="Gamma Mode",Description="Chooses what gamma calculation algorithm to use.",Value("DX9"),Value("OpenGL"))
 Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=GammaMode,Title="",Description="",Value("D3D9"),Value("XOpenGL"))
@@ -44,7 +48,18 @@ Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=GammaOffsetRed,Title=""
 Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=GammaOffsetGreen,Title="",Description="")
 ; EN: Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=GammaOffsetBlue,Title="Gamma Offset Blue",Description="Offsets the normal brightness option on the blue channel. Positive values will make blue tints brighter, negatives will make them darker.")
 Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=GammaOffsetBlue,Title="",Description="")
+; EN: Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=GammaCorrectScreenshots,Title="Gamma Correct Screenshots",Description="If checked, saved screenshots will have current gamma correction settings applied to them.")
+Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=GammaCorrectScreenshots,Title="",Description="")
 
 ; EN: Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=LODBias,Title="Texture LOD Bias",Description="Controls minimum distance to surfaces and objects for lowering their texture and model detail to improve performance. Negative values increase the overall detail, while positive values decrease it.")
 Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=LODBias,Title="",Description="")
+
+; EN: Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=VkDeviceIndex,Title="Vulkan Device",Description="Selects the GPU to render with on systems that have more than one. Type GetVkDevices in the console to list the available devices and their numbers.",RequireRestart)
+Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=VkDeviceIndex,Title="",Description="",RequireRestart)
+; EN: Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=VkExclusiveFullscreen,Title="Exclusive Fullscreen",Description="If checked, fullscreen mode takes exclusive control of the display. This can reduce input latency, but makes switching to other windows slower.",RequireRestart)
+Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=VkExclusiveFullscreen,Title="",Description="",RequireRestart)
+; EN: Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=VkLowLatency,Title="Low Latency",Description="If checked, the GPU finishes each frame before input is read for the next one. This reduces input latency when the GPU is the bottleneck, but can lower the frame rate.")
+Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=VkLowLatency,Title="",Description="",)
+; EN: Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=VkDebug,Title="Vulkan Debug",Description="If checked, enables the Vulkan validation layer, which checks all rendering commands for errors and reports them to the log. This greatly reduces performance and only works if the Vulkan SDK is installed.",RequireRestart)
+Property=(Config,Class=VulkanDrv.VulkanRenderDevice,Name=VkDebug,Title="",Description="",RequireRestart)
 
