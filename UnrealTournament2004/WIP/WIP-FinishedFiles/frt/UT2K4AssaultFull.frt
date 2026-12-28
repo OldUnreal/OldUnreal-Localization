@@ -1,14 +1,14 @@
 ﻿[ASTurret_IonCannon]
 ; EN: VehiclePositionString="manning an Ion Cannon"
-VehiclePositionString="équipage d'un canon à ions"
+VehiclePositionString="contrôle un Canon Ionique"
 ; EN: VehicleNameString="Ion Cannon"
-VehicleNameString="Canon à ions"
+VehicleNameString="Canon Ionique"
 
 [ASTurret_LinkTurret]
 ; EN: VehiclePositionString="manning a Link Turret"
-VehiclePositionString="équipage d'une tourelle de liaison"
+VehiclePositionString="contrôle une Tourelle Link"
 ; EN: VehicleNameString="Link Turret"
-VehicleNameString="Tourelle de liaison"
+VehicleNameString="Tourelle Link"
 
 [ASVehicle_SpaceFighter_Human]
 ; EN: VehiclePositionString="in a Human Spacefighter"
@@ -24,65 +24,65 @@ VehicleNameString="Chasseur Spatial Skaarj"
 
 [DamTypeBallTurretPlasma]
 ; EN: DeathString="%o was served an extra helping of %k's plasma."
-DeathString="%o a reçu une portion supplémentaire du plasma de %k."
+DeathString="%o a reçu de %k une dose de plasma supplémentaire."
 ; EN: FemaleSuicide="%o fried herself with her own plasma blast."
-FemaleSuicide="%o s'est frite avec sa propre explosion de plasma."
+FemaleSuicide="%o s'est grillée avec son propre tir de plasma."
 ; EN: MaleSuicide="%o fried himself with his own plasma blast."
-MaleSuicide="%o s'est frit avec sa propre explosion de plasma."
+MaleSuicide="%o s'est grillé avec son propre tir de plasma."
 
 [DamTypeIonCannonBlast]
 ; EN: DeathString="%o was OBLITERATED by %k!"
-DeathString="%o a été OBLITÉRÉ par %k!"
+DeathString="%o a été OBLITÉRÉ par %k !"
 ; EN: FemaleSuicide="%o was OBLITERATED!"
-FemaleSuicide="%o a été OBLITÉRÉ!"
+FemaleSuicide="%o a été OBLITÉRÉ !"
 ; EN: MaleSuicide="%o was OBLITERATED!"
-MaleSuicide="%o a été OBLITÉRÉ!"
+MaleSuicide="%o a été OBLITÉRÉ !"
 
 [DamTypeLinkTurretBeam]
 ; EN: DeathString="%o was carved up by %k's green shaft."
-DeathString="%o a été découpé par le manche vert de %k."
+DeathString="%o empalé(e) par le pieu vert de %k."
 ; EN: FemaleSuicide="%o shafted herself."
-FemaleSuicide="%o s'est foutue."
+FemaleSuicide="%o s'est empalée."
 ; EN: MaleSuicide="%o shafted himself."
-MaleSuicide="%o s'est foutu."
+MaleSuicide="%o s'est empalé."
 
 [DamTypeLinkTurretPlasma]
 ; EN: DeathString="%o was served an extra helping of %k's plasma."
-DeathString="%o a reçu une portion supplémentaire du plasma de %k."
+DeathString="%o a reçu de %k une dose de plasma supplémentaire."
 ; EN: FemaleSuicide="%o fried herself with her own plasma blast."
-FemaleSuicide="%o s'est frite avec sa propre explosion de plasma."
+FemaleSuicide="%o s'est grillée avec son propre tir de plasma."
 ; EN: MaleSuicide="%o fried himself with his own plasma blast."
-MaleSuicide="%o s'est frit avec sa propre explosion de plasma."
+MaleSuicide="%o s'est grillé avec son propre tir de plasma."
 
 [DamTypeSpaceFighterLaser]
 ; EN: DeathString="%o was served an extra helping of %k's lasers."
-DeathString="%o a reçu une portion supplémentaire des lasers de %k."
+DeathString="%o a reçu de %k une dose de laser supplémentaire."
 ; EN: FemaleSuicide="%o fried herself with her own laser blast."
-FemaleSuicide="%o s'est frite avec son propre laser."
+FemaleSuicide="%o s'est grillée avec son propre tir laser."
 ; EN: MaleSuicide="%o fried himself with his own laser blast."
-MaleSuicide="%o s'est frit avec son propre laser."
+MaleSuicide="%o s'est grillé avec son propre tir laser."
 
 [DamTypeSpaceFighterMissile]
 ; EN: DeathString="%o couldn't avoid %k's missile."
 DeathString="%o n'a pas pu éviter le missile de %k."
 ; EN: FemaleSuicide="%o blasted herself out of space."
-FemaleSuicide="%o s'est foutue de l'espace."
+FemaleSuicide="%o s'est explosée hors de l'espace."
 ; EN: MaleSuicide="%o blasted himself out of space."
-MaleSuicide="%o s'est fait exploser hors de l'espace."
+MaleSuicide="%o s'est explosé hors de l'espace."
 
 [Weapon_LinkTurret]
 ; EN: ItemName="Turret weapon"
-ItemName="Arme de tourelle"
+ItemName="Arme de Tourelle"
 
 [Weapon_SpaceFighter]
 ; EN: ItemName="SpaceFighter weapon"
-ItemName="Arme SpaceFighter"
+ItemName="Arme de Chasseur Spatial"
 
 [Weapon_Turret]
 ; EN: ItemName="Turret weapon"
-ItemName="Arme de tourelle"
+ItemName="Arme de Tourelle"
 
 [Weapon_Turret_IonCannon]
 ; EN: ItemName="Ion Cannon Turret weapon"
-ItemName="Arme de tourelle de canon ionique"
+ItemName="Arme de Tourelle de Canon Ionique"
 
